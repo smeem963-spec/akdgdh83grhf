@@ -1,0 +1,45 @@
+/* Static OFL-licensed faces. Keep each descriptor at its actual OS/2 weight.
+   No 600 face exists in Tajawal; CSS font matching selects the real 700 face.
+   Do not declare a continuous variable weight range for these files. */
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 300;
+  font-display: fallback;
+  src: url(/fonts/tajawal-light-v1.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 400;
+  font-display: fallback;
+  src: url(/fonts/tajawal-0-v1.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 500;
+  font-display: fallback;
+  src: url(/fonts/tajawal-1-v1.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 700;
+  font-display: fallback;
+  src: url(/fonts/tajawal-2-v1.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 800;
+  font-display: fallback;
+  src: url(/fonts/tajawal-3-v1.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 900;
+  font-display: fallback;
+  src: url(/fonts/tajawal-4-v1.woff2) format('woff2');
+}

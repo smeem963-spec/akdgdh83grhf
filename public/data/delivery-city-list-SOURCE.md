@@ -1,0 +1,5 @@
+The city display list in content/delivery-city-list.mjs was supplied directly by the store owner in the delivery-selector request (2026-11-19). Its sequence, spelling, punctuation and repeated entries were preserved; Riyadh (الرياض) was subsequently added first at the owner’s explicit request. Whitespace between entries was normalized to one record per line. The original occurrences retain their numeric IDs starting at 100000; the prepended Riyadh entry uses 99999 to preserve saved selections. Preserve these IDs when maintaining the list.
+
+The selector searches cities only and saves the chosen city immediately, without another selection step. The server validates the city against the supplied list. The geographic reference retains only city IDs and names to restore older saved cities. Checkout addresses remain separate.
+
+The supplied list is an immutable deployed reference asset, not customer storage. Customer selections are validated against this list and persisted in Netlify Database.

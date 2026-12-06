@@ -1,0 +1,65 @@
+[build]
+  command = "npm ci --include=dev --no-audit --no-fund && node scripts/package-release.mjs"
+  publish = "public"
+[build.environment]
+  NODE_VERSION = "24"
+
+# Keep the font loading contract fresh; reuse local font binaries across visits.
+[[headers]]
+  for = "/fonts/*.ttf"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, must-revalidate"
+[[headers]]
+  for = "/fonts/tajawal.css"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+[[headers]]
+  for = "/fonts/*-v1.woff2"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/vendor/fontawesome-6.4.0/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/images/sliders/*.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"
+[[headers]]
+  for = "/js/store-fonts.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Translation assets change together; revalidate them after every deploy.
+[[headers]]
+  for = "/js/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Fingerprinted copies are generated at deploy time; mutable source names keep revalidating.
+[[headers]]
+  for = "/store-assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/i18n-css/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Content-hashed additional artwork is reusable across products and visits.
+[[headers]]
+  for = "/images/jarir/additional/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# These source assets carry a content hash; language changes reuse the same CSS.
+[[headers]]
+  for = "/presentation-css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# The imported iPhone artwork names are content hashes and safe to reuse.
+[[headers]]
+  for = "/images/products/iphone18/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

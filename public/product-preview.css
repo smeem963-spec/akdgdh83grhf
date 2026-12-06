@@ -1,0 +1,405 @@
+/* Product preview only; catalog cards stay unchanged. */
+html body .store-product-preview {
+ --pdp-section-space:24px;
+ --pdp-image-shadow-space:22px;
+ --pdp-content-inset:6px;
+ --pdp-layout-top:16px;
+ --pdp-gallery-height:clamp(180px,49vw,274px);
+ --pdp-purchase-height:calc(77px + env(safe-area-inset-bottom,0px));
+ --info-blue:#1C4CA0;
+ --info-green-soft:#E8F3EC;
+ --info-green-ink:#477763;
+}
+/* Soft feature tiles and compact requirement rows, scoped to product pages. */
+html body .store-product-preview .store-product-info-grid {
+ display:grid;grid-template-columns:1fr;gap:8px;align-items:start;
+ width:100%;min-width:0;margin-top:var(--pdp-section-space);
+}
+html body .store-product-preview .store-product-info-card {
+ box-sizing:border-box;min-width:0;margin:0;padding:9px;
+ background:#fff;border:1px solid #e3eaf0;border-radius:11px;
+ box-shadow:0 2px 8px rgb(25 55 80 / 2%);
+}
+html body .store-product-preview .store-product-info-card h3 {
+ margin:0;padding:0 0 6px;border:0;color:#203e59;
+ font-size:14px;font-weight:500;line-height:1.5;text-align:start;
+}
+html body .store-product-preview .store-product-info-card .info-list {
+ list-style:none;margin:0;padding:0;
+}
+html body .store-product-preview .store-product-info-card .info-list li {
+ --info-accent:var(--info-blue);--info-tint:#f2f5fb;--info-border:#e1e8f4;
+ display:grid;align-items:center;box-sizing:border-box;min-width:0;
+ margin:0;border:0;
+}
+html body .store-product-preview .store-product-info-card .info-list li:nth-child(2) {
+ --info-accent:var(--info-green-ink);--info-tint:var(--info-green-soft);--info-border:#dceadf;
+}
+html body .store-product-preview .store-product-info-card .info-list li:nth-child(3) {
+ --info-accent:var(--info-blue);--info-tint:#f2f5fb;--info-border:#e1e8f4;
+}
+html body .store-product-preview .store-product-info-card .info-list li:nth-child(4) {
+ --info-accent:var(--info-green-ink);--info-tint:var(--info-green-soft);
+}
+html body .store-product-preview .store-product-info-card .info-list li:nth-child(5) {
+ --info-accent:var(--info-blue);--info-tint:#f2f5fb;
+}
+html body .store-product-preview .store-product-info-card .text {
+ min-width:0;margin:0;padding:0;font-size:13px;font-weight:400;line-height:1.5;
+ color:#626f7b;text-align:start;overflow-wrap:break-word;
+}
+html body .store-product-preview .store-info-title {
+ display:block;font-weight:500;color:#203e59;
+}
+html body .store-product-preview .store-info-description {
+ display:block;font-size:12px;font-weight:400;
+}
+html body .store-product-preview .store-product-icon-tile {
+ display:grid;place-items:center;flex:none;width:26px;height:26px;
+ border-radius:7px;background:var(--info-tint);color:var(--info-accent);
+}
+/* Locally hosted Feather icons use one outline style; masks inherit the palette. */
+html body .store-product-preview .store-product-info-icon {
+ display:block;width:17px;height:17px;margin:0;padding:0;border:0;
+ background:currentColor;mask:var(--info-icon) center / contain no-repeat;
+}
+html body .store-product-preview .store-product-benefits .info-list {
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;
+}
+html body .store-product-preview .store-product-benefits .info-list li {
+ grid-template-columns:minmax(0,1fr);grid-template-rows:26px 1fr;align-items:start;align-content:start;justify-items:center;
+ gap:3px;padding:6px 4px;background:var(--info-tint);
+ border:1px solid var(--info-border);border-radius:9px;
+ box-shadow:0 1px 3px rgb(39 52 68 / 2%);
+}
+html body .store-product-preview .store-product-benefits .store-product-icon-tile {
+ width:26px;height:26px;background:transparent;
+}
+html body .store-product-preview .store-product-benefits .store-product-info-icon {
+ width:21px;height:21px;
+}
+/* Equal icon rows and stretched copy align titles at the top and descriptions at the bottom. */
+html body .store-product-preview .store-product-benefits .text {
+ display:grid;grid-template-rows:1fr auto;align-self:stretch;width:100%;text-align:center;
+}
+html body .store-product-preview .store-product-benefits .store-info-title {font-size:13px}
+html body .store-product-preview .store-product-benefits .store-info-description {margin-top:1px}
+html body .store-product-preview .store-product-terms .info-list {
+ display:grid;gap:0;
+}
+html body .store-product-preview .store-product-terms .info-list li {
+ grid-template-columns:26px minmax(0,1fr) 12px;gap:6px;
+ min-height:38px;padding:3px 0;border-bottom:1px solid #edf1f3;
+}
+html body .store-product-preview .store-product-terms .info-list li:last-child {border-bottom:0}
+html body .store-product-preview .store-info-check {display:flex;align-items:center;color:var(--info-green-ink)}
+html body .store-product-preview .store-info-check svg {width:12px;height:12px}
+@media(min-width:1100px) {
+ html body .store-product-preview .store-product-info-grid {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+}
+@media(max-width:360px) {
+ html body .store-product-preview .store-product-info-card {padding:8px}
+ html body .store-product-preview .store-product-benefits .info-list {gap:5px}
+ html body .store-product-preview .store-product-benefits .store-info-title {font-size:12px}
+ html body .store-product-preview .store-product-benefits .store-info-description {font-size:11px}
+}
+html body:has(.store-product-preview),
+html body .store-product-preview {background:#fff}
+html body:has(.store-product-preview) > header.main-header.store-jarir-header {
+ box-shadow:0 2px 2px -2px #000;
+}
+html body .store-product-preview .pdp-reference-layout {
+ display:flex;flex-direction:column;gap:0;padding-top:var(--pdp-layout-top);
+}
+/* Its rating/share controls were removed and purchase controls are now fixed. */
+html body .store-product-preview .pdp-reference-summary {display:none}
+html body .store-product-preview .pdp-reference-layout .pdp-image-wrap {
+ width:100%;max-width:none;height:auto;aspect-ratio:auto;box-sizing:border-box;
+ margin-inline:auto;
+ padding:0;border:0;border-radius:0;
+ background:transparent;box-shadow:none;overflow:visible;
+}
+html body .store-product-preview .pdp-reference-layout .hero-slider {
+ height:auto;overflow:visible;touch-action:pan-y pinch-zoom;
+}
+html body .store-product-preview .pdp-reference-layout .hero-track {
+ height:auto;gap:14px;padding:4px var(--pdp-content-inset) var(--pdp-image-shadow-space);direction:ltr;box-sizing:border-box;
+ scroll-padding-inline:var(--pdp-content-inset);
+ touch-action:manipulation;overscroll-behavior-x:contain;
+}
+/* Leave space inside the scrolling viewport for each card's bottom shadow. */
+html body .store-product-preview .pdp-reference-layout .hero-slide-item {
+ position:relative;box-sizing:border-box;padding:13px;
+ flex:0 0 calc((100% - 14px)/2);width:calc((100% - 14px)/2);
+ height:var(--pdp-gallery-height);
+ background:#fff;border:1px solid #edf0f2;border-radius:8px;
+ box-shadow:0 1px 3px #0003,0 2px 1px -1px #0000001f,0 1px 1px #00000024;
+}
+html body .store-product-preview .pdp-reference-layout .hero-slide-item::before {
+ content:none;
+}
+html body .store-product-preview .pdp-reference-layout .hero-slide-item img {
+ width:auto;height:auto;max-width:86%;max-height:88%;object-fit:contain;
+ transform:none;
+}
+html body .store-product-preview .pdp-reference-layout .hero-dots {
+ display:none;
+}
+html body .store-product-preview .pdp-reference-info {
+ /* The track already contributes the shadow clearance below the image box. */
+ display:block;width:100%;margin:calc(20px - var(--pdp-image-shadow-space)) 0 0;padding:0;
+ --card-ink:#273444;--store-title-size:20px;
+}
+html body .store-product-preview .pdp-reference-info .product-info {
+ gap:6px;padding-inline:var(--pdp-content-inset)!important;
+ background:#fff;box-shadow:none;text-align:start;
+}
+html body .store-product-preview .pdp-reference-info {
+ background:#fff;box-shadow:none;
+}
+html body .store-product-preview .pdp-reference-info .product-title {
+ font-size:var(--store-title-size)!important;gap:2px;padding:0;text-align:start;line-height:1.4;
+}
+html body .store-product-preview .pdp-reference-info .store-card-model {font-weight:600}
+html body .store-product-preview .pdp-reference-info :is(.store-card-model,.store-card-details) {
+ white-space:normal;overflow:visible;overflow-wrap:anywhere;
+}
+html body .store-product-preview .pdp-reference-info .store-card-details {
+ font-size:12px;line-height:1.25;font-weight:400;color:#3c4858;
+}
+html body .store-product-preview .pdp-reference-info .pdp-options {
+ display:inline-block;max-width:100%;box-sizing:border-box;
+ border:1px solid #e4e9f2;border-radius:7px;vertical-align:middle;
+}
+html body .store-product-preview .pdp-reference-info .pdp-option-text {
+ display:inline-block;max-width:100%;box-sizing:border-box;
+ padding:2px 6px;vertical-align:middle;
+ position:relative;inset-block-start:1px;
+}
+html body .store-product-preview .pdp-reference-info .pdp-identifiers {
+ display:grid;grid-auto-rows:minmax(1.6em,auto);row-gap:4px;
+ margin:4px 0 0;color:#42526e;font-size:12px;font-weight:400;line-height:1.6;
+}
+html body .store-product-preview .pdp-identifiers > div {display:flex;justify-content:flex-start;gap:8px;align-items:baseline}
+html body .store-product-preview .pdp-identifiers :is(dt,dd) {margin:0;align-self:baseline;overflow-wrap:anywhere}
+html body .store-product-preview .pdp-identifiers dd {font-weight:700;color:inherit;text-align:match-parent}
+html body .store-product-preview .pdp-reference-info .product-price {
+ width:auto;min-width:0;max-width:100%;padding:0;gap:0;margin-top:6px!important;
+ display:flex;flex-direction:column;align-items:flex-start;align-self:stretch;
+ border:0;border-radius:0;background:transparent;box-shadow:none;
+}
+html body .store-product-preview .pdp-reference-info .store-card-price-label {display:none}
+html body .store-product-preview .pdp-reference-info .current-price {
+ --store-price-size:32px;
+ min-height:0;padding:0;gap:6px;line-height:22px;
+ font-size:var(--store-price-size)!important;font-weight:700;
+ direction:rtl;justify-content:flex-start;border:0;border-radius:0;background:transparent;box-shadow:none;
+}
+html body .store-product-preview .pdp-reference-info .current-price .currency-icon {
+ height:12px!important;
+}
+html body .store-product-preview .pdp-reference-info .pdp-price-tax {
+ display:block;margin:-2px 0 0;padding:0;color:#626d7e;
+ font-size:10px;font-weight:300;line-height:1.5;
+}
+html body .store-product-preview .pdp-card-offer {
+ display:flex;align-items:center;gap:8px;box-sizing:border-box;
+ padding:5px 10px;border-radius:7px;border-right:3px solid #0756ad;
+ background:#e8f2fb;color:#273444;font:400 clamp(12px,3.4vw,15px)/1.4 'Tajawal',sans-serif;
+}
+html body .store-product-preview .pdp-card-offer svg {
+ display:block;flex:none;width:13px;height:13px;color:#3131aa;translate:0 -.02em;
+}
+html body .store-product-preview .pdp-card-offer:lang(en) svg {translate:0 -.08em}
+html body .store-product-preview .pdp-image-wrap {
+ --pdp-action-row-height:clamp(32px,10vw,42px);
+ --pdp-action-top:clamp(12px,4vw,16px);
+ --pdp-action-bottom:clamp(15px,5.15vw,20px);
+ --pdp-action-offset:calc(var(--pdp-action-row-height) + var(--pdp-action-top) + var(--pdp-action-bottom) + 2px - (8px + clamp(14px,3.75vw,15px)));
+}
+html body .store-product-preview .pdp-product-actions {
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:var(--pdp-action-row-height);
+ place-items:center;gap:clamp(6px,3vw,14px);
+ box-sizing:border-box;width:100%;margin:0;padding:var(--pdp-action-top) 0 var(--pdp-action-bottom);
+ border-block:1px solid transparent;
+}
+html body .store-product-preview .pdp-product-actions > button {
+ position:static;display:flex;align-items:center;justify-content:center;gap:clamp(4px,1.5vw,8px);
+ box-sizing:border-box;width:100%;height:calc(var(--pdp-action-row-height) - 4px);min-width:0;margin:0;padding:0 3px;
+ appearance:none;border:1px solid #e5e7eb;border-radius:5px;background:#fff;color:#666;
+ box-shadow:0 4px 6px rgb(0 0 0 / 4.7%),0 0 10px rgb(0 0 0 / 1.8%);
+ font:500 clamp(10px,3.2vw,14px)/1 'Tajawal',sans-serif;white-space:nowrap;cursor:pointer;
+}
+html body .store-product-preview .pdp-product-actions svg {
+ display:block;flex:none;width:clamp(12px,3.75vw,17px);height:clamp(12px,3.75vw,17px);color:inherit;
+}
+html body .store-product-preview .pdp-product-actions > button > span {translate:0 .15em}
+html body .store-product-preview .pdp-product-actions > .product-wishlist[aria-pressed="true"] svg {color:#d60817}
+html body .store-product-preview .pdp-product-actions > button:focus-visible {outline:2px solid #536b85;outline-offset:2px}
+html body .store-product-preview .pdp-product-actions > button:disabled {cursor:wait}
+html body .store-product-preview .pdp-reference-layout .pdp-image-wrap:has(.pdp-product-actions) {
+ display:flex;flex-direction:column;
+ max-block-size:calc(100vh - var(--pdp-header-height) - var(--pdp-layout-top) - var(--pdp-purchase-height) - 4px + var(--pdp-action-offset));
+ max-block-size:calc(100svh - var(--pdp-header-height) - var(--pdp-layout-top) - var(--pdp-purchase-height) - 4px + var(--pdp-action-offset));
+}
+html body .store-product-preview .pdp-reference-layout .pdp-image-wrap:has(.pdp-card-offer) {max-block-size:none}
+html body .store-product-preview .pdp-image-wrap:has(.pdp-product-actions) .pdp-reference-info {flex:none}
+html body .store-product-preview .pdp-reference-layout .pdp-image-wrap:has(.pdp-product-actions) .hero-slider {
+ height:calc(var(--pdp-gallery-height) + 4px + var(--pdp-image-shadow-space));
+ min-height:calc(64px + 4px + var(--pdp-image-shadow-space));
+}
+html body .store-product-preview .pdp-image-wrap:has(.pdp-product-actions) .hero-slider .hero-track {
+ position:absolute;inset:0;height:100%;
+}
+html body .store-product-preview .pdp-image-wrap:has(.pdp-product-actions) .hero-track .hero-slide-item {height:100%}
+/* Jarir's original magnifier: a 16px icon at the lower leading edge. */
+html body .store-product-preview .hero-zoom-btn {
+ position:absolute;inset:auto;inset-inline-start:14px;bottom:30px;
+ display:flex;width:16px;height:16px;padding:0;margin:0;transform:none;
+ border:0;border-radius:0;background:transparent;box-shadow:none;
+}
+html body .store-product-preview .hero-zoom-btn i {display:none}
+html body .store-product-preview .hero-zoom-btn::before {
+ content:'';display:block;width:16px;height:16px;
+ background:url('/images/jarir/product-magnifier.svg') center / contain no-repeat;
+}
+/* Reserve room after the footer too, so fixed controls never cover its end. */
+html body:has(.store-product-preview) {padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+html body .store-product-preview .store-purchase-bar {
+ position:fixed;inset:auto 0 0;z-index:1001;transform:none;
+ display:flex;direction:rtl;gap:8px;align-items:stretch;
+ width:100%;max-width:none;height:auto;min-height:76px;box-sizing:border-box;
+ padding:12px max(12px,calc((100vw - 596px)/2)) calc(12px + env(safe-area-inset-bottom,0px));
+ margin:0;border-top:1px solid #eef0f3;background:#fff;box-shadow:none;
+}
+html body .store-product-preview .store-purchase-bar .store-purchase-favorite {
+ width:52px;height:52px;border:1px solid #dedfe3;border-radius:12px;color:#00529b;
+}
+html body .store-product-preview .store-purchase-bar .store-purchase-favorite:is(.active,[aria-pressed="true"]) {
+ color:#d60817;
+}
+html body .store-product-preview .store-purchase-favorite svg {width:27px;height:27px}
+html body .store-product-preview .qc-action-row.store-purchase {
+ --purchase-purple:#d60817;height:52px;border-radius:12px;
+}
+html body .store-product-preview .store-purchase .qty-select-wrap {border-radius:0 10px 10px 0}
+html body .store-product-preview .store-purchase #pdpAddBtn {border-radius:10px 0 0 10px;row-gap:2px}
+html body .store-product-preview .store-purchase .store-purchase-label {font-size:clamp(14px,5.3cqi,19px);font-weight:600;line-height:1.2}
+html body .store-product-preview .store-purchase .store-purchase-currency {
+ transform:none;height:.6em;
+}
+html body .store-product-preview .store-purchase .store-purchase-price {font-size:14px}
+html body .store-product-preview .store-purchase .store-qty-options {bottom:calc(100% + 8px)}
+/* Anchor purchase controls to the viewport, independently of page wrappers. */
+html:has(.store-product-preview),
+html body:has(.store-product-preview) {
+ overflow-x:clip;
+}
+html:has(.store-product-preview),
+html body:has(.store-product-preview):not(.sbc-modal-open) {
+ overflow-y:visible;
+}
+html:has(.store-product-preview),
+html body:has(.store-product-preview),
+html:has(.store-product-preview) body :has(.store-purchase-bar) {
+ transform:none;translate:none;rotate:none;scale:none;filter:none;
+ perspective:none;contain:none;content-visibility:visible;will-change:auto;
+}
+@media(max-width:360px){
+ html body .store-product-preview .store-purchase-bar .store-purchase-favorite {width:50px}
+}
+@media(prefers-reduced-motion:reduce){
+ html body .store-product-preview .hero-track {scroll-behavior:auto}
+}
+
+/* Shared presentation for every product route and variant. */
+html:has(.store-product-preview),
+html:has(.store-product-preview) body,
+html:has(.store-product-preview) body .store-product-preview,
+html:has(.store-product-preview) body .store-product-preview .pdp-reference-layout {
+ background:#fff;
+}
+html:has(.store-product-preview) body .store-product-preview .pdp-reference-layout .hero-slide-item {
+ flex:0 0 100%;width:100%;
+ display:flex;align-items:center;justify-content:center;
+ scroll-snap-align:start;scroll-snap-stop:always;
+}
+html:has(.store-product-preview) body .store-product-preview .pdp-reference-layout .hero-slide-item img {
+ width:100%;height:100%;max-width:91%;max-height:91%;
+ object-fit:contain;object-position:center;margin:auto;
+}
+/* Reference typography changes at 768px; see docs/product-reference-styling.md. */
+@media(min-width:768px){
+ html body .store-product-preview .pdp-reference-info {--store-title-size:18px}
+ html body .store-product-preview .pdp-reference-info .pdp-identifiers {
+  color:#8492a6;font-size:16px;
+ }
+}
+
+/* Shared compact viewer; controls remain outside the clipped zoom stage. */
+html body #pdpLightbox {
+ z-index:100000;box-sizing:border-box;isolation:isolate;
+ padding:max(16px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));
+ align-items:center;justify-content:center;
+}
+html body #pdpLightbox[hidden] {display:none!important}
+html body #pdpLightbox .pdp-lightbox-backdrop {background:rgba(24,32,44,.7);backdrop-filter:blur(3px)}
+html body #pdpLightbox .pdp-lightbox-content {
+ position:relative;display:flex;flex-direction:column;flex:0 1 auto;
+ width:min(100%,640px);height:auto;min-height:0;max-height:calc(100dvh - 32px);
+ box-sizing:border-box;padding:48px 0 0;
+ border:1px solid #edf0f3;border-radius:12px;background:#fff;
+ box-shadow:0 8px 28px rgba(10,20,32,.12);overflow:hidden;
+}
+html body #pdpLightbox .pdp-lightbox-stage {
+ position:relative;display:flex;align-items:center;justify-content:center;
+ min-height:0;min-width:0;flex:none;height:min(72vw,380px,calc(100dvh - 180px));
+ overflow:hidden;padding:0;
+}
+html body #pdpLightbox .pdp-lightbox-img {
+ display:block;flex-shrink:0;width:auto;height:auto;max-width:64%;max-height:68%;
+ object-fit:contain;user-select:none;transition:transform .25s ease;transform-origin:center;
+}
+html body #pdpLightbox :is(.pdp-lightbox-nav,.pdp-lightbox-close,.pdp-lightbox-zoom) {
+ position:absolute;z-index:4;display:inline-flex;align-items:center;justify-content:center;
+ box-sizing:border-box;width:34px;height:34px;min-height:0;margin:0;padding:0;
+ border:1px solid #edf0f3;border-radius:50%;background:#fff;color:#485465;
+ box-shadow:none;cursor:pointer;line-height:1;transition:background .18s ease;
+}
+html body #pdpLightbox :is(.pdp-lightbox-close,.pdp-lightbox-zoom) {top:8px;transform:none}
+html body #pdpLightbox .pdp-lightbox-close {left:10px;right:auto;color:#344052}
+html body #pdpLightbox .pdp-lightbox-close svg {width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+html body #pdpLightbox .pdp-lightbox-zoom {left:50%;right:auto;transform:translateX(-50%);border:0;border-radius:0;background:transparent}
+html body #pdpLightbox .pdp-lightbox-zoom::before {
+ content:'';width:16px;height:16px;display:block;
+ background:url('/images/jarir/product-magnifier.svg') center / contain no-repeat;
+}
+html body #pdpLightbox .pdp-lightbox-zoom[aria-pressed="true"]::before {background-image:url('/images/jarir/product-magnifier-minus.svg')}
+html body #pdpLightbox .pdp-lightbox-nav {top:50%;transform:translateY(-50%)}
+html body #pdpLightbox .pdp-lightbox-prev {right:10px;left:auto}
+html body #pdpLightbox .pdp-lightbox-next {left:10px;right:auto}
+html body #pdpLightbox .pdp-lightbox-nav svg {width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+html body #pdpLightbox button:hover {background:#f8f9fa}
+html body #pdpLightbox button:focus-visible {outline:2px solid #6983a4;outline-offset:2px}
+html body #pdpLightbox button:disabled {opacity:.35;cursor:default}
+html body #pdpLightbox .pdp-lightbox-counter {
+ position:absolute;top:8px;right:12px;bottom:auto;left:auto;transform:none;
+ display:inline-flex;align-items:center;justify-content:center;direction:ltr;unicode-bidi:isolate;
+ z-index:4;box-sizing:border-box;height:34px;min-width:38px;margin:0;padding:0 4px;
+ border:0;border-radius:0;background:transparent;color:#485465;
+ font-size:13px;font-weight:800;line-height:1;word-spacing:1px;white-space:nowrap;text-align:center;font-variant-numeric:tabular-nums;
+}
+html body #pdpLightbox .pdp-lightbox-thumbs {
+ direction:ltr;display:flex;flex:none;justify-content:flex-start;gap:8px;
+ width:auto;max-width:100%;margin:0 auto;padding:10px 12px;box-sizing:border-box;
+ background:#fff;border-top:0;overflow-x:auto;overscroll-behavior:contain;
+}
+html body #pdpLightbox .pdp-lightbox-thumb {
+ flex:0 0 36px;width:36px;height:36px;min-height:0;padding:3px;box-sizing:border-box;
+ border:1px solid transparent;border-radius:5px;background:#fff;box-shadow:none;transform:none;
+}
+html body #pdpLightbox .pdp-lightbox-thumb img {display:block;width:100%;height:100%;object-fit:contain;transform:none}
+html body #pdpLightbox .pdp-lightbox-thumb.active {border:1px solid #dfe3e8;background:#fff;box-shadow:none;transform:none}
+@media(prefers-reduced-motion:reduce) {
+ html body #pdpLightbox :is(.pdp-lightbox-img,button) {transition:none}
+}

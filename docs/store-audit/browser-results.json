@@ -1,0 +1,2595 @@
+{
+  "scope": "Published HTML and APIs with local navigation/controller changes and shared-script normalization injected before browser execution. Pixel 7 Chromium emulation; no physical device.",
+  "baseline": {
+    "favoritesNavigationFailed": true,
+    "path": "/"
+  },
+  "journey": {
+    "favoritesOpened": true,
+    "navigationError": 0,
+    "productVisible": true,
+    "notePersisted": true,
+    "cartUpdated": true,
+    "removalPersisted": true,
+    "searchForwardWorks": true,
+    "errors": []
+  },
+  "pages": [
+    {
+      "path": "special.php?type=new",
+      "status": 200,
+      "ms": 1698,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "cart.php",
+      "status": 200,
+      "ms": 1724,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "special.php?type=renewed",
+      "status": 200,
+      "ms": 611,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "special.php?type=exclusive",
+      "status": 200,
+      "ms": 644,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "index.php",
+      "status": 200,
+      "ms": 2679,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=18",
+      "status": 200,
+      "ms": 515,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=17-4",
+      "status": 200,
+      "ms": 543,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=16-4",
+      "status": 200,
+      "ms": 435,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=15-4",
+      "status": 200,
+      "ms": 413,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=14-4",
+      "status": 200,
+      "ms": 376,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=cat-6ac399675df03",
+      "status": 200,
+      "ms": 384,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=18-2",
+      "status": 200,
+      "ms": 515,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=18-3",
+      "status": 200,
+      "ms": 758,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=apple-iphone-duo",
+      "status": 200,
+      "ms": 545,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=17-3",
+      "status": 200,
+      "ms": 477,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=17-2",
+      "status": 200,
+      "ms": 421,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=17",
+      "status": 200,
+      "ms": 711,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=17-air",
+      "status": 200,
+      "ms": 695,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=26",
+      "status": 200,
+      "ms": 655,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=25",
+      "status": 200,
+      "ms": 461,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=24",
+      "status": 200,
+      "ms": 555,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=16-3",
+      "status": 200,
+      "ms": 479,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=16-2",
+      "status": 200,
+      "ms": 540,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=16",
+      "status": 200,
+      "ms": 514,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=16-plus",
+      "status": 200,
+      "ms": 535,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=15-3",
+      "status": 200,
+      "ms": 545,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=15-2",
+      "status": 200,
+      "ms": 526,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=15",
+      "status": 200,
+      "ms": 510,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=15-plus",
+      "status": 200,
+      "ms": 540,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=14-2",
+      "status": 429,
+      "ms": 186,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=14-3",
+      "status": 200,
+      "ms": 458,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=14",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "category.php?slug=14-plus",
+      "status": 429,
+      "ms": 138,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "payments.php",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 138,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 138,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 138,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=apple-iphone-duo%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 149,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 151,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B6%D8%A8%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%AD%D9%83%D9%8A%D9%85",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B6%D8%A8%D8%A7%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%AD%D9%83%D9%8A%D9%85",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A-%D9%83%D9%88%D8%A8%D8%A7%D9%84%D8%AA---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A-%D9%83%D9%88%D8%A8%D8%A7%D9%84%D8%AA---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A-%D9%83%D9%88%D8%A8%D8%A7%D9%84%D8%AA---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%81%D8%B6%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%81%D8%B6%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A-2",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 151,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 153,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 151,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 152,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 148,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 155,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 154,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 155,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 148,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A3%D9%8A%D9%81%D9%88%D9%8614%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C5%D8%AC%D9%8A%D8%8C256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A3%D9%8A%D9%81%D9%88%D9%8614%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C5%D8%AC%D9%8A%D8%8C256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88--128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D9%86%D9%81%D8%AC%D8%B3%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88--256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 140,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14--128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%A8%D9%84-%D8%A7%D8%B5%D9%81%D8%B1-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2-%D9%88%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%84-%D8%A7%D8%B5%D9%81%D8%B1-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2-%D9%88%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+      "status": 429,
+      "ms": 139,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AD%D9%85%D8%B1",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C256%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AD%D9%85%D8%B1",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D9%86%D9%81%D8%AC%D8%B3%D9%8A",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%AD%D9%85%D8%B1",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C256-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%B5%D9%81%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C256-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%B5%D9%81%D8%B1-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C256-%D8%A7%D8%AD%D9%85%D8%B1",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "installments/index.php",
+      "status": 429,
+      "ms": 158,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3%D8%8C-256%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 429,
+      "ms": 159,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "account.php",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "trusted.php",
+      "status": 429,
+      "ms": 146,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "returns-policy.php",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "privacy-policy.php",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "special.php",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "checkout.php",
+      "status": 429,
+      "ms": 148,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "login.php",
+      "status": 429,
+      "ms": 152,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "register.php",
+      "status": 429,
+      "ms": 147,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "forgot-password.php",
+      "status": 429,
+      "ms": 143,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "orders.php",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "addresses.php",
+      "status": 429,
+      "ms": 141,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "contact.php",
+      "status": 429,
+      "ms": 142,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "favorites.php",
+      "status": 429,
+      "ms": 145,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "special.php?type=new&sort=newest&page=1",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "search.php",
+      "status": 429,
+      "ms": 148,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "special.php?type=new&sort=newest&page=2",
+      "status": 429,
+      "ms": 144,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    },
+    {
+      "path": "special.php?type=new&sort=newest&page=3",
+      "status": 429,
+      "ms": 154,
+      "errors": [],
+      "navigationError": 0,
+      "openDialogs": 0
+    }
+  ]
+}

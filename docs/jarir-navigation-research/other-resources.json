@@ -1,0 +1,522 @@
+[
+  {
+    "path": "./assets/images/svg/arrow_short.svg",
+    "status": 200,
+    "bytes": 223
+  },
+  {
+    "path": "/_fonts/1HhOH8HXoc3a68wtZXBpkKBFYsqSV-RclPloZhqdHkc-RUPMrHsDnDG0VtABcncXw31qbEhgMtXudTkl4Zim52c.woff2",
+    "status": 200,
+    "bytes": 14568
+  },
+  {
+    "path": "/_fonts/3ad8VQr19cJSo_lNjSaKglbJ2ZdMhDOr4l2P3ssAvsk-eMBe_T37nXldw_awjPLro3DEqdf5LR6d65HiTy2LDzo.woff2",
+    "status": 200,
+    "bytes": 7492
+  },
+  {
+    "path": "/_fonts/CEvhQbYSf4W0HklWaJrbDFzzq6YmzI3pB3xFzCKxBXI-YIXXJhY_n3N30ex3PExgaIblKvs8IjNFUZ796R6QwAA.woff2",
+    "status": 200,
+    "bytes": 14720
+  },
+  {
+    "path": "/_fonts/GiKJpZ_h6TcqkYifexFZz5wYt9VrB9sVpTdIPoRWPys-PqSxasJWBMq0cnFHTcFGoxsjJEVVl846uvTbHY_-mJw.woff2",
+    "status": 200,
+    "bytes": 7160
+  },
+  {
+    "path": "/_fonts/W9Vzxulvl0jgkiYgYGy1cFhg_JbWMQKjEGlmWssWKw8-IuoVrNvL6MDpzbviF04MMKq9lT9C_9t543T2fiI5Mts.woff2",
+    "status": 200,
+    "bytes": 13892
+  },
+  {
+    "path": "/_fonts/WpPIbkWnNKo-oTvJhnTWlTCuXs42s4u4qEC7PinZu3s-K_rR8I9EV-OyOUNsxS09zkmDdpfQMmSPmmFemo_8Ams.woff2",
+    "status": 200,
+    "bytes": 13824
+  },
+  {
+    "path": "/_fonts/Y5Zgi4DsNTn3kaAkQzS-eiEdCjQAYlQHIurVbFML3BY-pLruO5tvVRPhWAGMMyPwU6Gzqfjd7EymkQxKuzkzURQ.woff2",
+    "status": 200,
+    "bytes": 10228
+  },
+  {
+    "path": "/_fonts/_aMcwXqMFZq-B8YeWDHIV9Fs-Uff2Bl0T8RLdqraHXc-xFgb5xrPo_Fq3t5nJoujs-8Ax19nDQq203aW4YlGSOo.woff2",
+    "status": 200,
+    "bytes": 9536
+  },
+  {
+    "path": "/_fonts/b73Fei7utIUaUDT7WPKGSyGnBlX5HdXFYfpCEePLzkA-rLQU1_GZo9RnUWCfA05kgo3kU7wKd-CkiFGuIevLxC0.woff2",
+    "status": 200,
+    "bytes": 5704
+  },
+  {
+    "path": "/_fonts/gL9dsn0EMBp0z4672pDm-6pyH6zGddkfuP5tJ3ADDPk-EbwrglAotH_BaVZ_ylP0hz4Yv9E_7kN-Fun_DL3jAIg.woff2",
+    "status": 200,
+    "bytes": 5376
+  },
+  {
+    "path": "/_fonts/q6UpjtG1T0F1dIexEh6WqE6Y5PXTFHUaELgePDQkvGw-NqB4qpsqGg0sE_cePba1UsIxZ7auIAJoBPFgp8f7oSI.woff2",
+    "status": 200,
+    "bytes": 8976
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/AvenirArabic-Black.8gnsbKcn.otf",
+    "status": 200,
+    "bytes": 70836
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/AvenirArabic-Book.BmjyrPgL.woff2",
+    "status": 200,
+    "bytes": 38140
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/AvenirArabic-Heavy.SgRvAQBU.woff2",
+    "status": 200,
+    "bytes": 39344
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/AvenirArabic-Light.BNFkiENz.otf",
+    "status": 200,
+    "bytes": 67872
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/AvenirArabic-Light1.D0QBPugo.otf",
+    "status": 200,
+    "bytes": 67792
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/AvenirArabic-Medium.BH6dMalT.woff2",
+    "status": 200,
+    "bytes": 38308
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/CY8N2pCO.js.map",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/builds/latest.json",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0
+  },
+  {
+    "path": "/_nuxt/d2cb1d94/lB_5R51E.js.map",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0
+  },
+  {
+    "path": "/assets/Protection-tabby-tamara-en.png",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0
+  },
+  {
+    "path": "/assets/Protection-tamara-ar.png",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0
+  },
+  {
+    "path": "/assets/images/artWork-noTicket@3x.png",
+    "status": 200,
+    "bytes": 70559
+  },
+  {
+    "path": "/assets/images/deema.png",
+    "status": 200,
+    "bytes": 12018
+  },
+  {
+    "path": "/assets/images/default-category.png",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0
+  },
+  {
+    "path": "/assets/images/icons/clearance-offer.png",
+    "status": 200,
+    "bytes": 1168
+  },
+  {
+    "path": "/assets/images/icons/new-arrivals.png",
+    "status": 200,
+    "bytes": 2667
+  },
+  {
+    "path": "/assets/images/icons/renewed-products.png",
+    "status": 200,
+    "bytes": 4704
+  },
+  {
+    "path": "/assets/images/icons/trending-now.png",
+    "status": 200,
+    "bytes": 1981
+  },
+  {
+    "path": "/assets/images/icons/weekly-offers.png",
+    "status": 200,
+    "bytes": 3345
+  },
+  {
+    "path": "/assets/images/jarir-tradein-service.png",
+    "status": 200,
+    "bytes": 29800
+  },
+  {
+    "path": "/assets/images/location-store-blue.png",
+    "status": 200,
+    "bytes": 6216
+  },
+  {
+    "path": "/assets/images/location-store-red.png",
+    "status": 200,
+    "bytes": 3767
+  },
+  {
+    "path": "/assets/images/logo/jarir.svg",
+    "status": 200,
+    "bytes": 4070
+  },
+  {
+    "path": "/assets/images/logo/logo-small.svg",
+    "status": 200,
+    "bytes": 592
+  },
+  {
+    "path": "/assets/images/madfu-ar.png",
+    "status": 200,
+    "bytes": 12566
+  },
+  {
+    "path": "/assets/images/madfu-en.png",
+    "status": 200,
+    "bytes": 102870
+  },
+  {
+    "path": "/assets/images/no-product.png",
+    "status": 200,
+    "bytes": 22727
+  },
+  {
+    "path": "/assets/images/svg/apple-brand.svg",
+    "status": 200,
+    "bytes": 482
+  },
+  {
+    "path": "/assets/images/svg/arrow-down-filled.svg",
+    "status": 200,
+    "bytes": 255
+  },
+  {
+    "path": "/assets/images/svg/arrow-down.svg",
+    "status": 200,
+    "bytes": 277
+  },
+  {
+    "path": "/assets/images/svg/cancel.svg",
+    "status": 200,
+    "bytes": 405
+  },
+  {
+    "path": "/assets/images/svg/flag-bahrain-circle.svg",
+    "status": 200,
+    "bytes": 1137
+  },
+  {
+    "path": "/assets/images/svg/flag-kuwait-circle.svg",
+    "status": 200,
+    "bytes": 617
+  },
+  {
+    "path": "/assets/images/svg/flag-qatar-circle.svg",
+    "status": 200,
+    "bytes": 1397
+  },
+  {
+    "path": "/assets/images/svg/flag-uae-circle.svg",
+    "status": 200,
+    "bytes": 1141
+  },
+  {
+    "path": "/assets/images/svg/globe.svg",
+    "status": 200,
+    "bytes": 3111
+  },
+  {
+    "path": "/assets/images/svg/gps.svg",
+    "status": 200,
+    "bytes": 430
+  },
+  {
+    "path": "/assets/images/svg/language.svg",
+    "status": 200,
+    "bytes": 1349
+  },
+  {
+    "path": "/assets/images/svg/menu.svg",
+    "status": 200,
+    "bytes": 116
+  },
+  {
+    "path": "/assets/images/svg/pdf.svg",
+    "status": 200,
+    "bytes": 1578
+  },
+  {
+    "path": "/assets/images/svg/right_arrow.svg",
+    "status": 200,
+    "bytes": 261
+  },
+  {
+    "path": "/assets/images/svg/social/facebook.svg",
+    "status": 200,
+    "bytes": 1357
+  },
+  {
+    "path": "/assets/images/svg/social/instagram.svg",
+    "status": 200,
+    "bytes": 2286
+  },
+  {
+    "path": "/assets/images/svg/social/linkedin.svg",
+    "status": 200,
+    "bytes": 1716
+  },
+  {
+    "path": "/assets/images/svg/social/snapchat.svg",
+    "status": 200,
+    "bytes": 3747
+  },
+  {
+    "path": "/assets/images/svg/social/tiktok.svg",
+    "status": 200,
+    "bytes": 2716
+  },
+  {
+    "path": "/assets/images/svg/social/twitter.svg",
+    "status": 200,
+    "bytes": 635
+  },
+  {
+    "path": "/assets/images/svg/social/youtube.svg",
+    "status": 200,
+    "bytes": 531
+  },
+  {
+    "path": "/assets/images/svg/soft-bundle.svg",
+    "status": 200,
+    "bytes": 530
+  },
+  {
+    "path": "/assets/images/svg/store.svg",
+    "status": 200,
+    "bytes": 629
+  },
+  {
+    "path": "/assets/images/tabby-10-0-ar.png",
+    "status": 200,
+    "bytes": 8487
+  },
+  {
+    "path": "/assets/images/tabby-10-0-en.png",
+    "status": 200,
+    "bytes": 8935
+  },
+  {
+    "path": "/assets/images/tabby-12-ar.png",
+    "status": 200,
+    "bytes": 7068
+  },
+  {
+    "path": "/assets/images/tabby-12-en.png",
+    "status": 200,
+    "bytes": 7624
+  },
+  {
+    "path": "/assets/images/tabby-ar.png",
+    "status": 200,
+    "bytes": 11200
+  },
+  {
+    "path": "/assets/images/tabby-en.png",
+    "status": 200,
+    "bytes": 11233
+  },
+  {
+    "path": "/assets/images/tabby-tps.png",
+    "status": 200,
+    "bytes": 6952
+  },
+  {
+    "path": "/assets/images/tabby.png",
+    "status": 200,
+    "bytes": 27840
+  },
+  {
+    "path": "/assets/images/tamara-12-0-ar.png",
+    "status": 200,
+    "bytes": 11149
+  },
+  {
+    "path": "/assets/images/tamara-12-0-en.png",
+    "status": 200,
+    "bytes": 12440
+  },
+  {
+    "path": "/assets/images/tamara-12-ar.png",
+    "status": 200,
+    "bytes": 9521
+  },
+  {
+    "path": "/assets/images/tamara-12-en.png",
+    "status": 200,
+    "bytes": 11093
+  },
+  {
+    "path": "/assets/images/tamara-24-0-ar.png",
+    "status": 200,
+    "bytes": 11210
+  },
+  {
+    "path": "/assets/images/tamara-24-0-en.png",
+    "status": 200,
+    "bytes": 12458
+  },
+  {
+    "path": "/assets/images/tamara-4-ar.png",
+    "status": 200,
+    "bytes": 9381
+  },
+  {
+    "path": "/assets/images/tamara-4-en.png",
+    "status": 200,
+    "bytes": 10866
+  },
+  {
+    "path": "/assets/images/tamara-9-0-ar.png",
+    "status": 200,
+    "bytes": 11122
+  },
+  {
+    "path": "/assets/images/tamara-9-0-en.png",
+    "status": 200,
+    "bytes": 12335
+  },
+  {
+    "path": "/assets/images/tamara-ar.png",
+    "status": 200,
+    "bytes": 14692
+  },
+  {
+    "path": "/assets/images/tamara-en.png",
+    "status": 200,
+    "bytes": 14539
+  },
+  {
+    "path": "/assets/images/whatsapp-otp.png",
+    "status": 200,
+    "bytes": 13114
+  },
+  {
+    "path": "/assets/logo.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0
+  },
+  {
+    "path": "/assets/placeholder.png",
+    "status": 200,
+    "bytes": 59070
+  },
+  {
+    "path": "/fonts/saudi_riyal.woff2",
+    "status": 200,
+    "bytes": 776
+  },
+  {
+    "path": "/fonts/tajawal-bold.woff2",
+    "status": 200,
+    "bytes": 35044
+  },
+  {
+    "path": "/fonts/tajawal-light.woff2",
+    "status": 200,
+    "bytes": 32700
+  },
+  {
+    "path": "/fonts/tajawal-regular.woff2",
+    "status": 200,
+    "bytes": 32916
+  },
+  {
+    "path": "/fonts/uae_dirham.woff2",
+    "status": 200,
+    "bytes": 988
+  },
+  {
+    "path": "https://www.jarir.com/assets/images/logo/jarir-twitter-og.png",
+    "status": 200,
+    "bytes": 40037
+  },
+  {
+    "path": "https://www.jarir.com/assets/images/logo/jarir.svg",
+    "status": 200,
+    "bytes": 4070
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/0/6/c/9/06c9f50e148fff850cf082d8155f6a392a804e79_IconBooks.png",
+    "status": 200,
+    "bytes": 1273
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/1/1/9/2/1192b3c1d97d4cffe2c57e062a4044445dc4ead5_IconOfficeSupplies.png",
+    "status": 200,
+    "bytes": 1336
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/2/d/2/3/2d2308f6843fdb0600f0ee11147ec28f391bcaaf_IconLaptops.png",
+    "status": 200,
+    "bytes": 790
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/3/8/f/d/38fd59416ddc911e4c00566e198599949cc5cabc_IconGames.png",
+    "status": 200,
+    "bytes": 1174
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/4/a/8/9/4a89a356da5fcbaea4a38b76fd6679301307c2cb_IconSmartTV.png",
+    "status": 200,
+    "bytes": 876
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/5/2/9/5/52953aa96610a3c5aa0113c7059e2085f3ba593a_IconSmartphone.png",
+    "status": 200,
+    "bytes": 618
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/5/a/8/a/5a8a73337fe24391920a7190f2bdebf248ff5748_IconBags_TravelAccessories.png",
+    "status": 200,
+    "bytes": 981
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/6/5/c/c/65cc0f5d2fe28f01888a3b2834c3f2bef070f25b_IconToys.png",
+    "status": 200,
+    "bytes": 1361
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/6/9/4/e/694e86a51e807d8506881188c7de619cb23f93b8_digitalcards.png",
+    "status": 200,
+    "bytes": 1119
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/7/8/e/f/78ef263b386ab84d08bd34f43711e8076cd1866f_IconMusic.png",
+    "status": 200,
+    "bytes": 1232
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/d/2/3/7/d2372a1613ac4afc32d32574648679d1372bb5d5_school.png",
+    "status": 200,
+    "bytes": 894
+  },
+  {
+    "path": "https://www.jarir.com/cdn-cgi/image/fit=contain,width=36,height=36,quality=85,metadata=none,format=auto/https://ak-asset.jarir.com/akeneo-prod/catalog/e/e/f/4/eef4defed9e9cdc3708eff65a25c49d90d86a0ee_Icon_Arts_Crafts.png",
+    "status": 200,
+    "bytes": 1257
+  }
+]

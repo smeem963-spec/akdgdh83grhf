@@ -1,0 +1,195 @@
+html body .store-product-preview {
+ --pdp-details-gap:clamp(16px,4vw,24px);
+ --pdp-details-purchase-overlap:clamp(16px,3vh,28px);
+ --pdp-header-height:var(--sj-header-height,62px);
+}
+html body .store-product-preview .pdp-reference-layout {
+ box-sizing:border-box;
+ min-block-size:calc(100vh - var(--pdp-header-height) - var(--pdp-details-gap) - var(--pdp-details-purchase-overlap));
+ min-block-size:calc(100lvh - var(--pdp-header-height) - var(--pdp-details-gap) - var(--pdp-details-purchase-overlap));
+}
+/* Confined to the product details component; four tiles remain in one RTL row. */
+html body .store-product-preview .pdp-details {
+ --details-blue:#0756ad;
+ --details-border:#8bb8ec;
+ --details-fill:#f2f4fb;
+ --details-selected-border:#06458d;
+ display:block;clear:both;box-sizing:border-box;width:100%;
+ margin:var(--pdp-details-gap) 0 0;padding:0;font-family:'Tajawal',sans-serif;
+ scroll-margin-block-start:calc(var(--pdp-header-height) + 12px);
+ color:#16191d;text-align:start;
+}
+html body .store-product-preview .pdp-details h2 {
+ margin:0 0 22px;padding:0;border:0;font:500 22px/1.5 'Tajawal',sans-serif;color:inherit;
+}
+html body .store-product-preview .pdp-details-tabs {
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;
+ margin:0;padding:0 3px;align-items:stretch;
+}
+html body .store-product-preview .pdp-details-tab {
+ position:relative;display:grid;grid-template-rows:26px 1fr;row-gap:6px;align-items:start;justify-items:start;
+ box-sizing:border-box;min-width:0;min-height:0;height:clamp(88px,21vw,104px);
+ margin:0;padding:8px 9px 9px;border:1px solid var(--details-border);border-radius:10px;
+ background:var(--details-fill);box-shadow:none;outline:none;-webkit-tap-highlight-color:transparent;color:#000;
+ font:400 clamp(11px,3.2vw,17px)/1.6 'Tajawal',sans-serif;text-align:start;cursor:pointer;
+ transition:background-color 160ms ease,border-color 160ms ease;
+}
+html body .store-product-preview .pdp-details-tab svg {
+ display:block;flex:none;width:26px;height:26px;
+ margin:0;color:var(--details-blue);
+}
+html body .store-product-preview .pdp-details-tab > span {display:block;width:100%;color:#000}
+html body .store-product-preview .pdp-details-tab > span > span {display:block;color:#000}
+html body .store-product-preview .pdp-details-tab[aria-pressed="true"] {
+ border-color:var(--details-selected-border);
+}
+html body .store-product-preview .pdp-details-tab[aria-pressed="true"]::after {
+ content:'';position:absolute;bottom:-6px;left:50%;
+ width:10px;height:10px;box-sizing:border-box;
+ border-right:1px solid var(--details-selected-border);
+ border-bottom:1px solid var(--details-selected-border);
+ background:var(--details-fill);transform:translateX(-50%) rotate(45deg);
+ pointer-events:none;
+}
+/* Focus uses the existing border, without an extra ring or tap overlay. */
+html body .store-product-preview .pdp-details-tab:is(:focus,:focus-visible,:active) {
+ outline:none;box-shadow:none;
+}
+html body .store-product-preview .pdp-details-tab:focus-visible {
+ border-color:var(--details-selected-border);
+}
+@media(prefers-reduced-motion:reduce) {
+ html body .store-product-preview .pdp-details-tab {transition:none}
+}
+
+/* The reference uses one full-width RTL table, with labels on the right. */
+html body .store-product-preview .pdp-specifications[hidden] {display:none!important}
+html body .store-product-preview .pdp-specifications {
+ display:block;box-sizing:border-box;width:100%;margin:12px 0 0;padding:0;
+ overflow:hidden;border:1px solid #dce4ef;border-radius:10px;
+ background:#fff;color:#16191d;
+}
+html body .store-product-preview .pdp-specifications table {
+ width:100%;margin:0;border:0;border-collapse:separate;border-spacing:0;table-layout:fixed;
+ direction:rtl;background:#fff;color:inherit;
+ font:500 14px/1.6 'Tajawal',sans-serif;
+}
+html body .store-product-preview .pdp-specifications-label {width:31.5%}
+html body .store-product-preview .pdp-specifications col:last-child {width:68.5%}
+html body .store-product-preview .pdp-specifications th,
+html body .store-product-preview .pdp-specifications td {
+ box-sizing:border-box;height:40px;padding:7px 10px;border:0;border-bottom:1px solid #f0f2f6;
+ vertical-align:middle;text-align:right;white-space:normal;overflow-wrap:anywhere;
+ font:inherit;color:inherit;box-shadow:none;
+}
+html body .store-product-preview .pdp-specifications th {background:#f7f8fd}
+/* Short cells stay compact; long content gets at most three lines before scrolling. */
+html body .store-product-preview .pdp-specifications th > span,
+html body .store-product-preview .pdp-specifications td > bdi {
+ display:block;box-sizing:border-box;width:100%;max-height:67.2px;
+ overflow:auto;overflow-wrap:anywhere;white-space:normal;text-align:right;
+ align-content:safe center;
+}
+html body .store-product-preview .pdp-specifications [tabindex="0"]:focus-visible {
+ outline:2px solid var(--details-selected-border);outline-offset:-2px;
+}
+html body .store-product-preview .pdp-specifications td {background:#FFFFFF}
+html body .store-product-preview .pdp-specifications tr:last-child > * {border-bottom-color:transparent}
+html body .store-product-preview .pdp-specifications bdi {white-space:normal;overflow-wrap:anywhere}
+html body .store-product-preview .pdp-specifications-caption {
+ position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+}
+html body .store-product-preview .pdp-specifications-empty {
+ margin:0;padding:18px;color:#63738a;font:400 14px/1.8 'Tajawal',sans-serif;text-align:start;
+}
+@media(min-width:768px) {
+ html body .store-product-preview .pdp-specifications th,
+ html body .store-product-preview .pdp-specifications td {padding:7px 14px}
+}
+
+/* A comfortable, uniform row height for specifications only. Long text scrolls. */
+html body .store-product-preview .pdp-specifications:not(.pdp-warranty) th,
+html body .store-product-preview .pdp-specifications:not(.pdp-warranty) td {height:60px}
+html body .store-product-preview .pdp-specifications:not(.pdp-warranty) th > span,
+html body .store-product-preview .pdp-specifications:not(.pdp-warranty) td > bdi {max-height:44.8px}
+
+/* Both table panels retain their soft expandable frame. */
+html body .store-product-preview .pdp-specifications.is-expandable {border:0;border-radius:0}
+html body .store-product-preview .pdp-table-frame {
+ overflow:hidden;border:1px solid #dce4ef;border-radius:10px;background:#fff;
+}
+html body .store-product-preview .pdp-specifications tr[hidden] {display:none!important}
+html body .store-product-preview .pdp-table-toggle {
+ display:block;width:auto;min-height:34px;margin:5px 0 0 auto;padding:5px 2px;
+ border:0;border-radius:4px;background:transparent;box-shadow:none;color:#164f89;
+ font:500 14px/1.6 'Tajawal',sans-serif;text-align:right;cursor:pointer;
+}
+html body .store-product-preview .pdp-specifications:not(.pdp-warranty) .pdp-table-toggle {font-weight:600}
+html body .store-product-preview .pdp-table-toggle:hover {text-decoration:underline}
+html body .store-product-preview .pdp-table-toggle:focus-visible {
+ outline:2px solid var(--details-selected-border);outline-offset:2px;
+}
+@media(max-width:374px) {
+ html body .store-product-preview .pdp-specifications table {font-size:13px}
+ html body .store-product-preview .pdp-specifications th,
+ html body .store-product-preview .pdp-specifications td {padding:7px 8px}
+}
+
+html body .store-product-preview .pdp-additional[hidden] {display:none!important}
+html body .store-product-preview .pdp-additional {
+ box-sizing:border-box;width:100%;margin:12px 0 0;padding:12px;
+ border:1.5px solid var(--details-selected-border);border-radius:13px;background:#fff;
+}
+html body .store-product-preview .pdp-additional .pdp-specifications-empty {padding:6px}
+html body .store-product-preview .pdp-additional-link {
+ display:flex;flex-direction:column;gap:12px;align-items:stretch;
+ color:var(--details-selected-border);text-decoration:none;
+}
+html body .store-product-preview .pdp-additional-label {
+ display:block;align-self:stretch;padding:4px 8px;background:transparent;text-align:right;direction:rtl;
+ position:relative;z-index:1;
+ color:var(--details-selected-border);font:500 clamp(17px,4vw,23px)/1.6 'Tajawal',sans-serif;
+}
+/* Keep the label's original flow space so the frame and artwork never move.
+   Only its white caption follows the contained image's upper-right corner. */
+html body .store-product-preview .pdp-additional-caption {
+ display:inline-flex;align-items:baseline;gap:8px;direction:rtl;background:#fff;
+ transform:translate(var(--additional-caption-x, 0px),var(--additional-caption-y, 0px));
+}
+html body .store-product-preview .pdp-additional-caption::after {
+ content:'>';display:block;direction:ltr;unicode-bidi:isolate;
+ color:inherit;font:inherit;
+}
+/* Reserve the exact original image footprint, independently of its smaller artwork. */
+html body .store-product-preview .pdp-additional-artwork {
+ display:block;position:relative;flex:none;width:100%;
+}
+html body .store-product-preview .pdp-additional-link img {
+ position:absolute;top:calc(50% - var(--additional-label-offset, 0px));left:50%;
+ transform:translate(-50%,-50%);display:block;width:100%;height:50%;max-height:320px;
+ max-width:100%;margin:0;object-fit:contain;
+}
+html body .store-product-preview .pdp-additional-link:focus-visible {
+ outline:2px solid var(--details-selected-border);outline-offset:4px;border-radius:4px;
+}
+html body .store-product-preview .pdp-additional-link:hover .pdp-additional-label {text-decoration:underline}
+
+/* Warranty shares every table dimension and type rule with specifications. */
+html body .store-product-preview .pdp-warranty {color:#000}
+html body .store-product-preview .pdp-warranty a,
+html body .store-product-preview .pdp-warranty a:visited {color:var(--details-blue);text-decoration:underline}
+
+/* Reference text link directly below the capacity and color summary. */
+html body .store-product-preview .pdp-reference-info .pdp-more-link {
+ display:flex;align-items:center;justify-content:flex-start;gap:6px;
+ width:fit-content;max-width:100%;margin:2px 0 0;padding:0;
+ border:0;border-radius:0;background:transparent;box-shadow:none;
+ color:#164f89;font:500 14px/1.5 'Tajawal',sans-serif;
+ text-decoration:none;cursor:pointer;
+}
+html body .store-product-preview .pdp-reference-info .pdp-more-link svg {
+ display:block;flex:none;width:11px;height:7px;color:inherit;translate:0 -.2em;
+}
+html body .store-product-preview .pdp-reference-info .pdp-more-link:focus-visible {
+ outline:2px solid #164f89;outline-offset:3px;
+}

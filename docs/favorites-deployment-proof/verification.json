@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-11-22T08:04:15.773Z",
+  "origin": "https://identical-online-store.netlify.app",
+  "deployment": "6b02a04294a6a06e2b0bdf71",
+  "device": "Chromium with Pixel 7 emulation; not a physical phone",
+  "responseInterception": false,
+  "steps": [
+    "Open production storefront and click product heart",
+    "Click visible mobile favorites navigation",
+    "Open production note dialog and capture screenshot",
+    "Reload production and confirm saved note",
+    "Select quantity two and add to production cart",
+    "Remove isolated visitor cart item",
+    "Repeat home-to-favorites navigation three times",
+    "Remove isolated visitor favorite and verify empty state"
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "release": "20261122-favorites-navigation-4",
+  "visual": {
+    "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+    "release": "20261122-favorites-navigation-4",
+    "design": "jarir-reference-v3",
+    "sharedNavigation": true,
+    "legacyNavigation": false,
+    "width": 412,
+    "scrollWidth": 412,
+    "oversizedSvg": 0,
+    "openDialogs": 0,
+    "cardCount": 1,
+    "priceColor": "rgb(223, 0, 9)"
+  },
+  "serviceWorkers": 0,
+  "completed": true,
+  "finishedAt": "2026-11-22T08:04:27.118Z"
+}

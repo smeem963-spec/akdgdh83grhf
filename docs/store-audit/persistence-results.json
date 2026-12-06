@@ -1,0 +1,13 @@
+{
+  "scope": "Isolated Chromium regression with simulated HTTP 503/200 responses; not a deployed database test.",
+  "rollback": true,
+  "noticeCount": 1,
+  "serialized": true,
+  "finalValue": true,
+  "noPending": true,
+  "wishlistUI": {
+    "failureRestored": true,
+    "added": true,
+    "removed": true
+  }
+}

@@ -1,0 +1,6 @@
+/* Preserve the reference card styling with the requested responsive column counts. */
+.products-section .products-grid {display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;width:100%;overflow:visible!important;flex-wrap:unset}
+.products-section .products-grid .product-card {width:100%;min-width:0;max-width:none;flex-basis:auto}
+@media(min-width:1280px){.products-section .products-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:900px){.products-section .products-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.products-section .products-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}

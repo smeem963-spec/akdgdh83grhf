@@ -1,0 +1,1 @@
+ALTER TABLE "store_preferences" ADD COLUMN "account_dark_mode" boolean;

@@ -1,0 +1,79 @@
+[
+  {
+    "file": "docs/jarir-navigation-research/originals/account.svg",
+    "source": "https://www.jarir.com/assets/images/svg/account.svg",
+    "bytes": 1688,
+    "sha256": "2624efa8075b5b1b90a3cfebd57af0a9b1bdac5aea0fb0b5a93697336597ad1d",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/account-fill.svg",
+    "source": "https://www.jarir.com/assets/images/svg/account-fill.svg",
+    "bytes": 1402,
+    "sha256": "df20f527fe3e72a32e31d3c67a24a46fec562d6e5e8ba890fb10baa79c97d32a",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/profile.svg",
+    "source": "https://www.jarir.com/assets/images/svg/profile.svg",
+    "bytes": 868,
+    "sha256": "42915f771bb98a2e7fe6ff3dffe1c50892dc8d7d89a4c0dabe04733f0b2990c6",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/cart.svg",
+    "source": "https://www.jarir.com/assets/images/svg/cart.svg",
+    "bytes": 1123,
+    "sha256": "54e76ffe036fbb8a5283c899ecc693f4467af15ed64c95374956abc4f50de7ee",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/cart-product.svg",
+    "source": "https://www.jarir.com/assets/images/svg/cart-product.svg",
+    "bytes": 1045,
+    "sha256": "85ffa95d81f2ecdd60af58813e359f520139365075da38aa0c45990236a73303",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/heart-outline.svg",
+    "source": "https://www.jarir.com/assets/images/svg/heart-outline.svg",
+    "bytes": 433,
+    "sha256": "f6271c855ad66d2268c361fd08c8ed4d575d6ca87ec7dc876a0589c6724b15cb",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/heart.svg",
+    "source": "https://www.jarir.com/assets/images/svg/heart.svg",
+    "bytes": 322,
+    "sha256": "e9dc2b599d84ecbbfa22c36fe2459d7b6e512fee6ce6daf614481cc0d18845c8",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/wishlist.svg",
+    "source": "https://www.jarir.com/assets/images/svg/wishlist.svg",
+    "bytes": 329,
+    "sha256": "ac851df8bc8464a63cfef6dfd27ab642ca77eda2383486688154f616ef120d1e",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/menu.svg",
+    "source": "https://www.jarir.com/assets/images/svg/menu.svg",
+    "bytes": 116,
+    "sha256": "f40ff50997d582c6755f09a32aaa22f74da349d3a3bbabc2802f27ed60367456",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/gridView.svg",
+    "source": "https://www.jarir.com/assets/images/svg/gridView.svg",
+    "bytes": 479,
+    "sha256": "72a0958e095079d30a92942bfe77296faa148b9f9f102f6ed2703a3494e0ac49",
+    "native_app_navigation_match": "unverified"
+  },
+  {
+    "file": "docs/jarir-navigation-research/originals/list.svg",
+    "source": "https://www.jarir.com/assets/images/svg/list.svg",
+    "bytes": 1189,
+    "sha256": "0b0ca9e576b7da0947bf0aa7ce80049080848765986ec330419fc999f3ed6d43",
+    "native_app_navigation_match": "unverified"
+  }
+]

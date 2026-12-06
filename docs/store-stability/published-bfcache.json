@@ -1,0 +1,40 @@
+{
+  "mode": "published",
+  "scope": "Unmodified actual customer domain",
+  "steps": [
+    {
+      "label": "note opened by click",
+      "path": "/favorites.php",
+      "search": "?lang=ar",
+      "bodyClass": "store-favorites favorites-page",
+      "searchVisible": false,
+      "open": [
+        "fav-dialog"
+      ],
+      "cards": 1,
+      "legacy": 0,
+      "price": "rgb(223, 0, 9)",
+      "notice": false,
+      "duplicateScripts": []
+    },
+    {
+      "label": "actual native back restore",
+      "path": "/favorites.php",
+      "search": "?lang=ar",
+      "bodyClass": "store-favorites favorites-page",
+      "searchVisible": false,
+      "open": [],
+      "cards": 1,
+      "legacy": 0,
+      "price": "rgb(223, 0, 9)",
+      "notice": false,
+      "duplicateScripts": []
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "serviceWorker": {
+    "controlled": false,
+    "registrations": 0
+  }
+}

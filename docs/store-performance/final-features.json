@@ -1,0 +1,41 @@
+{
+  "scope": "Final browser files intercepted over live production HTML/API, Pixel 7 emulation. No payment or account creation.",
+  "steps": [
+    {
+      "name": "Internal product/favorites navigation and browser back/forward",
+      "passed": true
+    },
+    {
+      "name": "Search open, type, results, back and forward",
+      "passed": true
+    },
+    {
+      "name": "Product image popup opens, advances and closes",
+      "passed": true
+    },
+    {
+      "name": "Add to cart, quantity increase/decrease, removal cancel and confirm",
+      "passed": true
+    },
+    {
+      "name": "Repeated navigation leaves no unexpected popup or error and preserves document",
+      "passed": true
+    },
+    {
+      "name": "Cached product invalidates after favorite writes",
+      "passed": true
+    },
+    {
+      "name": "Rapid superseded navigation settles without error or reload",
+      "passed": true
+    },
+    {
+      "name": "Clean isolated visitor cart",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "consoleErrors": [],
+  "nativeLoads": 1
+}

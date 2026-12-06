@@ -1,0 +1,34 @@
+{
+  "mode": "preview",
+  "scope": "Local repairs intercepted over published HTML and real APIs; not deployed",
+  "steps": [
+    {
+      "label": "server state hydrated before controller mount",
+      "path": "/favorites.php",
+      "search": "?lang=ar",
+      "bodyClass": "store-favorites favorites-page",
+      "searchVisible": false,
+      "open": [],
+      "cards": 1,
+      "legacy": 0,
+      "price": "rgb(223, 0, 9)",
+      "notice": false,
+      "duplicateScripts": []
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "probe": {
+    "controllerRead": [
+      307
+    ],
+    "hydrated": [
+      307
+    ],
+    "renderedCards": 1
+  },
+  "serviceWorker": {
+    "controlled": false,
+    "registrations": 0
+  }
+}

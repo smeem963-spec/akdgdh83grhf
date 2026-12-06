@@ -1,0 +1,5022 @@
+{
+  "at": "2026-11-22T06:21:41.893Z",
+  "device": "Chromium Pixel 7 emulation; no throttling. Rows without testedOrigin used customer domain; remaining rows used published deploy permalink after customer-domain TLS failures.",
+  "rows": [
+    {
+      "route": "index.php",
+      "status": 200,
+      "elapsedMs": 2562,
+      "metrics": {
+        "ttfbMs": 1090.800000000003,
+        "domContentLoadedMs": 2308.600000000006,
+        "loadMs": 2309.2000000000116,
+        "decodedHtml": 2031121,
+        "encodedHtml": 113883,
+        "images": 1202,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "cart.php",
+      "status": 200,
+      "elapsedMs": 474,
+      "metrics": {
+        "ttfbMs": 107.90000000000873,
+        "domContentLoadedMs": 219.60000000000582,
+        "loadMs": 221.10000000000582,
+        "decodedHtml": 364733,
+        "encodedHtml": 58949,
+        "images": 15,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "special.php?type=new",
+      "status": 200,
+      "elapsedMs": 513,
+      "metrics": {
+        "ttfbMs": 130.30000000001746,
+        "domContentLoadedMs": 254.90000000002328,
+        "loadMs": 259.70000000001164,
+        "decodedHtml": 457036,
+        "encodedHtml": 64388,
+        "images": 98,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "special.php?type=renewed",
+      "status": 200,
+      "elapsedMs": 2206,
+      "metrics": {
+        "ttfbMs": 1849.8999999999942,
+        "domContentLoadedMs": 1951.8999999999942,
+        "loadMs": 1952.7999999999884,
+        "decodedHtml": 362786,
+        "encodedHtml": 58166,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "special.php?type=exclusive",
+      "status": 200,
+      "elapsedMs": 476,
+      "metrics": {
+        "ttfbMs": 123.90000000002328,
+        "domContentLoadedMs": 222.10000000000582,
+        "loadMs": 222.90000000002328,
+        "decodedHtml": 362766,
+        "encodedHtml": 58186,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=18",
+      "status": 200,
+      "elapsedMs": 624,
+      "metrics": {
+        "ttfbMs": 177.20000000001164,
+        "domContentLoadedMs": 370.30000000001746,
+        "loadMs": 372.3999999999942,
+        "decodedHtml": 363322,
+        "encodedHtml": 58222,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=17-4",
+      "status": 200,
+      "elapsedMs": 422,
+      "metrics": {
+        "ttfbMs": 101.5,
+        "domContentLoadedMs": 168,
+        "loadMs": 169,
+        "decodedHtml": 363328,
+        "encodedHtml": 58174,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=16-4",
+      "status": 200,
+      "elapsedMs": 450,
+      "metrics": {
+        "ttfbMs": 111.60000000000582,
+        "domContentLoadedMs": 184,
+        "loadMs": 197.5,
+        "decodedHtml": 363328,
+        "encodedHtml": 58191,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=15-4",
+      "status": 200,
+      "elapsedMs": 449,
+      "metrics": {
+        "ttfbMs": 94.89999999999418,
+        "domContentLoadedMs": 189.59999999997672,
+        "loadMs": 195.89999999999418,
+        "decodedHtml": 363328,
+        "encodedHtml": 58191,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=14-4",
+      "status": 200,
+      "elapsedMs": 743,
+      "metrics": {
+        "ttfbMs": 369.0999999999767,
+        "domContentLoadedMs": 486.29999999998836,
+        "loadMs": 491.0999999999767,
+        "decodedHtml": 363328,
+        "encodedHtml": 58209,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=cat-6ac399675df03",
+      "status": 200,
+      "elapsedMs": 446,
+      "metrics": {
+        "ttfbMs": 98,
+        "domContentLoadedMs": 191.70000000001164,
+        "loadMs": 193.70000000001164,
+        "decodedHtml": 363430,
+        "encodedHtml": 58317,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=18-2",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 130.5,
+        "domContentLoadedMs": 254.29999999998836,
+        "loadMs": 254.29999999998836,
+        "decodedHtml": 460207,
+        "encodedHtml": 64472,
+        "images": 98,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=18-3",
+      "status": 200,
+      "elapsedMs": 586,
+      "metrics": {
+        "ttfbMs": 197.70000000001164,
+        "domContentLoadedMs": 319.30000000001746,
+        "loadMs": 332.1000000000058,
+        "decodedHtml": 457726,
+        "encodedHtml": 64337,
+        "images": 98,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=apple-iphone-duo",
+      "status": 200,
+      "elapsedMs": 494,
+      "metrics": {
+        "ttfbMs": 122.79999999998836,
+        "domContentLoadedMs": 232.60000000000582,
+        "loadMs": 239.5,
+        "decodedHtml": 411715,
+        "encodedHtml": 60847,
+        "images": 54,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=17-3",
+      "status": 200,
+      "elapsedMs": 585,
+      "metrics": {
+        "ttfbMs": 190.10000000000582,
+        "domContentLoadedMs": 333.70000000001164,
+        "loadMs": 333.79999999998836,
+        "decodedHtml": 421484,
+        "encodedHtml": 61089,
+        "images": 68,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=17-2",
+      "status": 200,
+      "elapsedMs": 487,
+      "metrics": {
+        "ttfbMs": 131.69999999998254,
+        "domContentLoadedMs": 224.79999999998836,
+        "loadMs": 233.60000000000582,
+        "decodedHtml": 419783,
+        "encodedHtml": 60967,
+        "images": 68,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=17",
+      "status": 200,
+      "elapsedMs": 490,
+      "metrics": {
+        "ttfbMs": 135.20000000001164,
+        "domContentLoadedMs": 228.20000000001164,
+        "loadMs": 236.80000000001746,
+        "decodedHtml": 430662,
+        "encodedHtml": 61243,
+        "images": 84,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=17-air",
+      "status": 200,
+      "elapsedMs": 784,
+      "metrics": {
+        "ttfbMs": 409.20000000001164,
+        "domContentLoadedMs": 523.5,
+        "loadMs": 532.2000000000116,
+        "decodedHtml": 442214,
+        "encodedHtml": 61319,
+        "images": 98,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=26",
+      "status": 200,
+      "elapsedMs": 557,
+      "metrics": {
+        "ttfbMs": 129.29999999998836,
+        "domContentLoadedMs": 283.79999999998836,
+        "loadMs": 303.79999999998836,
+        "decodedHtml": 444293,
+        "encodedHtml": 61428,
+        "images": 74,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=25",
+      "status": 200,
+      "elapsedMs": 525,
+      "metrics": {
+        "ttfbMs": 116.80000000001746,
+        "domContentLoadedMs": 248.20000000001164,
+        "loadMs": 268.6000000000058,
+        "decodedHtml": 420314,
+        "encodedHtml": 61061,
+        "images": 62,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=24",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 114.10000000000582,
+        "domContentLoadedMs": 238.39999999999418,
+        "loadMs": 253.79999999998836,
+        "decodedHtml": 412547,
+        "encodedHtml": 60693,
+        "images": 38,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=16-3",
+      "status": 200,
+      "elapsedMs": 483,
+      "metrics": {
+        "ttfbMs": 143.19999999998254,
+        "domContentLoadedMs": 230.10000000000582,
+        "loadMs": 230.29999999998836,
+        "decodedHtml": 440464,
+        "encodedHtml": 61318,
+        "images": 74,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=16-2",
+      "status": 200,
+      "elapsedMs": 493,
+      "metrics": {
+        "ttfbMs": 145,
+        "domContentLoadedMs": 238.5,
+        "loadMs": 241.29999999998836,
+        "decodedHtml": 439305,
+        "encodedHtml": 61385,
+        "images": 74,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=16",
+      "status": 200,
+      "elapsedMs": 551,
+      "metrics": {
+        "ttfbMs": 135.79999999998836,
+        "domContentLoadedMs": 231.10000000000582,
+        "loadMs": 298.79999999998836,
+        "decodedHtml": 437896,
+        "encodedHtml": 61249,
+        "images": 86,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=16-plus",
+      "status": 200,
+      "elapsedMs": 537,
+      "metrics": {
+        "ttfbMs": 188.90000000002328,
+        "domContentLoadedMs": 283.9000000000233,
+        "loadMs": 284.1000000000058,
+        "decodedHtml": 432991,
+        "encodedHtml": 61439,
+        "images": 71,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=15-3",
+      "status": 200,
+      "elapsedMs": 485,
+      "metrics": {
+        "ttfbMs": 126.5,
+        "domContentLoadedMs": 232.89999999999418,
+        "loadMs": 233.20000000001164,
+        "decodedHtml": 418277,
+        "encodedHtml": 60802,
+        "images": 38,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=15-2",
+      "status": 200,
+      "elapsedMs": 453,
+      "metrics": {
+        "ttfbMs": 120.5,
+        "domContentLoadedMs": 200,
+        "loadMs": 200,
+        "decodedHtml": 416885,
+        "encodedHtml": 61026,
+        "images": 38,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=15",
+      "status": 200,
+      "elapsedMs": 503,
+      "metrics": {
+        "ttfbMs": 151,
+        "domContentLoadedMs": 247.39999999999418,
+        "loadMs": 250.20000000001164,
+        "decodedHtml": 426231,
+        "encodedHtml": 61154,
+        "images": 58,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=15-plus",
+      "status": 200,
+      "elapsedMs": 1120,
+      "metrics": {
+        "ttfbMs": 780.2000000000116,
+        "domContentLoadedMs": 868.2000000000116,
+        "loadMs": 868.3000000000175,
+        "decodedHtml": 414058,
+        "encodedHtml": 60644,
+        "images": 38,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=14-3",
+      "status": 200,
+      "elapsedMs": 460,
+      "metrics": {
+        "ttfbMs": 116.39999999999418,
+        "domContentLoadedMs": 208.20000000001164,
+        "loadMs": 208.39999999999418,
+        "decodedHtml": 415700,
+        "encodedHtml": 60971,
+        "images": 38,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=14-2",
+      "status": 200,
+      "elapsedMs": 452,
+      "metrics": {
+        "ttfbMs": 110.69999999998254,
+        "domContentLoadedMs": 197.60000000000582,
+        "loadMs": 199.5,
+        "decodedHtml": 396331,
+        "encodedHtml": 60423,
+        "images": 30,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=14",
+      "status": 200,
+      "elapsedMs": 530,
+      "metrics": {
+        "ttfbMs": 185.79999999998836,
+        "domContentLoadedMs": 274.5,
+        "loadMs": 276.0999999999767,
+        "decodedHtml": 399774,
+        "encodedHtml": 60735,
+        "images": 32,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "category.php?slug=14-plus",
+      "status": 200,
+      "elapsedMs": 468,
+      "metrics": {
+        "ttfbMs": 129.69999999998254,
+        "domContentLoadedMs": 214.29999999998836,
+        "loadMs": 214.29999999998836,
+        "decodedHtml": 410697,
+        "encodedHtml": 60845,
+        "images": 38,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "payments.php",
+      "status": 200,
+      "elapsedMs": 421,
+      "metrics": {
+        "ttfbMs": 88.20000000001164,
+        "domContentLoadedMs": 165.5,
+        "loadMs": 167.60000000000582,
+        "decodedHtml": 363136,
+        "encodedHtml": 58370,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 766,
+      "metrics": {
+        "ttfbMs": 172.89999999999418,
+        "domContentLoadedMs": 391.3999999999942,
+        "loadMs": 513.1000000000058,
+        "decodedHtml": 421031,
+        "encodedHtml": 67456,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 564,
+      "metrics": {
+        "ttfbMs": 193.89999999999418,
+        "domContentLoadedMs": 310.79999999998836,
+        "loadMs": 311,
+        "decodedHtml": 420441,
+        "encodedHtml": 67189,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 487,
+      "metrics": {
+        "ttfbMs": 136.79999999998836,
+        "domContentLoadedMs": 235.39999999999418,
+        "loadMs": 235.5,
+        "decodedHtml": 419667,
+        "encodedHtml": 67140,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 497,
+      "metrics": {
+        "ttfbMs": 147.5,
+        "domContentLoadedMs": 244.60000000000582,
+        "loadMs": 244.60000000000582,
+        "decodedHtml": 420877,
+        "encodedHtml": 67148,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 519,
+      "metrics": {
+        "ttfbMs": 171.20000000001164,
+        "domContentLoadedMs": 265.3999999999942,
+        "loadMs": 266.80000000001746,
+        "decodedHtml": 421548,
+        "encodedHtml": 67323,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 560,
+      "metrics": {
+        "ttfbMs": 201,
+        "domContentLoadedMs": 306.0999999999767,
+        "loadMs": 306.5,
+        "decodedHtml": 421477,
+        "encodedHtml": 67179,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 493,
+      "metrics": {
+        "ttfbMs": 140.90000000002328,
+        "domContentLoadedMs": 237.40000000002328,
+        "loadMs": 240,
+        "decodedHtml": 420941,
+        "encodedHtml": 67196,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 491,
+      "metrics": {
+        "ttfbMs": 138,
+        "domContentLoadedMs": 232.70000000001164,
+        "loadMs": 238.10000000000582,
+        "decodedHtml": 419814,
+        "encodedHtml": 67388,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 577,
+      "metrics": {
+        "ttfbMs": 222.59999999997672,
+        "domContentLoadedMs": 323.8999999999942,
+        "loadMs": 324.29999999998836,
+        "decodedHtml": 419150,
+        "encodedHtml": 67198,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 529,
+      "metrics": {
+        "ttfbMs": 142.70000000001164,
+        "domContentLoadedMs": 259.1000000000058,
+        "loadMs": 262.1000000000058,
+        "decodedHtml": 419873,
+        "encodedHtml": 67198,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 494,
+      "metrics": {
+        "ttfbMs": 148.5,
+        "domContentLoadedMs": 238,
+        "loadMs": 239.79999999998836,
+        "decodedHtml": 421352,
+        "encodedHtml": 67109,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 498,
+      "metrics": {
+        "ttfbMs": 163.89999999999418,
+        "domContentLoadedMs": 245.39999999999418,
+        "loadMs": 245.39999999999418,
+        "decodedHtml": 419070,
+        "encodedHtml": 67039,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 152.70000000001164,
+        "domContentLoadedMs": 255.10000000000582,
+        "loadMs": 255.30000000001746,
+        "decodedHtml": 421020,
+        "encodedHtml": 67460,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 148.80000000001746,
+        "domContentLoadedMs": 248.20000000001164,
+        "loadMs": 253.39999999999418,
+        "decodedHtml": 419280,
+        "encodedHtml": 67235,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 506,
+      "metrics": {
+        "ttfbMs": 140.89999999999418,
+        "domContentLoadedMs": 251.39999999999418,
+        "loadMs": 253.60000000000582,
+        "decodedHtml": 419620,
+        "encodedHtml": 67017,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 512,
+      "metrics": {
+        "ttfbMs": 147.39999999999418,
+        "domContentLoadedMs": 251.5,
+        "loadMs": 259.20000000001164,
+        "decodedHtml": 420870,
+        "encodedHtml": 67173,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 499,
+      "metrics": {
+        "ttfbMs": 151.90000000002328,
+        "domContentLoadedMs": 247,
+        "loadMs": 247.30000000001746,
+        "decodedHtml": 421163,
+        "encodedHtml": 67114,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 550,
+      "metrics": {
+        "ttfbMs": 190.5,
+        "domContentLoadedMs": 294.80000000001746,
+        "loadMs": 297.5,
+        "decodedHtml": 419023,
+        "encodedHtml": 67158,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 480,
+      "metrics": {
+        "ttfbMs": 140.80000000001746,
+        "domContentLoadedMs": 224.60000000000582,
+        "loadMs": 226.10000000000582,
+        "decodedHtml": 419391,
+        "encodedHtml": 67163,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 484,
+      "metrics": {
+        "ttfbMs": 148.09999999997672,
+        "domContentLoadedMs": 230.79999999998836,
+        "loadMs": 232.29999999998836,
+        "decodedHtml": 421266,
+        "encodedHtml": 67261,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 525,
+      "metrics": {
+        "ttfbMs": 157.59999999997672,
+        "domContentLoadedMs": 270,
+        "loadMs": 272.8999999999942,
+        "decodedHtml": 420659,
+        "encodedHtml": 67352,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 492,
+      "metrics": {
+        "ttfbMs": 150,
+        "domContentLoadedMs": 235.60000000000582,
+        "loadMs": 237.80000000001746,
+        "decodedHtml": 420814,
+        "encodedHtml": 67410,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 542,
+      "metrics": {
+        "ttfbMs": 200.5,
+        "domContentLoadedMs": 286.1000000000058,
+        "loadMs": 288.8999999999942,
+        "decodedHtml": 420577,
+        "encodedHtml": 67375,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 494,
+      "metrics": {
+        "ttfbMs": 150.70000000001164,
+        "domContentLoadedMs": 238.20000000001164,
+        "loadMs": 240.39999999999418,
+        "decodedHtml": 420053,
+        "encodedHtml": 67394,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 495,
+      "metrics": {
+        "ttfbMs": 135.70000000001164,
+        "domContentLoadedMs": 236.79999999998836,
+        "loadMs": 238.89999999999418,
+        "decodedHtml": 419991,
+        "encodedHtml": 67132,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 505,
+      "metrics": {
+        "ttfbMs": 147.59999999997672,
+        "domContentLoadedMs": 246.39999999999418,
+        "loadMs": 249.59999999997672,
+        "decodedHtml": 420006,
+        "encodedHtml": 67122,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 481,
+      "metrics": {
+        "ttfbMs": 134.89999999999418,
+        "domContentLoadedMs": 225.39999999999418,
+        "loadMs": 227.39999999999418,
+        "decodedHtml": 418626,
+        "encodedHtml": 67004,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 517,
+      "metrics": {
+        "ttfbMs": 157.39999999999418,
+        "domContentLoadedMs": 260.70000000001164,
+        "loadMs": 263.79999999998836,
+        "decodedHtml": 419435,
+        "encodedHtml": 67212,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 486,
+      "metrics": {
+        "ttfbMs": 142.10000000000582,
+        "domContentLoadedMs": 233.60000000000582,
+        "loadMs": 234.20000000001164,
+        "decodedHtml": 421148,
+        "encodedHtml": 67063,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%AC%D9%84%D9%8A%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 524,
+      "metrics": {
+        "ttfbMs": 162.20000000001164,
+        "domContentLoadedMs": 271.6000000000058,
+        "loadMs": 271.6000000000058,
+        "decodedHtml": 419384,
+        "encodedHtml": 67113,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 499,
+      "metrics": {
+        "ttfbMs": 155,
+        "domContentLoadedMs": 245.5,
+        "loadMs": 247.5,
+        "decodedHtml": 420957,
+        "encodedHtml": 67037,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 488,
+      "metrics": {
+        "ttfbMs": 140.60000000000582,
+        "domContentLoadedMs": 228,
+        "loadMs": 236.10000000000582,
+        "decodedHtml": 418750,
+        "encodedHtml": 67169,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 200,
+      "elapsedMs": 627,
+      "metrics": {
+        "ttfbMs": 133.09999999997672,
+        "domContentLoadedMs": 226.29999999998836,
+        "loadMs": 373.69999999998254,
+        "decodedHtml": 418715,
+        "encodedHtml": 66939,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 146,
+        "domContentLoadedMs": 253.39999999999418,
+        "loadMs": 254,
+        "decodedHtml": 417562,
+        "encodedHtml": 66926,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 200,
+      "elapsedMs": 530,
+      "metrics": {
+        "ttfbMs": 186.69999999998254,
+        "domContentLoadedMs": 276.79999999998836,
+        "loadMs": 276.8999999999942,
+        "decodedHtml": 419921,
+        "encodedHtml": 66825,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 200,
+      "elapsedMs": 493,
+      "metrics": {
+        "ttfbMs": 138.29999999998836,
+        "domContentLoadedMs": 234.19999999998254,
+        "loadMs": 238.89999999999418,
+        "decodedHtml": 418327,
+        "encodedHtml": 66947,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 200,
+      "elapsedMs": 502,
+      "metrics": {
+        "ttfbMs": 146.89999999999418,
+        "domContentLoadedMs": 244.89999999999418,
+        "loadMs": 246.60000000000582,
+        "decodedHtml": 417592,
+        "encodedHtml": 66765,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 200,
+      "elapsedMs": 491,
+      "metrics": {
+        "ttfbMs": 133.60000000000582,
+        "domContentLoadedMs": 234.70000000001164,
+        "loadMs": 237.89999999999418,
+        "decodedHtml": 417655,
+        "encodedHtml": 66922,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%B3%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D9%84",
+      "status": 200,
+      "elapsedMs": 538,
+      "metrics": {
+        "ttfbMs": 158.09999999997672,
+        "domContentLoadedMs": 281.8999999999942,
+        "loadMs": 284.5999999999767,
+        "decodedHtml": 419840,
+        "encodedHtml": 66765,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=apple-iphone-duo%D8%8C-2-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%AC%D9%88%D9%85",
+      "status": 200,
+      "elapsedMs": 493,
+      "metrics": {
+        "ttfbMs": 131.70000000001164,
+        "domContentLoadedMs": 239.40000000002328,
+        "loadMs": 239.40000000002328,
+        "decodedHtml": 418765,
+        "encodedHtml": 66844,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 200,
+      "elapsedMs": 772,
+      "metrics": {
+        "ttfbMs": 264.8999999999942,
+        "domContentLoadedMs": 397.30000000001746,
+        "loadMs": 520,
+        "decodedHtml": 419866,
+        "encodedHtml": 66860,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 1147,
+      "metrics": {
+        "ttfbMs": 785.8999999999942,
+        "domContentLoadedMs": 894.3999999999942,
+        "loadMs": 894.6000000000058,
+        "decodedHtml": 418053,
+        "encodedHtml": 66825,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 200,
+      "elapsedMs": 879,
+      "metrics": {
+        "ttfbMs": 523,
+        "domContentLoadedMs": 626.8999999999942,
+        "loadMs": 627,
+        "decodedHtml": 419050,
+        "encodedHtml": 66886,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 200,
+      "elapsedMs": 508,
+      "metrics": {
+        "ttfbMs": 155.29999999998836,
+        "domContentLoadedMs": 241.29999999998836,
+        "loadMs": 254.19999999998254,
+        "decodedHtml": 421008,
+        "encodedHtml": 66827,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 494,
+      "metrics": {
+        "ttfbMs": 134.5,
+        "domContentLoadedMs": 240.30000000001746,
+        "loadMs": 241.70000000001164,
+        "decodedHtml": 418030,
+        "encodedHtml": 66885,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 200,
+      "elapsedMs": 509,
+      "metrics": {
+        "ttfbMs": 147.19999999998254,
+        "domContentLoadedMs": 254.39999999999418,
+        "loadMs": 254.5,
+        "decodedHtml": 419880,
+        "encodedHtml": 66887,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 200,
+      "elapsedMs": 496,
+      "metrics": {
+        "ttfbMs": 137.80000000001746,
+        "domContentLoadedMs": 236.90000000002328,
+        "loadMs": 242.40000000002328,
+        "decodedHtml": 420354,
+        "encodedHtml": 66827,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 739,
+      "metrics": {
+        "ttfbMs": 378.79999999998836,
+        "domContentLoadedMs": 481.9000000000233,
+        "loadMs": 487.4000000000233,
+        "decodedHtml": 417998,
+        "encodedHtml": 66935,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 133.59999999997672,
+        "domContentLoadedMs": 250.09999999997672,
+        "loadMs": 253.20000000001164,
+        "decodedHtml": 419532,
+        "encodedHtml": 66897,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 200,
+      "elapsedMs": 491,
+      "metrics": {
+        "ttfbMs": 141.70000000001164,
+        "domContentLoadedMs": 237.20000000001164,
+        "loadMs": 237.60000000003492,
+        "decodedHtml": 418299,
+        "encodedHtml": 66845,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 482,
+      "metrics": {
+        "ttfbMs": 139.59999999997672,
+        "domContentLoadedMs": 230,
+        "loadMs": 230.29999999998836,
+        "decodedHtml": 417765,
+        "encodedHtml": 66882,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 200,
+      "elapsedMs": 485,
+      "metrics": {
+        "ttfbMs": 131.80000000004657,
+        "domContentLoadedMs": 229.40000000002328,
+        "loadMs": 231,
+        "decodedHtml": 419327,
+        "encodedHtml": 66923,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 200,
+      "elapsedMs": 504,
+      "metrics": {
+        "ttfbMs": 146.59999999997672,
+        "domContentLoadedMs": 252.59999999997672,
+        "loadMs": 252.79999999998836,
+        "decodedHtml": 418958,
+        "encodedHtml": 66848,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 483,
+      "metrics": {
+        "ttfbMs": 146.19999999995343,
+        "domContentLoadedMs": 227.89999999996508,
+        "loadMs": 229.59999999997672,
+        "decodedHtml": 418327,
+        "encodedHtml": 66910,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 200,
+      "elapsedMs": 519,
+      "metrics": {
+        "ttfbMs": 143.5,
+        "domContentLoadedMs": 260.5,
+        "loadMs": 262.8999999999651,
+        "decodedHtml": 418892,
+        "encodedHtml": 66972,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A8%D8%B1%D8%AA%D9%82%D8%A7%D9%84%D9%8A-%D9%83%D9%88%D9%86%D9%8A",
+      "status": 200,
+      "elapsedMs": 482,
+      "metrics": {
+        "ttfbMs": 140.29999999998836,
+        "domContentLoadedMs": 229.40000000002328,
+        "loadMs": 230.90000000002328,
+        "decodedHtml": 418911,
+        "encodedHtml": 66872,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D9%81%D8%B6%D9%8A",
+      "status": 200,
+      "elapsedMs": 500,
+      "metrics": {
+        "ttfbMs": 139.90000000002328,
+        "domContentLoadedMs": 247.40000000002328,
+        "loadMs": 247.59999999997672,
+        "decodedHtml": 418797,
+        "encodedHtml": 66750,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A8%D8%B1%D9%88-%D8%8C-%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%BA%D8%A7%D9%85%D9%82",
+      "status": 200,
+      "elapsedMs": 505,
+      "metrics": {
+        "ttfbMs": 151.80000000004657,
+        "domContentLoadedMs": 247.40000000002328,
+        "loadMs": 250.90000000002328,
+        "decodedHtml": 418098,
+        "encodedHtml": 66856,
+        "images": 25,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 650,
+      "metrics": {
+        "ttfbMs": 133.09999999997672,
+        "domContentLoadedMs": 239.5,
+        "loadMs": 397.5,
+        "decodedHtml": 419457,
+        "encodedHtml": 66778,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 200,
+      "elapsedMs": 517,
+      "metrics": {
+        "ttfbMs": 147.89999999996508,
+        "domContentLoadedMs": 255,
+        "loadMs": 262.29999999998836,
+        "decodedHtml": 418388,
+        "encodedHtml": 66726,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B6%D8%A8%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 487,
+      "metrics": {
+        "ttfbMs": 136.60000000003492,
+        "domContentLoadedMs": 233.60000000003492,
+        "loadMs": 235.20000000001164,
+        "decodedHtml": 418752,
+        "encodedHtml": 66867,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%AD%D9%83%D9%8A%D9%85",
+      "status": 200,
+      "elapsedMs": 492,
+      "metrics": {
+        "ttfbMs": 154.79999999998836,
+        "domContentLoadedMs": 236.79999999998836,
+        "loadMs": 239.29999999998836,
+        "decodedHtml": 420929,
+        "encodedHtml": 66886,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1",
+      "status": 200,
+      "elapsedMs": 485,
+      "metrics": {
+        "ttfbMs": 129.89999999996508,
+        "domContentLoadedMs": 231.29999999998836,
+        "loadMs": 231.59999999997672,
+        "decodedHtml": 418551,
+        "encodedHtml": 66972,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 502,
+      "metrics": {
+        "ttfbMs": 154.09999999997672,
+        "domContentLoadedMs": 248.70000000001164,
+        "loadMs": 250.09999999997672,
+        "decodedHtml": 419459,
+        "encodedHtml": 66751,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 200,
+      "elapsedMs": 482,
+      "metrics": {
+        "ttfbMs": 131.20000000001164,
+        "domContentLoadedMs": 228.40000000002328,
+        "loadMs": 230.20000000001164,
+        "decodedHtml": 418921,
+        "encodedHtml": 66777,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B6%D8%A8%D8%A7%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 718,
+      "metrics": {
+        "ttfbMs": 350.0999999999767,
+        "domContentLoadedMs": 465.79999999998836,
+        "loadMs": 466,
+        "decodedHtml": 420695,
+        "encodedHtml": 67037,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%AD%D9%83%D9%8A%D9%85",
+      "status": 200,
+      "elapsedMs": 483,
+      "metrics": {
+        "ttfbMs": 136.29999999998836,
+        "domContentLoadedMs": 229.19999999995343,
+        "loadMs": 230.79999999998836,
+        "decodedHtml": 418313,
+        "encodedHtml": 66892,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D9%84%D8%A7%D9%81%D9%86%D8%AF%D8%B1",
+      "status": 200,
+      "elapsedMs": 1221,
+      "metrics": {
+        "ttfbMs": 813.5999999999767,
+        "domContentLoadedMs": 967.0999999999767,
+        "loadMs": 968.1999999999534,
+        "decodedHtml": 419635,
+        "encodedHtml": 66938,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 1792,
+      "metrics": {
+        "ttfbMs": 1307.7999999999884,
+        "domContentLoadedMs": 1410.0999999999767,
+        "loadMs": 1528,
+        "decodedHtml": 414068,
+        "encodedHtml": 65651,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 200,
+      "elapsedMs": 840,
+      "metrics": {
+        "ttfbMs": 483.3999999999651,
+        "domContentLoadedMs": 582.5999999999767,
+        "loadMs": 584.2999999999884,
+        "decodedHtml": 414221,
+        "encodedHtml": 65822,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 498,
+      "metrics": {
+        "ttfbMs": 156.39999999996508,
+        "domContentLoadedMs": 246.69999999995343,
+        "loadMs": 246.79999999998836,
+        "decodedHtml": 412991,
+        "encodedHtml": 65706,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 200,
+      "elapsedMs": 471,
+      "metrics": {
+        "ttfbMs": 122.90000000002328,
+        "domContentLoadedMs": 217.5,
+        "loadMs": 218.79999999998836,
+        "decodedHtml": 412422,
+        "encodedHtml": 65594,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 550,
+      "metrics": {
+        "ttfbMs": 167.80000000004657,
+        "domContentLoadedMs": 291.80000000004657,
+        "loadMs": 296.6000000000349,
+        "decodedHtml": 412460,
+        "encodedHtml": 65608,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 200,
+      "elapsedMs": 475,
+      "metrics": {
+        "ttfbMs": 122,
+        "domContentLoadedMs": 215.30000000004657,
+        "loadMs": 219.70000000001164,
+        "decodedHtml": 413843,
+        "encodedHtml": 65725,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 697,
+      "metrics": {
+        "ttfbMs": 332.29999999998836,
+        "domContentLoadedMs": 444.79999999998836,
+        "loadMs": 444.9000000000233,
+        "decodedHtml": 414195,
+        "encodedHtml": 65781,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 200,
+      "elapsedMs": 494,
+      "metrics": {
+        "ttfbMs": 126.60000000003492,
+        "domContentLoadedMs": 235.90000000002328,
+        "loadMs": 242.40000000002328,
+        "decodedHtml": 412457,
+        "encodedHtml": 65653,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 482,
+      "metrics": {
+        "ttfbMs": 133.40000000002328,
+        "domContentLoadedMs": 229.40000000002328,
+        "loadMs": 229.40000000002328,
+        "decodedHtml": 414863,
+        "encodedHtml": 65910,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "status": 200,
+      "elapsedMs": 519,
+      "metrics": {
+        "ttfbMs": 173.20000000001164,
+        "domContentLoadedMs": 257.70000000001164,
+        "loadMs": 266.20000000001164,
+        "decodedHtml": 413528,
+        "encodedHtml": 65633,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "status": 200,
+      "elapsedMs": 488,
+      "metrics": {
+        "ttfbMs": 129.70000000001164,
+        "domContentLoadedMs": 234.90000000002328,
+        "loadMs": 235,
+        "decodedHtml": 414810,
+        "encodedHtml": 65722,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-17-%D8%A5%D9%8A%D8%B1-%D8%8C%D8%A7%D8%A8%D9%84-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "status": 200,
+      "elapsedMs": 516,
+      "metrics": {
+        "ttfbMs": 147.79999999998836,
+        "domContentLoadedMs": 253.59999999997672,
+        "loadMs": 258.20000000001164,
+        "decodedHtml": 414207,
+        "encodedHtml": 65777,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 584,
+      "metrics": {
+        "ttfbMs": 149.89999999996508,
+        "domContentLoadedMs": 255.89999999996508,
+        "loadMs": 331.29999999998836,
+        "decodedHtml": 421171,
+        "encodedHtml": 67158,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 574,
+      "metrics": {
+        "ttfbMs": 144.80000000004657,
+        "domContentLoadedMs": 243.20000000001164,
+        "loadMs": 322,
+        "decodedHtml": 419097,
+        "encodedHtml": 66842,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A-%D9%83%D9%88%D8%A8%D8%A7%D9%84%D8%AA---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 571,
+      "metrics": {
+        "ttfbMs": 135.5,
+        "domContentLoadedMs": 232.79999999998836,
+        "loadMs": 318,
+        "decodedHtml": 421393,
+        "encodedHtml": 67192,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF---256-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 572,
+      "metrics": {
+        "ttfbMs": 147.60000000003492,
+        "domContentLoadedMs": 246.40000000002328,
+        "loadMs": 318.9000000000233,
+        "decodedHtml": 419146,
+        "encodedHtml": 67110,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 498,
+      "metrics": {
+        "ttfbMs": 153.89999999996508,
+        "domContentLoadedMs": 244.09999999997672,
+        "loadMs": 245.20000000001164,
+        "decodedHtml": 421833,
+        "encodedHtml": 67181,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 501,
+      "metrics": {
+        "ttfbMs": 161.5,
+        "domContentLoadedMs": 247.90000000002328,
+        "loadMs": 247.90000000002328,
+        "decodedHtml": 418988,
+        "encodedHtml": 66954,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A-%D9%83%D9%88%D8%A8%D8%A7%D9%84%D8%AA---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 494,
+      "metrics": {
+        "ttfbMs": 145.40000000002328,
+        "domContentLoadedMs": 241.5,
+        "loadMs": 241.90000000002328,
+        "decodedHtml": 420275,
+        "encodedHtml": 66993,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF---512-%D8%AC%D9%8A%D8%AC%D8%A7--%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 496,
+      "metrics": {
+        "ttfbMs": 147.60000000003492,
+        "domContentLoadedMs": 241.30000000004657,
+        "loadMs": 242.80000000004657,
+        "decodedHtml": 421393,
+        "encodedHtml": 66962,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 872,
+      "metrics": {
+        "ttfbMs": 501.0999999999767,
+        "domContentLoadedMs": 615.5,
+        "loadMs": 617.6999999999534,
+        "decodedHtml": 420562,
+        "encodedHtml": 67254,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 566,
+      "metrics": {
+        "ttfbMs": 147.29999999998836,
+        "domContentLoadedMs": 235.09999999997672,
+        "loadMs": 312.69999999995343,
+        "decodedHtml": 418970,
+        "encodedHtml": 66762,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A-%D9%83%D9%88%D8%A8%D8%A7%D9%84%D8%AA---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 497,
+      "metrics": {
+        "ttfbMs": 129.59999999997672,
+        "domContentLoadedMs": 241.19999999995343,
+        "loadMs": 245.09999999997672,
+        "decodedHtml": 420764,
+        "encodedHtml": 67132,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-26-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF---1-%D8%AA%D9%8A%D8%B1%D8%A7---%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7",
+      "status": 200,
+      "elapsedMs": 473,
+      "metrics": {
+        "ttfbMs": 128.09999999997672,
+        "domContentLoadedMs": 218.59999999997672,
+        "loadMs": 220,
+        "decodedHtml": 419071,
+        "encodedHtml": 66892,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%81%D8%B6%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 200,
+      "elapsedMs": 562,
+      "metrics": {
+        "ttfbMs": 130.29999999998836,
+        "domContentLoadedMs": 240.90000000002328,
+        "loadMs": 308.79999999998836,
+        "decodedHtml": 420144,
+        "encodedHtml": 67097,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 581,
+      "metrics": {
+        "ttfbMs": 147.29999999998836,
+        "domContentLoadedMs": 236.20000000001164,
+        "loadMs": 329.4000000000233,
+        "decodedHtml": 420992,
+        "encodedHtml": 67076,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85",
+      "status": 200,
+      "elapsedMs": 558,
+      "metrics": {
+        "ttfbMs": 131.70000000001164,
+        "domContentLoadedMs": 230.40000000002328,
+        "loadMs": 306.79999999998836,
+        "decodedHtml": 422444,
+        "encodedHtml": 67187,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 552,
+      "metrics": {
+        "ttfbMs": 130,
+        "domContentLoadedMs": 229.29999999998836,
+        "loadMs": 299.5,
+        "decodedHtml": 420605,
+        "encodedHtml": 66859,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%81%D8%B6%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "status": 200,
+      "elapsedMs": 488,
+      "metrics": {
+        "ttfbMs": 132.40000000002328,
+        "domContentLoadedMs": 235.29999999998836,
+        "loadMs": 235.70000000001164,
+        "decodedHtml": 419577,
+        "encodedHtml": 66900,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%B3%D9%85%D8%A7%D9%88%D9%8A-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85",
+      "status": 200,
+      "elapsedMs": 484,
+      "metrics": {
+        "ttfbMs": 132.29999999998836,
+        "domContentLoadedMs": 227.39999999996508,
+        "loadMs": 230.5,
+        "decodedHtml": 421914,
+        "encodedHtml": 67102,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 504,
+      "metrics": {
+        "ttfbMs": 145.10000000003492,
+        "domContentLoadedMs": 251.29999999998836,
+        "loadMs": 251.60000000003492,
+        "decodedHtml": 419794,
+        "encodedHtml": 66927,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D8%A7%D9%84%D9%83%D8%B3%D9%8A-s25-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D8%A7%D9%8A%D8%AA-%D8%8C-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 514,
+      "metrics": {
+        "ttfbMs": 138.20000000001164,
+        "domContentLoadedMs": 254.59999999997672,
+        "loadMs": 255.09999999997672,
+        "decodedHtml": 419865,
+        "encodedHtml": 66949,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 1398,
+      "metrics": {
+        "ttfbMs": 961.2000000000116,
+        "domContentLoadedMs": 1063.2000000000116,
+        "loadMs": 1144.2000000000116,
+        "decodedHtml": 410394,
+        "encodedHtml": 65597,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 467,
+      "metrics": {
+        "ttfbMs": 121,
+        "domContentLoadedMs": 212.79999999998836,
+        "loadMs": 214.20000000001164,
+        "decodedHtml": 411014,
+        "encodedHtml": 65662,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 200,
+      "elapsedMs": 1329,
+      "metrics": {
+        "ttfbMs": 946.5,
+        "domContentLoadedMs": 1070.100000000035,
+        "loadMs": 1075.5,
+        "decodedHtml": 410534,
+        "encodedHtml": 65578,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B5%D9%81%D8%B1",
+      "status": 200,
+      "elapsedMs": 501,
+      "metrics": {
+        "ttfbMs": 145.40000000002328,
+        "domContentLoadedMs": 246.10000000003492,
+        "loadMs": 247.5,
+        "decodedHtml": 412081,
+        "encodedHtml": 65523,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 1137,
+      "metrics": {
+        "ttfbMs": 762,
+        "domContentLoadedMs": 879.2000000000116,
+        "loadMs": 884.6000000000349,
+        "decodedHtml": 417225,
+        "encodedHtml": 66607,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B3%D9%88%D8%AF",
+      "status": 200,
+      "elapsedMs": 530,
+      "metrics": {
+        "ttfbMs": 143.70000000001164,
+        "domContentLoadedMs": 276.5999999999767,
+        "loadMs": 276.5999999999767,
+        "decodedHtml": 416657,
+        "encodedHtml": 66980,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "status": 200,
+      "elapsedMs": 529,
+      "metrics": {
+        "ttfbMs": 161.39999999996508,
+        "domContentLoadedMs": 271.0999999999767,
+        "loadMs": 274,
+        "decodedHtml": 417354,
+        "encodedHtml": 66873,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B5%D9%81%D8%B1",
+      "status": 200,
+      "elapsedMs": 511,
+      "metrics": {
+        "ttfbMs": 134,
+        "domContentLoadedMs": 258.80000000004657,
+        "loadMs": 258.80000000004657,
+        "decodedHtml": 418053,
+        "encodedHtml": 67106,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "status": 200,
+      "elapsedMs": 480,
+      "metrics": {
+        "ttfbMs": 137.30000000004657,
+        "domContentLoadedMs": 224.90000000002328,
+        "loadMs": 226.5,
+        "decodedHtml": 417354,
+        "encodedHtml": 66738,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 819,
+      "metrics": {
+        "ttfbMs": 253.30000000004657,
+        "domContentLoadedMs": 562.6000000000349,
+        "loadMs": 564,
+        "decodedHtml": 418710,
+        "encodedHtml": 66909,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 523,
+      "metrics": {
+        "ttfbMs": 159.70000000001164,
+        "domContentLoadedMs": 266.6000000000349,
+        "loadMs": 270.1000000000349,
+        "decodedHtml": 418125,
+        "encodedHtml": 66968,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%D8%AC-%D8%AC%D9%84%D8%A7%D9%83%D8%B3%D9%8A-%D8%A5%D8%B3-24-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-512-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A3%D8%B5%D9%81%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 518,
+      "metrics": {
+        "ttfbMs": 141.70000000001164,
+        "domContentLoadedMs": 260.29999999998836,
+        "loadMs": 262.5999999999767,
+        "decodedHtml": 417907,
+        "encodedHtml": 66981,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 611,
+      "metrics": {
+        "ttfbMs": 156.20000000001164,
+        "domContentLoadedMs": 266.9000000000233,
+        "loadMs": 358.4000000000233,
+        "decodedHtml": 421893,
+        "encodedHtml": 66875,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 515,
+      "metrics": {
+        "ttfbMs": 136.09999999997672,
+        "domContentLoadedMs": 259.0999999999767,
+        "loadMs": 261.0999999999767,
+        "decodedHtml": 420765,
+        "encodedHtml": 67074,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 526,
+      "metrics": {
+        "ttfbMs": 144.90000000002328,
+        "domContentLoadedMs": 262.4000000000233,
+        "loadMs": 271.79999999998836,
+        "decodedHtml": 418775,
+        "encodedHtml": 66945,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 506,
+      "metrics": {
+        "ttfbMs": 144.09999999997672,
+        "domContentLoadedMs": 246.19999999995343,
+        "loadMs": 252.19999999995343,
+        "decodedHtml": 419560,
+        "encodedHtml": 67149,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 512,
+      "metrics": {
+        "ttfbMs": 152.29999999998836,
+        "domContentLoadedMs": 258,
+        "loadMs": 259.9000000000233,
+        "decodedHtml": 418611,
+        "encodedHtml": 66937,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 546,
+      "metrics": {
+        "ttfbMs": 144.5,
+        "domContentLoadedMs": 291.6000000000349,
+        "loadMs": 294.20000000001164,
+        "decodedHtml": 419255,
+        "encodedHtml": 67073,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 542,
+      "metrics": {
+        "ttfbMs": 140.79999999998836,
+        "domContentLoadedMs": 284.79999999998836,
+        "loadMs": 287.3999999999651,
+        "decodedHtml": 419235,
+        "encodedHtml": 67081,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 588,
+      "metrics": {
+        "ttfbMs": 227,
+        "domContentLoadedMs": 336.0999999999767,
+        "loadMs": 336.29999999998836,
+        "decodedHtml": 420310,
+        "encodedHtml": 67067,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 1178,
+      "metrics": {
+        "ttfbMs": 794.9000000000233,
+        "domContentLoadedMs": 917.3000000000466,
+        "loadMs": 917.4000000000233,
+        "decodedHtml": 419709,
+        "encodedHtml": 67070,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 563,
+      "metrics": {
+        "ttfbMs": 174.90000000002328,
+        "domContentLoadedMs": 299.70000000001164,
+        "loadMs": 309.79999999998836,
+        "decodedHtml": 420699,
+        "encodedHtml": 67003,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 1187,
+      "metrics": {
+        "ttfbMs": 739.7000000000116,
+        "domContentLoadedMs": 924.6000000000349,
+        "loadMs": 924.7000000000116,
+        "decodedHtml": 419689,
+        "encodedHtml": 66957,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 1343,
+      "metrics": {
+        "ttfbMs": 909.3000000000466,
+        "domContentLoadedMs": 1063.600000000035,
+        "loadMs": 1066.2000000000116,
+        "decodedHtml": 419174,
+        "encodedHtml": 66936,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 1074,
+      "metrics": {
+        "ttfbMs": 640,
+        "domContentLoadedMs": 815.9000000000233,
+        "loadMs": 821.2000000000116,
+        "decodedHtml": 420448,
+        "encodedHtml": 67007,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 546,
+      "metrics": {
+        "ttfbMs": 182.40000000002328,
+        "domContentLoadedMs": 290.6000000000349,
+        "loadMs": 294.1000000000349,
+        "decodedHtml": 418627,
+        "encodedHtml": 67027,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 532,
+      "metrics": {
+        "ttfbMs": 172.70000000001164,
+        "domContentLoadedMs": 273.1000000000349,
+        "loadMs": 278.4000000000233,
+        "decodedHtml": 419204,
+        "encodedHtml": 66972,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 1210,
+      "metrics": {
+        "ttfbMs": 819.5999999999767,
+        "domContentLoadedMs": 954.7999999999884,
+        "loadMs": 957.2999999999884,
+        "decodedHtml": 419755,
+        "encodedHtml": 66918,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 567,
+      "metrics": {
+        "ttfbMs": 190.09999999997672,
+        "domContentLoadedMs": 311.20000000001164,
+        "loadMs": 313.70000000001164,
+        "decodedHtml": 418482,
+        "encodedHtml": 66894,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 988,
+      "metrics": {
+        "ttfbMs": 611,
+        "domContentLoadedMs": 729.5999999999767,
+        "loadMs": 732.9000000000233,
+        "decodedHtml": 419749,
+        "encodedHtml": 66921,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 512,
+      "metrics": {
+        "ttfbMs": 129.90000000002328,
+        "domContentLoadedMs": 238.20000000001164,
+        "loadMs": 259,
+        "decodedHtml": 420906,
+        "encodedHtml": 66935,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 510,
+      "metrics": {
+        "ttfbMs": 130,
+        "domContentLoadedMs": 256.29999999998836,
+        "loadMs": 256.79999999998836,
+        "decodedHtml": 420406,
+        "encodedHtml": 67132,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 520,
+      "metrics": {
+        "ttfbMs": 131.79999999998836,
+        "domContentLoadedMs": 265.70000000001164,
+        "loadMs": 267.6000000000349,
+        "decodedHtml": 420894,
+        "encodedHtml": 66941,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 502,
+      "metrics": {
+        "ttfbMs": 136.20000000001164,
+        "domContentLoadedMs": 246.29999999998836,
+        "loadMs": 248.70000000001164,
+        "decodedHtml": 420628,
+        "encodedHtml": 67032,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 143.5,
+        "domContentLoadedMs": 254.40000000002328,
+        "loadMs": 254.70000000001164,
+        "decodedHtml": 419211,
+        "encodedHtml": 66956,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 557,
+      "metrics": {
+        "ttfbMs": 192.79999999998836,
+        "domContentLoadedMs": 296.8999999999651,
+        "loadMs": 304.5,
+        "decodedHtml": 419256,
+        "encodedHtml": 67094,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 535,
+      "metrics": {
+        "ttfbMs": 169.09999999997672,
+        "domContentLoadedMs": 281.8999999999651,
+        "loadMs": 282.0999999999767,
+        "decodedHtml": 419646,
+        "encodedHtml": 66986,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 527,
+      "metrics": {
+        "ttfbMs": 158,
+        "domContentLoadedMs": 268.29999999998836,
+        "loadMs": 273.70000000001164,
+        "decodedHtml": 419130,
+        "encodedHtml": 67095,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 509,
+      "metrics": {
+        "ttfbMs": 131.5,
+        "domContentLoadedMs": 246,
+        "loadMs": 255.79999999998836,
+        "decodedHtml": 419744,
+        "encodedHtml": 67097,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 524,
+      "metrics": {
+        "ttfbMs": 163.89999999996508,
+        "domContentLoadedMs": 266.3999999999651,
+        "loadMs": 269.19999999995343,
+        "decodedHtml": 420637,
+        "encodedHtml": 67088,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 611,
+      "metrics": {
+        "ttfbMs": 128.90000000002328,
+        "domContentLoadedMs": 248.5,
+        "loadMs": 356.30000000004657,
+        "decodedHtml": 419422,
+        "encodedHtml": 66858,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 509,
+      "metrics": {
+        "ttfbMs": 133.80000000004657,
+        "domContentLoadedMs": 255,
+        "loadMs": 256.70000000001164,
+        "decodedHtml": 420338,
+        "encodedHtml": 66925,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 496,
+      "metrics": {
+        "ttfbMs": 142,
+        "domContentLoadedMs": 242.59999999997672,
+        "loadMs": 244,
+        "decodedHtml": 418701,
+        "encodedHtml": 66973,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 509,
+      "metrics": {
+        "ttfbMs": 133.20000000001164,
+        "domContentLoadedMs": 256,
+        "loadMs": 256.20000000001164,
+        "decodedHtml": 419333,
+        "encodedHtml": 66912,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 571,
+      "metrics": {
+        "ttfbMs": 187.69999999995343,
+        "domContentLoadedMs": 312.5999999999767,
+        "loadMs": 314.3999999999651,
+        "decodedHtml": 417560,
+        "encodedHtml": 66822,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 508,
+      "metrics": {
+        "ttfbMs": 144.20000000001164,
+        "domContentLoadedMs": 250.70000000001164,
+        "loadMs": 253.10000000003492,
+        "decodedHtml": 420094,
+        "encodedHtml": 66990,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 518,
+      "metrics": {
+        "ttfbMs": 144.69999999995343,
+        "domContentLoadedMs": 264.69999999995343,
+        "loadMs": 265.0999999999767,
+        "decodedHtml": 419082,
+        "encodedHtml": 67079,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 542,
+      "metrics": {
+        "ttfbMs": 136.5,
+        "domContentLoadedMs": 284.5,
+        "loadMs": 286.79999999993015,
+        "decodedHtml": 418677,
+        "encodedHtml": 67020,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 614,
+      "metrics": {
+        "ttfbMs": 218.19999999995343,
+        "domContentLoadedMs": 360.29999999993015,
+        "loadMs": 360.79999999993015,
+        "decodedHtml": 418528,
+        "encodedHtml": 67088,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 556,
+      "metrics": {
+        "ttfbMs": 199.40000000002328,
+        "domContentLoadedMs": 298.69999999995343,
+        "loadMs": 301,
+        "decodedHtml": 418087,
+        "encodedHtml": 66873,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 501,
+      "metrics": {
+        "ttfbMs": 136,
+        "domContentLoadedMs": 241.79999999993015,
+        "loadMs": 246.59999999997672,
+        "decodedHtml": 418306,
+        "encodedHtml": 66805,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 512,
+      "metrics": {
+        "ttfbMs": 152.5,
+        "domContentLoadedMs": 259.5999999999767,
+        "loadMs": 259.89999999990687,
+        "decodedHtml": 419644,
+        "encodedHtml": 66820,
+        "images": 26,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 495,
+      "metrics": {
+        "ttfbMs": 134.5,
+        "domContentLoadedMs": 243.30000000004657,
+        "loadMs": 243.70000000006985,
+        "decodedHtml": 419763,
+        "encodedHtml": 66830,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 498,
+      "metrics": {
+        "ttfbMs": 133.80000000004657,
+        "domContentLoadedMs": 243.30000000004657,
+        "loadMs": 244.90000000002328,
+        "decodedHtml": 418213,
+        "encodedHtml": 67057,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 570,
+      "metrics": {
+        "ttfbMs": 193.09999999997672,
+        "domContentLoadedMs": 312.5999999999767,
+        "loadMs": 314.9000000000233,
+        "decodedHtml": 418660,
+        "encodedHtml": 66899,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 505,
+      "metrics": {
+        "ttfbMs": 148.90000000002328,
+        "domContentLoadedMs": 250,
+        "loadMs": 252,
+        "decodedHtml": 419275,
+        "encodedHtml": 66924,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A-2",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 521,
+      "metrics": {
+        "ttfbMs": 134.69999999995343,
+        "domContentLoadedMs": 263.4000000000233,
+        "loadMs": 267.29999999993015,
+        "decodedHtml": 418235,
+        "encodedHtml": 66879,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 535,
+      "metrics": {
+        "ttfbMs": 181.79999999993015,
+        "domContentLoadedMs": 278.39999999990687,
+        "loadMs": 281.19999999995343,
+        "decodedHtml": 412769,
+        "encodedHtml": 65722,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 483,
+      "metrics": {
+        "ttfbMs": 122.59999999997672,
+        "domContentLoadedMs": 231.09999999997672,
+        "loadMs": 231.19999999995343,
+        "decodedHtml": 412115,
+        "encodedHtml": 65732,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 502,
+      "metrics": {
+        "ttfbMs": 124.30000000004657,
+        "domContentLoadedMs": 248.30000000004657,
+        "loadMs": 248.90000000002328,
+        "decodedHtml": 412808,
+        "encodedHtml": 65776,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 477,
+      "metrics": {
+        "ttfbMs": 127,
+        "domContentLoadedMs": 223.89999999990687,
+        "loadMs": 224,
+        "decodedHtml": 412682,
+        "encodedHtml": 65599,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 497,
+      "metrics": {
+        "ttfbMs": 128,
+        "domContentLoadedMs": 243.29999999993015,
+        "loadMs": 243.40000000002328,
+        "decodedHtml": 414303,
+        "encodedHtml": 65875,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 508,
+      "metrics": {
+        "ttfbMs": 123.09999999997672,
+        "domContentLoadedMs": 249.29999999993015,
+        "loadMs": 253.09999999997672,
+        "decodedHtml": 412112,
+        "encodedHtml": 65698,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 520,
+      "metrics": {
+        "ttfbMs": 122,
+        "domContentLoadedMs": 261.29999999993015,
+        "loadMs": 265,
+        "decodedHtml": 412085,
+        "encodedHtml": 65571,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 556,
+      "metrics": {
+        "ttfbMs": 143.90000000002328,
+        "domContentLoadedMs": 293.19999999995343,
+        "loadMs": 302,
+        "decodedHtml": 413282,
+        "encodedHtml": 65648,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 607,
+      "metrics": {
+        "ttfbMs": 227.90000000002328,
+        "domContentLoadedMs": 353.30000000004657,
+        "loadMs": 353.60000000009313,
+        "decodedHtml": 414565,
+        "encodedHtml": 65821,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 502,
+      "metrics": {
+        "ttfbMs": 135,
+        "domContentLoadedMs": 248.80000000004657,
+        "loadMs": 248.90000000002328,
+        "decodedHtml": 412651,
+        "encodedHtml": 65681,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 509,
+      "metrics": {
+        "ttfbMs": 140,
+        "domContentLoadedMs": 253.10000000009313,
+        "loadMs": 256.4000000000233,
+        "decodedHtml": 413955,
+        "encodedHtml": 65958,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 511,
+      "metrics": {
+        "ttfbMs": 140.80000000004657,
+        "domContentLoadedMs": 257.69999999995343,
+        "loadMs": 258.19999999995343,
+        "decodedHtml": 413322,
+        "encodedHtml": 65759,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 500,
+      "metrics": {
+        "ttfbMs": 121.69999999995343,
+        "domContentLoadedMs": 243.59999999997672,
+        "loadMs": 245.5,
+        "decodedHtml": 413963,
+        "encodedHtml": 65859,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-16-%D8%A8%D9%84%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 534,
+      "metrics": {
+        "ttfbMs": 141,
+        "domContentLoadedMs": 265.5,
+        "loadMs": 268.20000000006985,
+        "decodedHtml": 413353,
+        "encodedHtml": 65758,
+        "images": 24,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 628,
+      "metrics": {
+        "ttfbMs": 128.29999999993015,
+        "domContentLoadedMs": 242.5,
+        "loadMs": 375,
+        "decodedHtml": 418206,
+        "encodedHtml": 66951,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 512,
+      "metrics": {
+        "ttfbMs": 140.29999999993015,
+        "domContentLoadedMs": 248.39999999990687,
+        "loadMs": 257.79999999993015,
+        "decodedHtml": 413308,
+        "encodedHtml": 65820,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 500,
+      "metrics": {
+        "ttfbMs": 149.79999999993015,
+        "domContentLoadedMs": 243.90000000002328,
+        "loadMs": 245.59999999997672,
+        "decodedHtml": 419198,
+        "encodedHtml": 66882,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 504,
+      "metrics": {
+        "ttfbMs": 155,
+        "domContentLoadedMs": 250.79999999993015,
+        "loadMs": 251.19999999995343,
+        "decodedHtml": 419115,
+        "encodedHtml": 67103,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 506,
+      "metrics": {
+        "ttfbMs": 122.5,
+        "domContentLoadedMs": 254.19999999995343,
+        "loadMs": 254.29999999993015,
+        "decodedHtml": 413002,
+        "encodedHtml": 65676,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 526,
+      "metrics": {
+        "ttfbMs": 148.29999999993015,
+        "domContentLoadedMs": 272.0999999999767,
+        "loadMs": 272.19999999995343,
+        "decodedHtml": 418336,
+        "encodedHtml": 66934,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 498,
+      "metrics": {
+        "ttfbMs": 132.59999999997672,
+        "domContentLoadedMs": 243.30000000004657,
+        "loadMs": 244.90000000002328,
+        "decodedHtml": 418592,
+        "encodedHtml": 66969,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 514,
+      "metrics": {
+        "ttfbMs": 156.5,
+        "domContentLoadedMs": 262.20000000006985,
+        "loadMs": 262.80000000004657,
+        "decodedHtml": 416877,
+        "encodedHtml": 66653,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 660,
+      "metrics": {
+        "ttfbMs": 231.19999999995343,
+        "domContentLoadedMs": 406.29999999993015,
+        "loadMs": 407.5,
+        "decodedHtml": 413057,
+        "encodedHtml": 65681,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 584,
+      "metrics": {
+        "ttfbMs": 212.20000000006985,
+        "domContentLoadedMs": 328.4000000000233,
+        "loadMs": 331.80000000004657,
+        "decodedHtml": 418784,
+        "encodedHtml": 67073,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 1469,
+      "metrics": {
+        "ttfbMs": 1013.3000000000466,
+        "domContentLoadedMs": 1211.9000000000233,
+        "loadMs": 1212.1999999999534,
+        "decodedHtml": 416789,
+        "encodedHtml": 66741,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 542,
+      "metrics": {
+        "ttfbMs": 142.09999999997672,
+        "domContentLoadedMs": 288.0999999999767,
+        "loadMs": 288.5999999999767,
+        "decodedHtml": 416832,
+        "encodedHtml": 66758,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 918,
+      "metrics": {
+        "ttfbMs": 512.8000000000466,
+        "domContentLoadedMs": 655.6000000000931,
+        "loadMs": 663.9000000000233,
+        "decodedHtml": 417470,
+        "encodedHtml": 66935,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 626,
+      "metrics": {
+        "ttfbMs": 145.59999999997672,
+        "domContentLoadedMs": 259.79999999993015,
+        "loadMs": 373.29999999993015,
+        "decodedHtml": 419152,
+        "encodedHtml": 67079,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 510,
+      "metrics": {
+        "ttfbMs": 129.40000000002328,
+        "domContentLoadedMs": 249.5,
+        "loadMs": 255.40000000002328,
+        "decodedHtml": 413546,
+        "encodedHtml": 65668,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 536,
+      "metrics": {
+        "ttfbMs": 152.20000000006985,
+        "domContentLoadedMs": 262,
+        "loadMs": 281.9000000000233,
+        "decodedHtml": 418849,
+        "encodedHtml": 66853,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 690,
+      "metrics": {
+        "ttfbMs": 309.5999999999767,
+        "domContentLoadedMs": 436.5999999999767,
+        "loadMs": 437.20000000006985,
+        "decodedHtml": 413373,
+        "encodedHtml": 65615,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 569,
+      "metrics": {
+        "ttfbMs": 135,
+        "domContentLoadedMs": 244,
+        "loadMs": 314.80000000004657,
+        "decodedHtml": 418974,
+        "encodedHtml": 66864,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 494,
+      "metrics": {
+        "ttfbMs": 140.90000000002328,
+        "domContentLoadedMs": 239.09999999997672,
+        "loadMs": 241.09999999997672,
+        "decodedHtml": 417445,
+        "encodedHtml": 66895,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 474,
+      "metrics": {
+        "ttfbMs": 125.30000000004657,
+        "domContentLoadedMs": 216.80000000004657,
+        "loadMs": 219.09999999997672,
+        "decodedHtml": 417563,
+        "encodedHtml": 66931,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 501,
+      "metrics": {
+        "ttfbMs": 125.70000000006985,
+        "domContentLoadedMs": 248.60000000009313,
+        "loadMs": 248.80000000004657,
+        "decodedHtml": 413217,
+        "encodedHtml": 65630,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 573,
+      "metrics": {
+        "ttfbMs": 157.70000000006985,
+        "domContentLoadedMs": 320.70000000006985,
+        "loadMs": 320.70000000006985,
+        "decodedHtml": 413076,
+        "encodedHtml": 65666,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 533,
+      "metrics": {
+        "ttfbMs": 173,
+        "domContentLoadedMs": 273.80000000004657,
+        "loadMs": 280.0999999999767,
+        "decodedHtml": 413458,
+        "encodedHtml": 65717,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 507,
+      "metrics": {
+        "ttfbMs": 140.40000000002328,
+        "domContentLoadedMs": 252.69999999995343,
+        "loadMs": 254.19999999995343,
+        "decodedHtml": 418590,
+        "encodedHtml": 66904,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 499,
+      "metrics": {
+        "ttfbMs": 127.19999999995343,
+        "domContentLoadedMs": 236.5,
+        "loadMs": 244.5,
+        "decodedHtml": 418384,
+        "encodedHtml": 66877,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 553,
+      "metrics": {
+        "ttfbMs": 139.10000000009313,
+        "domContentLoadedMs": 248.5,
+        "loadMs": 299.70000000006985,
+        "decodedHtml": 417796,
+        "encodedHtml": 66941,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B1%D9%85%D8%A7%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 482,
+      "metrics": {
+        "ttfbMs": 120.09999999997672,
+        "domContentLoadedMs": 227.80000000004657,
+        "loadMs": 229.20000000006985,
+        "decodedHtml": 413352,
+        "encodedHtml": 65619,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D8%B1%D9%88-%D8%8C-1-%D8%AA%D9%8A%D8%B1%D8%A7-%D8%8C-%D8%AA%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D9%88%D9%85-%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 515,
+      "metrics": {
+        "ttfbMs": 146.40000000002328,
+        "domContentLoadedMs": 260.30000000004657,
+        "loadMs": 262.0999999999767,
+        "decodedHtml": 417270,
+        "encodedHtml": 66802,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 645,
+      "metrics": {
+        "ttfbMs": 125.5,
+        "domContentLoadedMs": 238.60000000009313,
+        "loadMs": 392.5,
+        "decodedHtml": 417704,
+        "encodedHtml": 66751,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 542,
+      "metrics": {
+        "ttfbMs": 152.09999999997672,
+        "domContentLoadedMs": 280.0999999999767,
+        "loadMs": 284.0999999999767,
+        "decodedHtml": 417670,
+        "encodedHtml": 66950,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 484,
+      "metrics": {
+        "ttfbMs": 125.89999999990687,
+        "domContentLoadedMs": 221.59999999997672,
+        "loadMs": 228.59999999997672,
+        "decodedHtml": 411720,
+        "encodedHtml": 65720,
+        "images": 22,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 521,
+      "metrics": {
+        "ttfbMs": 137.80000000004657,
+        "domContentLoadedMs": 268,
+        "loadMs": 268.30000000004657,
+        "decodedHtml": 418374,
+        "encodedHtml": 66962,
+        "images": 22,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 576,
+      "metrics": {
+        "ttfbMs": 193,
+        "domContentLoadedMs": 320.69999999995343,
+        "loadMs": 322.69999999995343,
+        "decodedHtml": 417660,
+        "encodedHtml": 66881,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 503,
+      "metrics": {
+        "ttfbMs": 142.5,
+        "domContentLoadedMs": 249.69999999995343,
+        "loadMs": 249.89999999990687,
+        "decodedHtml": 417239,
+        "encodedHtml": 66739,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 499,
+      "metrics": {
+        "ttfbMs": 128.30000000004657,
+        "domContentLoadedMs": 245.70000000006985,
+        "loadMs": 247.5,
+        "decodedHtml": 418832,
+        "encodedHtml": 66771,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 501,
+      "metrics": {
+        "ttfbMs": 129.30000000004657,
+        "domContentLoadedMs": 248.09999999997672,
+        "loadMs": 249.69999999995343,
+        "decodedHtml": 418771,
+        "encodedHtml": 66755,
+        "images": 22,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 492,
+      "metrics": {
+        "ttfbMs": 131.59999999997672,
+        "domContentLoadedMs": 235.5,
+        "loadMs": 239.19999999995343,
+        "decodedHtml": 417718,
+        "encodedHtml": 66888,
+        "images": 22,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 505,
+      "metrics": {
+        "ttfbMs": 136.20000000006985,
+        "domContentLoadedMs": 248.80000000004657,
+        "loadMs": 251.40000000002328,
+        "decodedHtml": 417707,
+        "encodedHtml": 66868,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 579,
+      "metrics": {
+        "ttfbMs": 206.59999999997672,
+        "domContentLoadedMs": 321.69999999995343,
+        "loadMs": 325,
+        "decodedHtml": 419266,
+        "encodedHtml": 66886,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 579,
+      "metrics": {
+        "ttfbMs": 170.69999999995343,
+        "domContentLoadedMs": 325,
+        "loadMs": 325.19999999995343,
+        "decodedHtml": 412646,
+        "encodedHtml": 65723,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 533,
+      "metrics": {
+        "ttfbMs": 188,
+        "domContentLoadedMs": 276.5,
+        "loadMs": 279.5,
+        "decodedHtml": 417176,
+        "encodedHtml": 66958,
+        "images": 22,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 516,
+      "metrics": {
+        "ttfbMs": 148.59999999997672,
+        "domContentLoadedMs": 261.0999999999767,
+        "loadMs": 262.4000000000233,
+        "decodedHtml": 410993,
+        "encodedHtml": 65626,
+        "images": 22,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%B9%D8%A7%D8%AF%D9%8A-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 526,
+      "metrics": {
+        "ttfbMs": 149.59999999997672,
+        "domContentLoadedMs": 270.39999999990687,
+        "loadMs": 272.19999999995343,
+        "decodedHtml": 418701,
+        "encodedHtml": 66730,
+        "images": 23,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 504,
+      "metrics": {
+        "ttfbMs": 141.39999999990687,
+        "domContentLoadedMs": 250.19999999995343,
+        "loadMs": 250.29999999993015,
+        "decodedHtml": 416576,
+        "encodedHtml": 66726,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 503,
+      "metrics": {
+        "ttfbMs": 132.19999999995343,
+        "domContentLoadedMs": 246,
+        "loadMs": 249.79999999993015,
+        "decodedHtml": 417147,
+        "encodedHtml": 66758,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 576,
+      "metrics": {
+        "ttfbMs": 192.79999999993015,
+        "domContentLoadedMs": 321.69999999995343,
+        "loadMs": 322.39999999990687,
+        "decodedHtml": 418349,
+        "encodedHtml": 66722,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 480,
+      "metrics": {
+        "ttfbMs": 125,
+        "domContentLoadedMs": 226.59999999997672,
+        "loadMs": 227.09999999997672,
+        "decodedHtml": 417116,
+        "encodedHtml": 66861,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 495,
+      "metrics": {
+        "ttfbMs": 140.69999999995343,
+        "domContentLoadedMs": 240.69999999995343,
+        "loadMs": 242.09999999997672,
+        "decodedHtml": 418250,
+        "encodedHtml": 66729,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 592,
+      "metrics": {
+        "ttfbMs": 188.69999999995343,
+        "domContentLoadedMs": 331.4000000000233,
+        "loadMs": 335,
+        "decodedHtml": 417777,
+        "encodedHtml": 66729,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 505,
+      "metrics": {
+        "ttfbMs": 129.09999999997672,
+        "domContentLoadedMs": 252.30000000004657,
+        "loadMs": 252.30000000004657,
+        "decodedHtml": 418273,
+        "encodedHtml": 66744,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 488,
+      "metrics": {
+        "ttfbMs": 125.40000000002328,
+        "domContentLoadedMs": 233.60000000009313,
+        "loadMs": 235.20000000006985,
+        "decodedHtml": 415871,
+        "encodedHtml": 66759,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 571,
+      "metrics": {
+        "ttfbMs": 189.80000000004657,
+        "domContentLoadedMs": 317.5999999999767,
+        "loadMs": 317.80000000004657,
+        "decodedHtml": 418248,
+        "encodedHtml": 66737,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 481,
+      "metrics": {
+        "ttfbMs": 138.5,
+        "domContentLoadedMs": 226.40000000002328,
+        "loadMs": 228.09999999997672,
+        "decodedHtml": 417890,
+        "encodedHtml": 66819,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D9%88%D8%B1%D8%AF%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 526,
+      "metrics": {
+        "ttfbMs": 169.69999999995343,
+        "domContentLoadedMs": 264.5999999999767,
+        "loadMs": 274,
+        "decodedHtml": 418352,
+        "encodedHtml": 66904,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 493,
+      "metrics": {
+        "ttfbMs": 128.19999999995343,
+        "domContentLoadedMs": 235.5,
+        "loadMs": 237.29999999993015,
+        "decodedHtml": 418412,
+        "encodedHtml": 66980,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B5%D9%81%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 500,
+      "metrics": {
+        "ttfbMs": 138.30000000004657,
+        "domContentLoadedMs": 245.90000000002328,
+        "loadMs": 247.30000000004657,
+        "decodedHtml": 417728,
+        "encodedHtml": 66868,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AE%D8%B6%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 531,
+      "metrics": {
+        "ttfbMs": 145,
+        "domContentLoadedMs": 278.4000000000233,
+        "loadMs": 278.5999999999767,
+        "decodedHtml": 417137,
+        "encodedHtml": 66823,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-15-%D8%A8%D9%84%D8%B3-%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 489,
+      "metrics": {
+        "ttfbMs": 126.80000000004657,
+        "domContentLoadedMs": 231.80000000004657,
+        "loadMs": 236.40000000002328,
+        "decodedHtml": 418520,
+        "encodedHtml": 67020,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 615,
+      "metrics": {
+        "ttfbMs": 132.5,
+        "domContentLoadedMs": 252.09999999997672,
+        "loadMs": 363,
+        "decodedHtml": 412027,
+        "encodedHtml": 65746,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 509,
+      "metrics": {
+        "ttfbMs": 140.69999999995343,
+        "domContentLoadedMs": 256.5999999999767,
+        "loadMs": 257.5,
+        "decodedHtml": 417198,
+        "encodedHtml": 66819,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%B0%D9%87%D8%A8%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 501,
+      "metrics": {
+        "ttfbMs": 139.70000000006985,
+        "domContentLoadedMs": 236.5,
+        "loadMs": 248.20000000006985,
+        "decodedHtml": 417041,
+        "encodedHtml": 66746,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 510,
+      "metrics": {
+        "ttfbMs": 144.19999999995343,
+        "domContentLoadedMs": 251.29999999993015,
+        "loadMs": 255.59999999997672,
+        "decodedHtml": 417679,
+        "encodedHtml": 66921,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 483,
+      "metrics": {
+        "ttfbMs": 128.20000000006985,
+        "domContentLoadedMs": 227,
+        "loadMs": 230.5,
+        "decodedHtml": 418696,
+        "encodedHtml": 66751,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 579,
+      "metrics": {
+        "ttfbMs": 202.59999999997672,
+        "domContentLoadedMs": 327.0999999999767,
+        "loadMs": 327.0999999999767,
+        "decodedHtml": 418234,
+        "encodedHtml": 66817,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A3%D9%8A%D9%81%D9%88%D9%8614%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C5%D8%AC%D9%8A%D8%8C256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%B0%D9%87%D8%A8%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 606,
+      "metrics": {
+        "ttfbMs": 222,
+        "domContentLoadedMs": 334.5999999999767,
+        "loadMs": 351.9000000000233,
+        "decodedHtml": 417702,
+        "encodedHtml": 67012,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A3%D9%8A%D9%81%D9%88%D9%8614%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C5%D8%AC%D9%8A%D8%8C256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 678,
+      "metrics": {
+        "ttfbMs": 285,
+        "domContentLoadedMs": 413.69999999995343,
+        "loadMs": 424.5999999999767,
+        "decodedHtml": 416067,
+        "encodedHtml": 66637,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 622,
+      "metrics": {
+        "ttfbMs": 220.30000000004657,
+        "domContentLoadedMs": 363.4000000000233,
+        "loadMs": 365.20000000006985,
+        "decodedHtml": 417126,
+        "encodedHtml": 66847,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 519,
+      "metrics": {
+        "ttfbMs": 130.20000000006985,
+        "domContentLoadedMs": 243.80000000004657,
+        "loadMs": 248.40000000002328,
+        "decodedHtml": 411967,
+        "encodedHtml": 65765,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%B0%D9%87%D8%A8%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 519,
+      "metrics": {
+        "ttfbMs": 149,
+        "domContentLoadedMs": 254.30000000004657,
+        "loadMs": 264.80000000004657,
+        "decodedHtml": 418110,
+        "encodedHtml": 66804,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-5-%D8%AC%D9%8A%D8%8C-512-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 505,
+      "metrics": {
+        "ttfbMs": 145,
+        "domContentLoadedMs": 249.69999999995343,
+        "loadMs": 251.5,
+        "decodedHtml": 416532,
+        "encodedHtml": 66594,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88--128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 520,
+      "metrics": {
+        "ttfbMs": 130.79999999993015,
+        "domContentLoadedMs": 267.0999999999767,
+        "loadMs": 267.19999999995343,
+        "decodedHtml": 418235,
+        "encodedHtml": 66887,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 511,
+      "metrics": {
+        "ttfbMs": 145.20000000006985,
+        "domContentLoadedMs": 254.70000000006985,
+        "loadMs": 256.9000000000233,
+        "decodedHtml": 416051,
+        "encodedHtml": 66712,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-128-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 488,
+      "metrics": {
+        "ttfbMs": 127.80000000004657,
+        "domContentLoadedMs": 234.40000000002328,
+        "loadMs": 236,
+        "decodedHtml": 416039,
+        "encodedHtml": 66764,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D9%86%D9%81%D8%AC%D8%B3%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 503,
+      "metrics": {
+        "ttfbMs": 144.80000000004657,
+        "domContentLoadedMs": 246.09999999997672,
+        "loadMs": 248,
+        "decodedHtml": 416116,
+        "encodedHtml": 66642,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88--256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 510,
+      "metrics": {
+        "ttfbMs": 134.40000000002328,
+        "domContentLoadedMs": 249.59999999997672,
+        "loadMs": 257.5,
+        "decodedHtml": 418325,
+        "encodedHtml": 66913,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 504,
+      "metrics": {
+        "ttfbMs": 145.09999999997672,
+        "domContentLoadedMs": 248.69999999995343,
+        "loadMs": 250.59999999997672,
+        "decodedHtml": 415975,
+        "encodedHtml": 66783,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%B0%D9%87%D8%A8%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 508,
+      "metrics": {
+        "ttfbMs": 141.80000000004657,
+        "domContentLoadedMs": 251.40000000002328,
+        "loadMs": 253.5,
+        "decodedHtml": 418349,
+        "encodedHtml": 66856,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84--%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D8%B1%D9%88%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 508,
+      "metrics": {
+        "ttfbMs": 145,
+        "domContentLoadedMs": 253.79999999993015,
+        "loadMs": 255.89999999990687,
+        "decodedHtml": 416045,
+        "encodedHtml": 66883,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14--128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%A8%D9%84-%D8%A7%D8%B5%D9%81%D8%B1-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2-%D9%88%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 632,
+      "metrics": {
+        "ttfbMs": 148.40000000002328,
+        "domContentLoadedMs": 251.5,
+        "loadMs": 379.4000000000233,
+        "decodedHtml": 418546,
+        "encodedHtml": 66692,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%A8%D9%84-%D8%A7%D8%B5%D9%81%D8%B1-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2-%D9%88%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 516,
+      "metrics": {
+        "ttfbMs": 150,
+        "domContentLoadedMs": 252.59999999997672,
+        "loadMs": 264.19999999995343,
+        "decodedHtml": 418447,
+        "encodedHtml": 66851,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 510,
+      "metrics": {
+        "ttfbMs": 128.59999999997672,
+        "domContentLoadedMs": 257.5999999999767,
+        "loadMs": 257.89999999990687,
+        "decodedHtml": 417551,
+        "encodedHtml": 66734,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 504,
+      "metrics": {
+        "ttfbMs": 137.09999999997672,
+        "domContentLoadedMs": 245.5,
+        "loadMs": 252.69999999995343,
+        "decodedHtml": 415878,
+        "encodedHtml": 66683,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AD%D9%85%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 527,
+      "metrics": {
+        "ttfbMs": 136.20000000006985,
+        "domContentLoadedMs": 247.5,
+        "loadMs": 274.5,
+        "decodedHtml": 416294,
+        "encodedHtml": 66487,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 516,
+      "metrics": {
+        "ttfbMs": 141.69999999995343,
+        "domContentLoadedMs": 247,
+        "loadMs": 262.0999999999767,
+        "decodedHtml": 416406,
+        "encodedHtml": 66852,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C256%D8%AC%D9%8A%D8%AC%D8%A7-%D8%8C-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 521,
+      "metrics": {
+        "ttfbMs": 132.29999999993015,
+        "domContentLoadedMs": 258.9000000000233,
+        "loadMs": 268.5,
+        "decodedHtml": 418102,
+        "encodedHtml": 66663,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A7%D8%AD%D9%85%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 526,
+      "metrics": {
+        "ttfbMs": 162.29999999993015,
+        "domContentLoadedMs": 273.69999999995343,
+        "loadMs": 273.69999999995343,
+        "decodedHtml": 417508,
+        "encodedHtml": 66803,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D8%A8%D9%84-%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7%D8%8C-%D8%A8%D9%86%D9%81%D8%AC%D8%B3%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 511,
+      "metrics": {
+        "ttfbMs": 116.5,
+        "domContentLoadedMs": 234.19999999995343,
+        "loadMs": 248.90000000002328,
+        "decodedHtml": 411050,
+        "encodedHtml": 65725,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 513,
+      "metrics": {
+        "ttfbMs": 150.69999999995343,
+        "domContentLoadedMs": 258.0999999999767,
+        "loadMs": 259.5999999999767,
+        "decodedHtml": 416040,
+        "encodedHtml": 66775,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 506,
+      "metrics": {
+        "ttfbMs": 142.09999999997672,
+        "domContentLoadedMs": 250.79999999993015,
+        "loadMs": 252.59999999997672,
+        "decodedHtml": 415499,
+        "encodedHtml": 66595,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 503,
+      "metrics": {
+        "ttfbMs": 146.59999999997672,
+        "domContentLoadedMs": 249.59999999997672,
+        "loadMs": 251.40000000002328,
+        "decodedHtml": 416655,
+        "encodedHtml": 66611,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%AD%D9%85%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 511,
+      "metrics": {
+        "ttfbMs": 137.19999999995343,
+        "domContentLoadedMs": 244.29999999993015,
+        "loadMs": 258.19999999995343,
+        "decodedHtml": 417727,
+        "encodedHtml": 66726,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 655,
+      "metrics": {
+        "ttfbMs": 234.60000000009313,
+        "domContentLoadedMs": 388.70000000006985,
+        "loadMs": 399.60000000009313,
+        "decodedHtml": 416034,
+        "encodedHtml": 66754,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C128-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%B5%D9%81%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 571,
+      "metrics": {
+        "ttfbMs": 203.30000000004657,
+        "domContentLoadedMs": 318.5999999999767,
+        "loadMs": 318.5999999999767,
+        "decodedHtml": 417911,
+        "encodedHtml": 66804,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C256-%D8%A7%D8%A8%D9%8A%D8%B6",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 513,
+      "metrics": {
+        "ttfbMs": 124.09999999997672,
+        "domContentLoadedMs": 233.69999999995343,
+        "loadMs": 261,
+        "decodedHtml": 409715,
+        "encodedHtml": 65465,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C256-%D8%A8%D9%86%D9%81%D8%B3%D8%AC%D9%8A",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 490,
+      "metrics": {
+        "ttfbMs": 128.89999999990687,
+        "domContentLoadedMs": 233.39999999990687,
+        "loadMs": 235.59999999997672,
+        "decodedHtml": 412155,
+        "encodedHtml": 65581,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C-256-%D8%A7%D8%B2%D8%B1%D9%82",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 506,
+      "metrics": {
+        "ttfbMs": 136.39999999990687,
+        "domContentLoadedMs": 252.09999999997672,
+        "loadMs": 253.79999999993015,
+        "decodedHtml": 416415,
+        "encodedHtml": 66702,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3-%D8%8C256-%D8%A7%D8%AD%D9%85%D8%B1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 490,
+      "metrics": {
+        "ttfbMs": 125.59999999997672,
+        "domContentLoadedMs": 237.59999999997672,
+        "loadMs": 237.59999999997672,
+        "decodedHtml": 411779,
+        "encodedHtml": 65763,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%B5%D9%81%D8%B1-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 515,
+      "metrics": {
+        "ttfbMs": 134.59999999997672,
+        "domContentLoadedMs": 262.89999999990687,
+        "loadMs": 263,
+        "decodedHtml": 416067,
+        "encodedHtml": 66752,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-14-%D8%A8%D9%84%D8%B3%D8%8C-256%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A7%D8%B3%D9%88%D8%AF",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 504,
+      "metrics": {
+        "ttfbMs": 129.29999999993015,
+        "domContentLoadedMs": 249.29999999993015,
+        "loadMs": 250.69999999995343,
+        "decodedHtml": 416579,
+        "encodedHtml": 66675,
+        "images": 21,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "installments/index.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 585,
+      "metrics": {
+        "ttfbMs": 56.40000000002328,
+        "domContentLoadedMs": 332.20000000006985,
+        "loadMs": 332.60000000009313,
+        "decodedHtml": 21290,
+        "encodedHtml": 4056,
+        "images": 3,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "account.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 543,
+      "metrics": {
+        "ttfbMs": 94.59999999997672,
+        "domContentLoadedMs": 184.59999999997672,
+        "loadMs": 289.9000000000233,
+        "decodedHtml": 391919,
+        "encodedHtml": 61193,
+        "images": 12,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "trusted.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 578,
+      "metrics": {
+        "ttfbMs": 91.5,
+        "domContentLoadedMs": 319.5,
+        "loadMs": 325.70000000006985,
+        "decodedHtml": 362103,
+        "encodedHtml": 58343,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "returns-policy.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 462,
+      "metrics": {
+        "ttfbMs": 113.29999999993015,
+        "domContentLoadedMs": 208.09999999997672,
+        "loadMs": 208.89999999990687,
+        "decodedHtml": 360919,
+        "encodedHtml": 58297,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "privacy-policy.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 445,
+      "metrics": {
+        "ttfbMs": 111.20000000006985,
+        "domContentLoadedMs": 191.60000000009313,
+        "loadMs": 192.5,
+        "decodedHtml": 361862,
+        "encodedHtml": 58285,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "special.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 404,
+      "elapsedMs": 324,
+      "metrics": {
+        "ttfbMs": 38.5,
+        "domContentLoadedMs": 71.59999999997672,
+        "loadMs": 71.90000000002328,
+        "decodedHtml": 2689,
+        "encodedHtml": 612,
+        "images": 0,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "checkout.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 622,
+      "metrics": {
+        "ttfbMs": 190.79999999993015,
+        "domContentLoadedMs": 299.69999999995343,
+        "loadMs": 369.19999999995343,
+        "decodedHtml": 364733,
+        "encodedHtml": 58853,
+        "images": 15,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "login.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 496,
+      "metrics": {
+        "ttfbMs": 79.59999999997672,
+        "domContentLoadedMs": 163.20000000006985,
+        "loadMs": 242.90000000002328,
+        "decodedHtml": 355604,
+        "encodedHtml": 58001,
+        "images": 11,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "register.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 423,
+      "metrics": {
+        "ttfbMs": 67,
+        "domContentLoadedMs": 157.59999999997672,
+        "loadMs": 169.40000000002328,
+        "decodedHtml": 351977,
+        "encodedHtml": 57357,
+        "images": 10,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "forgot-password.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 417,
+      "metrics": {
+        "ttfbMs": 68.29999999993015,
+        "domContentLoadedMs": 165.19999999995343,
+        "loadMs": 165.5,
+        "decodedHtml": 344359,
+        "encodedHtml": 56561,
+        "images": 11,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "orders.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 587,
+      "metrics": {
+        "ttfbMs": 233,
+        "domContentLoadedMs": 332.5999999999767,
+        "loadMs": 334.0999999999767,
+        "decodedHtml": 360195,
+        "encodedHtml": 57655,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "addresses.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 435,
+      "metrics": {
+        "ttfbMs": 73.59999999997672,
+        "domContentLoadedMs": 173.90000000002328,
+        "loadMs": 182.70000000006985,
+        "decodedHtml": 393409,
+        "encodedHtml": 64878,
+        "images": 10,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "contact.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 448,
+      "metrics": {
+        "ttfbMs": 105.30000000004657,
+        "domContentLoadedMs": 189,
+        "loadMs": 195.59999999997672,
+        "decodedHtml": 360143,
+        "encodedHtml": 57855,
+        "images": 14,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "favorites.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 461,
+      "metrics": {
+        "ttfbMs": 96.70000000006985,
+        "domContentLoadedMs": 200.5,
+        "loadMs": 207.80000000004657,
+        "decodedHtml": 371730,
+        "encodedHtml": 59294,
+        "images": 15,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "search.php",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 1968,
+      "metrics": {
+        "ttfbMs": 898.5,
+        "domContentLoadedMs": 1646.3000000000466,
+        "loadMs": 1716.4000000000233,
+        "decodedHtml": 1893082,
+        "encodedHtml": 97038,
+        "images": 1198,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "special.php?type=new&sort=newest&page=1",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 506,
+      "metrics": {
+        "ttfbMs": 137.19999999995343,
+        "domContentLoadedMs": 254.39999999990687,
+        "loadMs": 254.5,
+        "decodedHtml": 457063,
+        "encodedHtml": 64320,
+        "images": 98,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "special.php?type=new&sort=newest&page=2",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 523,
+      "metrics": {
+        "ttfbMs": 138.70000000006985,
+        "domContentLoadedMs": 264.4000000000233,
+        "loadMs": 268.80000000004657,
+        "decodedHtml": 457063,
+        "encodedHtml": 64344,
+        "images": 98,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    },
+    {
+      "route": "special.php?type=new&sort=newest&page=3",
+      "testedOrigin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+      "status": 200,
+      "elapsedMs": 533,
+      "metrics": {
+        "ttfbMs": 132,
+        "domContentLoadedMs": 265.70000000006985,
+        "loadMs": 278,
+        "decodedHtml": 457063,
+        "encodedHtml": 64553,
+        "images": 98,
+        "brokenLoadedImages": 0,
+        "visibleDialogs": 0
+      }
+    }
+  ],
+  "errors": [],
+  "network": [
+    {
+      "url": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app/special.php",
+      "status": 404
+    }
+  ]
+}

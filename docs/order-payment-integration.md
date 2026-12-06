@@ -1,0 +1,7 @@
+# Customer orders and future payment integration
+
+Orders display persisted checkout data. `awaiting_payment_connection` is the existing pending state. `payment_confirmed` and `payment_failed` are reserved for server-verified success and definitive failure, respectively. There is no status mutation endpoint, and the current checkout continues to write only pending orders.
+
+When integrating a gateway, bind each payment attempt to its order and merchant account before sending the customer to pay. Verify the gateway's notification and reconcile its order reference, currency, amount and final outcome on the server. Update the existing order idempotently in a database transaction; ignore duplicate or stale results and do not downgrade an already confirmed order. Cancellation, missing callbacks, and technical errors that leave the result unknown must not be recorded as payment failures. The order page reads the saved result directly.
+
+Provide `readFinalInvoice(orderId)` to `registerOrderActions` when final PDFs are issued. The adapter should return bytes from private storage, or `null` if not yet available. The invoice route checks ownership and confirmed payment before calling the adapter; the browser uses the storefront notice when no final PDF is available. A future financing plan that differs from the current checkout's fixed installment calculation should persist the agreed schedule before displaying it.

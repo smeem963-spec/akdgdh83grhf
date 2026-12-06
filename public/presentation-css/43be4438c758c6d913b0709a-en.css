@@ -1,0 +1,74 @@
+
+    /* يبدأ شريط المسار مباشرة أسفل الهيدر الثابت على الهاتف */
+    @media (max-width: 768px) {
+        body {padding-top:0 !important; }
+        .breadcrumb-bar {top:52px !important; }
+    }
+    .checkout-submit.is-loading {display:flex;align-items:center;justify-content:center;gap:8px;opacity:.85; }
+    .checkout-submit:disabled:not(.is-loading) {opacity:.55;cursor:not-allowed;box-shadow:none; }
+    .checkout-submit .submit-spin {width:15px;height:15px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:orderReviewSpin .7s linear infinite; }
+    .order-review-backdrop {position:fixed;inset:0;z-index:120000;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(20,32,37,.82);backdrop-filter:blur(6px); }
+    .order-review-backdrop.is-visible {display:flex; }
+    .order-review-modal {width:min(430px,100%);max-height:calc(100vh - 28px);overflow:auto;background:#fff;border-radius:20px;box-shadow:0 25px 65px rgba(0,0,0,.45); }
+    /* ===== نافذة الخطوة الأخيرة ===== */
+    .orf-wrap {padding:28px 20px 22px;text-align:center;display:flex;flex-direction:column;align-items:center; }
+    .orf-title {margin:0;font-size:22px;font-weight:900;color:#1d2b36; }
+    .orf-sub {margin:7px 0 18px;font-size:12.5px;color:#8a949b;line-height:1.7; }
+    .orf-amount-card {width:100%;box-sizing:border-box;background:#f7f8f9;border:1px solid #eceff1;border-radius:16px;padding:18px 16px 14px;display:flex;flex-direction:column;align-items:center;gap:4px; }
+    .orf-amount-label {font-size:11.5px;color:#8a949b;font-weight:700; }
+    .orf-amount-num {display:flex;align-items:center;justify-content:center;gap:7px;direction:ltr; }
+    .orf-amount-num b {font-size:34px;font-weight:900;color:#1d2b36;letter-spacing:.5px; }
+    .orf-rs {width:22px;height:22px; }
+    .orf-badge {margin-top:8px;display:inline-flex;align-items:center;gap:6px;background:#FDEDEC;color:#C0392B;font-size:10.5px;font-weight:800;padding:5px 13px;border-radius:999px; }
+    .orf-badge i {font-size:10px; }
+    .orf-steps {list-style:none;margin:18px 0 20px;padding:0;width:100%;display:flex;flex-direction:column;gap:14px; }
+    .orf-steps li {display:flex;align-items:center;justify-content:flex-start;gap:11px;text-align:left; }
+    .orf-steps li i {font-size:21px;flex:0 0 21px; }
+    .orf-steps li.done i {color:#34205F; }
+    .orf-steps li.current i {color:#34205F;font-size:15px; }
+    .orf-steps li div {display:grid;gap:2px; }
+    .orf-steps li b {font-size:13.5px;color:#1d2b36;font-weight:800; }
+    .orf-steps li span {font-size:10.5px;color:#98a1a7; }
+    .orf-steps li.current b {color:#34205F; }
+    .orf-btn {width:100%;height:50px;border:0;border-radius:13px;background:#34205F;color:#fff;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px;transition:opacity .18s, transform .12s; }
+    .orf-btn:active {transform:scale(.98); }
+    .orf-btn[disabled] {opacity:.75;cursor:default; }
+    .orf-btn-spin {width:19px;height:19px;border:3px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:orderReviewSpin .7s linear infinite; }
+    @keyframes orderReviewSpin { to {transform:rotate(360deg); } }
+
+    /* ===== بطاقة جهة التقسيط (نظام المتجر) ===== */
+    .inst-provider-title {font-size:12px;font-weight:800;color:#2D3436;text-align:center;margin:0 0 6px; }
+    .inst-provider-card {display:flex;align-items:center;gap:9px;direction:ltr;background:#f4f8fb;border:1px solid #dbe6ee;border-radius:14px;padding:8px 10px;margin-bottom:8px; }
+    .inst-provider-check {flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:1.5px solid #2D3436;color:#2D3436;display:flex;align-items:center;justify-content:center;font-size:10px; }
+    .inst-provider-info {flex:1;min-width:0; }
+    .inst-provider-name {display:flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:#2D3436; }
+    .inst-provider-badge {background:#e7eef5;color:#2D3436;font-size:10px;font-weight:700;padding:2px 8px;border-radius:999px; }
+    .inst-provider-desc {font-size:11px;color:#6b7680;margin-top:2px;line-height:1.5; }
+    .inst-provider-logo {flex:0 0 auto;width:52px;height:52px;object-fit:contain;background:#fff;border:1px solid #e6edf2;border-radius:10px;padding:3px; }
+
+    /* ===== ضغط عناصر صفحة إتمام الطلب لتظهر كاملة دون نزول ===== */
+    .checkout-page .cart2-title {font-size:16px;margin:8px 0 6px; }
+    .checkout-page .checkout-card {padding:8px; }
+    .checkout-page .checkout-fields {gap:6px;margin-top:12px;margin-bottom:8px; }
+    .checkout-page .text-input {height:38px;font-size:13px;padding:6px 9px 6px 36px;border-radius:8px; }
+    .checkout-page .input-icon {font-size:14px;left:10px; }
+    .checkout-page .status-icon {font-size:14px;right:10px; }
+    .checkout-page .field-error {font-size:11px;margin-top:2px; }
+    .checkout-page .pay-tabs {margin:2px 0 8px;padding:2px; }
+    .checkout-page .pay-tab {padding:5px 8px;font-size:12px;border-radius:8px; }
+    .checkout-page .installments-box {padding:7px; }
+    .checkout-page .box-title {font-size:12px;margin:4px 0 6px; }
+    .checkout-page .chips {gap:3px; }
+    .checkout-page .chip {padding:6px 3px;font-size:10px;border-radius:7px; }
+    .checkout-page .monthly-line {margin-top:6px;font-size:12px; }
+    .checkout-page .schedule-btn {min-width:130px;padding:3px 10px;font-size:11px;margin-top:5px;border-radius:8px; }
+    .checkout-page .schedule-table {margin-top:6px; }
+    .checkout-page .schedule-table th, .checkout-page .schedule-table td {padding:5px;font-size:11px; }
+    .checkout-page .checkout-submit {min-width:200px;padding:7px 12px;font-size:13px;margin-top:8px;border-radius:10px; }
+    @media (max-width:768px) {
+        .checkout-page {margin:8px auto 110px; }
+        .inst-provider-logo {width:46px;height:46px; }
+        .inst-provider-card {padding:7px 9px; }
+        .inst-provider-name {font-size:12px; }
+        .inst-provider-desc {font-size:10px; }
+    }

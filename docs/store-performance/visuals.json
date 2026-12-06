@@ -1,0 +1,30 @@
+[
+  {
+    "name": "desktop-ar",
+    "modified": false,
+    "errors": []
+  },
+  {
+    "name": "desktop-ar",
+    "modified": true,
+    "errors": []
+  },
+  {
+    "name": "desktop-ar",
+    "identicalScreenshot": true
+  },
+  {
+    "name": "mobile-en",
+    "modified": false,
+    "errors": []
+  },
+  {
+    "name": "mobile-en",
+    "modified": true,
+    "errors": []
+  },
+  {
+    "name": "mobile-en",
+    "identicalScreenshot": true
+  }
+]

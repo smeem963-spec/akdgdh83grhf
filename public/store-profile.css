@@ -1,0 +1,326 @@
+html body.account-profile-page {--account-bg:#f8f8f8}
+html[data-store-theme=dark] body.account-profile-page {--account-bg:var(--store-canvas)}
+.account-page [data-profile-private][hidden],.account-page [data-profile-email-proof][hidden] {display:none}
+.account-page .account-shell[data-profile-private],.account-page .profile-dialog {font-family:Tajawal,sans-serif}
+.account-page .profile-titlebar .profile-chevron {width:22px;height:22px}
+.account-profile-overview {
+  --profile-space:10px;
+  --profile-header-size:56px;
+  --profile-card-inset:12px;
+  --profile-icon-column:24px;
+  --profile-label-gap:8px;
+}
+.account-profile-overview .account-titlebar.profile-overview-titlebar {
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  height:auto;
+  min-height:var(--profile-header-size);
+  gap:0;
+  padding-inline:var(--profile-space);
+  font-family:Tajawal,sans-serif;
+}
+.account-profile-overview .profile-overview-titlebar .account-back {position:static;flex:none;padding-inline-start:4px}
+.account-profile-overview .profile-overview-titlebar .account-back .profile-chevron {width:20px;height:20px;stroke-width:1.6}
+.account-profile-overview .account-titlebar.profile-overview-titlebar h1 {padding:0;color:#000;font:500 16px/24px Tajawal,sans-serif;text-align:start;translate:0 1px}
+html[data-store-theme=dark] .account-profile-overview .account-titlebar.profile-overview-titlebar h1 {color:var(--account-title)}
+html[dir=ltr] .account-page .profile-chevron {transform:scaleX(-1)}
+
+.profile-icon {display:block;flex:none;width:21px;height:21px}
+.profile-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.profile-card,.profile-options>.profile-row {
+  box-sizing:border-box;
+  min-width:0;
+  border:1px solid var(--account-card-outline);
+  border-radius:var(--account-radius);
+  background:var(--account-card);
+  color:var(--account-ink);
+}
+.profile-identity {display:grid;grid-template-columns:48px minmax(0,1fr);align-items:center;gap:12px;padding:12px}
+.profile-avatar {display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--account-card-outline);border-radius:50%;background:var(--account-bg);color:var(--account-ink)}
+.profile-avatar .profile-icon {width:23px;height:23px}
+.profile-identity h2 {margin:0 0 3px;font-size:18px;font-weight:600;line-height:1.3;color:var(--account-title);overflow-wrap:anywhere}
+.profile-identity dl {display:grid;gap:1px;margin:0}
+.profile-contact {display:flex;align-items:center;gap:7px;min-width:0;color:var(--account-muted);font-size:14px;line-height:1.45}
+.profile-contact .profile-icon {width:15px;height:15px;color:var(--account-ink)}
+.profile-contact dd {margin:0;min-width:0;overflow-wrap:anywhere}
+.profile-options,.profile-list {display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.account-page .profile-row {
+  display:grid;
+  grid-template-columns:24px minmax(0,1fr) 20px;
+  align-items:center;
+  gap:9px;
+  width:100%;
+  min-height:47px;
+  padding:6px 12px;
+  text-align:start;
+  text-decoration:none;
+  font:500 16px/1.25 Tajawal,sans-serif;
+  cursor:pointer;
+}
+.account-page .profile-row .profile-chevron {width:18px;height:18px;justify-self:end}
+.account-page .profile-options>.profile-row>.profile-icon {justify-self:center}
+.account-page .profile-signout {color:var(--account-accent)}
+.account-page .profile-signout .profile-chevron {color:var(--account-ink)}
+.account-page .profile-row:focus-visible,.account-page .profile-titlebar a:focus-visible,.profile-dialog button:focus-visible,.profile-primary:focus-visible {outline:2px solid var(--account-accent);outline-offset:2px}
+
+.account-page.account-profile-overview .account-subpage-shell {
+  width:min(calc(100% - 2 * var(--profile-space)),524px);
+  margin:0 auto;
+  gap:var(--profile-space);
+  padding:var(--profile-space) 0;
+}
+.account-profile-overview .profile-options {gap:var(--profile-space);grid-auto-rows:minmax(auto,1fr)}
+.account-profile-overview .profile-options>.profile-row {
+  grid-template-columns:var(--profile-icon-column) minmax(0,1fr) 20px;
+  gap:var(--profile-label-gap);
+  min-height:46px;
+  padding:7px var(--profile-card-inset);
+  font-weight:400;
+  line-height:22px;
+}
+.account-profile-overview .profile-options>.profile-row>[data-copy-ar] {translate:0 1px}
+.account-profile-overview .profile-options>.profile-row>.profile-icon:not(.profile-chevron) {width:calc(var(--profile-icon-column) * .9);height:calc(var(--profile-icon-column) * .9)}
+.account-profile-overview .profile-options>.profile-row>.profile-chevron {width:16px;height:16px;justify-self:center;color:var(--account-muted)}
+.account-profile-overview .profile-identity {
+  gap:var(--profile-space);
+  padding:var(--profile-space) var(--profile-card-inset);
+}
+.account-profile-overview .profile-identity>.profile-avatar {
+  box-sizing:border-box;
+  justify-self:center;
+  width:44px;
+  height:44px;
+  border-color:var(--account-accent);
+  background:#fff;
+  color:#000;
+}
+.account-profile-overview .profile-avatar .profile-icon {width:26px;height:26px}
+.account-profile-overview .profile-identity-text {min-width:0;text-align:start}
+.account-profile-overview .profile-identity h2 {margin:0 0 1.5px;font-weight:500}
+.account-profile-overview .profile-identity dl {gap:1.5px}
+
+@media (max-width:768px) {
+  html body.account-profile-overview:has(.home-bottom-nav) {
+    --profile-nav-space:calc(59px + env(safe-area-inset-bottom,0px));
+    box-sizing:border-box;
+    min-height:100dvh;
+    padding-block-end:var(--profile-nav-space);
+  }
+  .account-page.account-profile-overview .account-subpage-shell {width:calc(100% - 2 * var(--profile-space))}
+  .account-page.account-profile-overview:has(.home-bottom-nav) .account-subpage-shell {
+    min-height:calc(100dvh - var(--profile-header-size) - var(--profile-nav-space));
+    grid-template-rows:auto 1fr;
+  }
+}
+@media (hover:hover) {
+  .profile-options .profile-row:hover,.account-page .profile-entry:hover {background:color-mix(in srgb,var(--account-card) 96%,var(--account-ink))}
+}
+
+.profile-form,.profile-form fieldset {display:grid;gap:12px;margin:0;min-width:0}
+.profile-form.profile-card {padding:14px}
+.profile-form fieldset {border:0;padding:0}
+.profile-field {display:grid;gap:4px;min-width:0;margin:0;color:var(--account-title);font:500 15px/1.45 Tajawal,sans-serif}
+.account-page .profile-field input {
+  box-sizing:border-box;width:100%;min-height:44px;margin:0;padding:7px 10px;
+  border:1px solid var(--account-line);border-radius:8px;background:var(--account-card);color:var(--account-title);
+  font:400 16px/1.35 Tajawal,sans-serif;
+}
+.account-page .profile-field input[readonly] {background:var(--account-bg);color:var(--account-muted)}
+.account-page .profile-field input:focus-visible {outline:2px solid var(--account-muted);outline-offset:0}
+.profile-hint {margin:0;color:var(--account-muted);font-size:13px;line-height:1.5}
+.profile-field+.profile-hint,[data-profile-email-proof] .profile-hint {margin-block-start:4px}
+.profile-primary,.profile-secondary {
+  box-sizing:border-box;display:inline-grid;place-items:center;min-height:43px;margin:0;padding:6px 12px;
+  border:1px solid transparent;border-radius:8px;text-align:center;cursor:pointer;font:600 15px/1.25 Tajawal,sans-serif;
+}
+.profile-primary {background:#ed1c25;color:#fff}
+.profile-primary:hover {background:#d9161f}
+.profile-primary:disabled {opacity:.62;cursor:default}
+.profile-secondary {border-color:var(--account-line);background:var(--account-card);color:var(--account-ink)}
+
+.profile-dialog {
+  box-sizing:border-box;inset:0;margin:auto;width:min(calc(100% - 32px),360px);max-height:calc(100dvh - 32px);overflow:auto;
+  padding:14px;border:1px solid var(--account-card-outline);border-radius:var(--account-radius);background:var(--account-card);color:var(--account-title);
+}
+.profile-dialog::backdrop {background:rgb(23 29 35 / 38%)}
+.profile-dialog-head {display:flex;justify-content:space-between;align-items:center;gap:8px;margin-block-end:8px}
+.profile-dialog-head h2 {margin:0;color:var(--account-title);font-size:17px;font-weight:600;line-height:1.3}
+.profile-dialog p:not(.profile-hint) {margin:0 0 14px;font-size:15px;color:var(--account-ink)}
+.profile-close {display:grid;place-items:center;width:34px;height:34px;padding:0;border:0;border-radius:6px;background:transparent;color:var(--account-ink);cursor:pointer}
+.profile-close .profile-icon {width:18px;height:18px}
+.profile-dialog-actions {display:grid;grid-template-columns:1fr 1fr;gap:8px}
+
+#profile-logout {
+  position:fixed;
+  width:min(calc(100% - 48px),336px);
+  padding:12px;
+}
+#profile-logout .profile-dialog-head {margin-block-end:6px}
+#profile-logout .profile-dialog-head h2 {font-size:16px;font-weight:500}
+#profile-logout p:not(.profile-hint) {margin-block-end:10px;font-size:14px}
+#profile-logout .profile-close {
+  flex:none;
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  background:#f5f6f7;
+  color:#343a40;
+}
+#profile-logout .profile-close .profile-icon {width:15px;height:15px}
+#profile-logout .profile-dialog-actions button {min-height:38px;font-size:14px}
+#profile-logout .profile-secondary {border-color:#1458a5;background:#fff;color:#1458a5}
+
+.profile-amount {display:inline-flex;align-items:center;gap:4px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.profile-amount img {width:.8em;height:.8em;object-fit:contain}
+html[data-store-theme=dark] .profile-amount img {filter:brightness(0) invert(1)}
+.profile-empty {display:grid;justify-items:center;gap:9px;padding:25px 12px;text-align:center}
+.profile-empty .profile-icon {width:26px;height:26px}
+.profile-empty p {margin:0}
+.profile-transaction {display:flex;justify-content:space-between;gap:10px;padding:12px;overflow-wrap:anywhere}
+.profile-transaction>div {display:grid;gap:5px}
+.profile-transaction>div:last-child {justify-items:end}
+.profile-status,.profile-card time {color:var(--account-muted);font-size:13px}
+.profile-review {display:grid;gap:2px;padding:8px 11px;border-color:#ebedf0;border-radius:11px;box-shadow:none;text-align:start;overflow-wrap:anywhere}
+.profile-review-product {display:flex;align-items:center;gap:8px;color:var(--account-title);font:500 14px/1.4 Tajawal,sans-serif;text-decoration:none}
+.profile-review-product img {flex:none;display:block;width:40px;height:40px;object-fit:contain;border-radius:7px}
+.profile-review-product img + span {min-width:0;translate:0 1px}
+.profile-stars {display:flex;justify-content:flex-start;gap:2px;line-height:1}
+.profile-stars .profile-rating-star {font-size:18px}
+.profile-review p {margin:0;white-space:pre-wrap;text-align:right}
+html[dir=ltr] .profile-review p {text-align:left}
+.profile-review-summary {font:500 14px/1.4 Tajawal,sans-serif}
+.profile-review-comment {color:#4b515a;font:400 13px/1.5 Tajawal,sans-serif}
+.profile-pagination {display:flex;justify-content:space-between;align-items:center;gap:8px}
+
+html body:is(.account-profile-editor,.account-password-page,.account-reviews-page,.account-wallet-page) {
+  --profile-heading-size:56px;
+  background:#fff;
+}
+html body:is(.account-profile-editor,.account-password-page) {padding-block-end:0}
+:is(.account-profile-editor,.account-password-page,.account-reviews-page,.account-wallet-page) :is(.profile-titlebar,.account-subpage-shell) {
+  color-scheme:light;
+  --account-card:#fff;
+  --account-title:#101010;
+  --account-ink:#27292d;
+  --account-muted:#626975;
+  --account-line:#dce0e6;
+  --account-card-outline:#e7e8eb;
+  --account-accent:#ed1c25;
+  color:var(--account-ink);
+}
+.account-page .profile-subpage-header {border-color:#eef0f2}
+
+.account-page:is(.account-profile-editor,.account-password-page) .account-subpage-shell {
+  display:flex;
+  flex-direction:column;
+  min-height:calc(100vh - var(--profile-heading-size));
+  min-height:calc(100dvh - var(--profile-heading-size));
+  margin-block:0;
+  padding-block:22px calc(22px + env(safe-area-inset-bottom,0px));
+}
+:is(.account-profile-editor .profile-editor,.account-password-page .profile-password-form) {display:flex;flex:1;flex-direction:column;gap:16px}
+.profile-editor-heading {margin:0;color:var(--account-title);font:500 19px/1.4 Tajawal,sans-serif}
+.profile-phone {display:grid;justify-items:start;gap:4px;line-height:1.4}
+.profile-phone bdi {font-size:17px;color:var(--account-title)}
+.profile-phone .profile-hint {font-size:12px}
+.profile-editor fieldset {gap:16px}
+.profile-editor .profile-field {gap:6px}
+html body.account-profile-editor .profile-editor .profile-field input {
+  height:48px;
+  padding:0 14px;
+  border-color:var(--account-line);
+  border-radius:12px;
+  background:#fff;
+  color:var(--account-title);
+  box-shadow:none;
+  text-align:right;
+}
+html[dir=ltr] body.account-profile-editor .profile-editor .profile-field input,
+html body.account-profile-editor .profile-editor .profile-field input[type=email] {text-align:left}
+html body.account-profile-editor .profile-editor .profile-field input:focus {border-color:#000;outline:none}
+.profile-password-link {
+  display:inline-flex;
+  align-items:center;
+  align-self:flex-start;
+  gap:6px;
+  min-height:44px;
+  margin-block-start:2px;
+  color:#1458a5;
+  text-decoration:none;
+  font:500 15px/1.4 Tajawal,sans-serif;
+}
+.profile-password-link > span {translate:0 2px}
+.profile-password-link:hover {text-decoration:underline}
+.profile-password-link:focus-visible {outline:1px solid currentColor;outline-offset:3px}
+.profile-save {margin-block-start:auto}
+.profile-save .profile-primary {
+  width:100%;min-height:43px;border-radius:11px;
+  background:var(--refined-red);color:#fff;font:500 15px/20px Tajawal,sans-serif;
+}
+.profile-save .profile-primary:not(:disabled):hover {background:#c90008}
+.profile-save .profile-primary:disabled {opacity:1;cursor:not-allowed}
+
+.account-password-page .profile-password-form {--muted:#596a7c;gap:14px}
+.account-password-page .profile-field {gap:5px;font-size:14px;font-weight:400}
+.profile-password-box {
+  display:flex;
+  align-items:stretch;
+  min-height:38px;
+  border:1px solid var(--account-line);
+  border-radius:12px;
+  background:#fff;
+}
+.profile-password-box:focus-within {border-color:#000}
+.account-password-page .profile-password-box input {
+  min-width:0;
+  min-height:0;
+  padding:0 12px;
+  border:0;
+  border-radius:inherit;
+  background:transparent;
+  box-shadow:none;
+  outline:none;
+  text-align:start;
+}
+.account-password-page .profile-password-box input:focus-visible {outline:none}
+.profile-password-box .auth-eye {
+  display:grid;
+  flex:0 0 44px;
+  place-items:center;
+  padding:0;
+  border:0;
+  border-radius:10px;
+  background:none;
+  color:var(--muted);
+  cursor:pointer;
+}
+.profile-password-box .auth-eye svg {display:block;width:19px;height:19px}
+.profile-password-box .auth-eye:focus-visible {outline:1px solid #000;outline-offset:-2px}
+
+.account-wallet-page .account-subpage-shell {gap:20px}
+.account-wallet-page .profile-balance {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px 14px;
+  padding:12px;
+  background:#f8f9fa;
+}
+.profile-balance-summary {display:flex;align-items:center;gap:10px;min-width:0}
+.profile-wallet-icon {width:25px;height:25px;color:var(--account-title)}
+.profile-icon-accent {color:var(--account-accent)}
+path.profile-icon-accent {stroke:currentColor}
+.profile-balance h2 {margin:0 0 3px;color:var(--account-muted);font:500 14px/1.35 Tajawal,sans-serif}
+.profile-balance-value>.profile-amount {align-items:baseline;color:var(--account-title);font-size:clamp(22px,5vw,26px);font-weight:600;line-height:1.15}
+html body.account-wallet-page .profile-amount img {filter:brightness(0)}
+.profile-balance-value .profile-amount img {order:-1;width:10px;height:10px;translate:0 calc(5px - .5cap)}
+.profile-balance .profile-primary {display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:36px;padding-inline:10px;font-size:14px}
+.profile-balance .profile-primary .profile-icon {width:14px;height:14px}
+.profile-history {display:grid;gap:12px}
+.profile-history h2 {margin:0;padding-block-end:8px;border-block-end:1px solid var(--account-line);color:var(--account-title);font:500 17px/1.4 Tajawal,sans-serif}
+.profile-wallet-empty {gap:10px;padding:24px 10px;font-size:16px;line-height:1.45}
+.profile-wallet-empty .profile-icon {width:28px;height:28px;color:var(--account-muted)}
+.profile-wallet-empty .profile-wallet-hint {margin-block-start:4px;color:var(--account-muted);font-size:14px}

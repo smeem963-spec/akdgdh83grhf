@@ -1,0 +1,85 @@
+/* Only the off-canvas menu changes presentation. */
+#catDrawer.store-drawer{z-index:1100;font-family:Tajawal,sans-serif;color:#46536b}
+#catDrawer.store-drawer *{box-sizing:border-box}
+#catDrawer.store-drawer .drawer-panel{width:min(calc(100vw - 4px),420px);height:100%;height:100dvh;right:0;left:auto;box-shadow:none;background:#fff!important}
+@media(max-width:768px){
+ body:has(.home-bottom-nav) #catDrawer.store-drawer .drawer-panel{height:calc(100% - var(--store-nav-height,59px));height:calc(100dvh - var(--store-nav-height,59px))}
+ body:has(.home-bottom-nav) #catDrawer.store-drawer .drawer-body{--sd-bottom-inset:0px}
+}
+#catDrawer.store-drawer .drawer-header{position:relative;display:flex;direction:ltr;justify-content:flex-start;align-items:center;gap:9px;flex:0 0 50px;min-height:50px;padding-block:2px;padding-inline:14px 4px;border-bottom:1px solid #eff1f5}
+#catDrawer.store-drawer .sd-language{margin:0;flex:1;min-width:0}
+#catDrawer.store-drawer .sd-language button{display:flex;align-items:center;justify-content:center;gap:15px;border:0;padding:8px 0;background:none;box-shadow:none;color:#0756a5;font:500 13px/1.3 Tajawal,sans-serif;cursor:pointer}
+#catDrawer.store-drawer .sd-language-label{translate:0 2px}
+#catDrawer.store-drawer .sd-language-label[lang=en]{font-weight:700}
+html[lang=en] #catDrawer.store-drawer .sd-language-label[lang=ar]{font-weight:600}
+html[lang=en] #catDrawer.store-drawer .drawer-header{direction:rtl}
+#catDrawer.store-drawer .sd-language .sd-icon{flex-basis:23px;width:23px;height:26px}
+#catDrawer.store-drawer .sd-brand-logo{display:block;flex:none;width:min(112px,34%);height:auto}
+#catDrawer.store-drawer .drawer-close{position:static;transform:none;display:grid;place-items:center;flex:0 0 28px;width:28px;height:44px;padding:0;border:0;background:none;color:#46536b}
+#catDrawer.store-drawer .drawer-close span{display:grid;place-items:center;font-size:0}
+#catDrawer.store-drawer .drawer-close span::before,#catDrawer.store-drawer .drawer-close span::after{content:"";grid-area:1/1;width:20px;height:1.5px;border-radius:1px;background:currentColor;rotate:45deg}
+#catDrawer.store-drawer .drawer-close span::after{rotate:-45deg}
+#catDrawer.store-drawer .drawer-body{flex:1;min-height:0;padding:0 0 max(8px,var(--sd-bottom-inset,env(safe-area-inset-bottom,0px)));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;background:#fff}
+#catDrawer.store-drawer .sd-row{display:flex;align-items:center;gap:12px;min-height:42px;padding-block:6px;padding-inline:18px 24px;border:0;border-bottom:1px solid #eff1f5;border-radius:0;background:#fff;box-shadow:none;color:#46536b;text-decoration:none;line-height:1.55;cursor:pointer}
+#catDrawer.store-drawer .sd-icon{display:block;flex:0 0 18px;width:18px;height:18px;object-fit:contain;object-position:center}
+/* Original Jarir SVG silhouettes retain the drawer's existing icon color. */
+#catDrawer.store-drawer .sd-original{background:currentColor;mask:var(--sd-artwork) center/contain no-repeat}
+#catDrawer.store-drawer .sd-cart-icon{--sd-artwork:url("/images/drawer/cart.svg")}
+#catDrawer.store-drawer .sd-heart-icon{--sd-artwork:url("/images/drawer/heart.svg")}
+#catDrawer.store-drawer .sd-support-icon{--sd-artwork:url("/images/drawer/support.svg")}
+#catDrawer.store-drawer .sd-label{flex:1;min-width:0;font:400 16px/1.5 Tajawal,sans-serif;-webkit-font-smoothing:antialiased}
+#catDrawer.store-drawer .drawer-body :is(.sd-label:not(.sd-count-label),.sd-count-label>span:first-child){translate:0 2px}
+#catDrawer.store-drawer .sd-arrow{display:inline-grid;place-items:center;flex:0 0 26px;width:26px;height:26px;color:#6d737c}
+#catDrawer.store-drawer .sd-arrow svg{display:block;width:11px;height:11px}
+#catDrawer.store-drawer .sd-account .sd-label{font-weight:500}
+#catDrawer.store-drawer .sd-signin{margin-block-end:4px;box-shadow:0 4px #f0f2f6}
+#catDrawer.store-drawer .sd-signin .sd-label{font-size:16px}
+#catDrawer.store-drawer :is(.sd-account-trigger,.sd-account-panel .sd-row){width:100%;text-align:start}
+#catDrawer.store-drawer .sd-account-trigger .sd-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700;line-height:2;margin-block:-.25em}
+#catDrawer.store-drawer .sd-account-icon{display:block;flex:0 0 18px;width:18px;height:18px}
+#catDrawer.store-drawer .sd-account-icon path[opacity]{display:none}
+#catDrawer.store-drawer .sd-account-panel{position:absolute;inset:0;z-index:1;overflow:auto;overscroll-behavior:contain;background:#fff;visibility:hidden}
+#catDrawer.store-drawer .drawer-panel[data-sd-account-view=account] .sd-account-panel{visibility:visible}
+#catDrawer.store-drawer .drawer-panel[data-sd-account-view=account]>:is(.drawer-header,.drawer-body){visibility:hidden}
+#catDrawer.store-drawer .sd-account-panel .sd-row{display:grid;grid-template-columns:18px minmax(0,1fr);min-height:48px;border-bottom:1px solid #eff1f5}
+#catDrawer.store-drawer .sd-account-panel .sd-account-back{color:#0756a5}
+#catDrawer.store-drawer .sd-account-back .sd-label{font-weight:500;translate:0 1.5px}
+#catDrawer.store-drawer .sd-account-logout{color:#c8192c}
+#catDrawer.store-drawer .sd-account-logout[aria-busy=true]{cursor:progress}
+html:not([lang=en]) #catDrawer.store-drawer :is(.sd-account-back,.sd-account-logout) .sd-account-icon{scale:-1 1}
+#catDrawer.store-drawer :is(.sd-account-trigger,.sd-account-panel .sd-row):focus-visible{outline:2px solid #0756a5;outline-offset:-3px}
+body[data-sd-account-refresh] [data-sd-greeting]{visibility:hidden}
+@media(prefers-reduced-motion:no-preference){
+ #catDrawer.store-drawer .drawer-panel[data-sd-account-view=account] .sd-account-panel>.sd-row,
+ #catDrawer.store-drawer .drawer-panel[data-sd-account-view=main]>:is(.drawer-header,.drawer-body){animation:sd-account-reveal 160ms ease-out both}
+ @keyframes sd-account-reveal{from{opacity:.65;transform:translateX(4px)}to{opacity:1;transform:translateX(0)}}
+}
+#catDrawer.store-drawer .sd-heading{margin:0;padding:8px 18px 4px;font:400 14px/20px Tajawal,sans-serif;text-align:start;color:#677084}
+#catDrawer.store-drawer ul{display:block;margin:0;padding:0;list-style:none}
+#catDrawer.store-drawer li{margin:0;padding:0;border:0}
+#catDrawer.store-drawer .sd-categories .sd-row{min-height:40px}
+#catDrawer.store-drawer .sd-categories .sd-label{font-size:15px}
+#catDrawer.store-drawer .sd-categories .sd-icon{height:19px}
+#catDrawer.store-drawer .sd-categories .sd-phone{background:currentColor;mask:url("/images/drawer/phone.svg") center/contain no-repeat}
+#catDrawer.store-drawer .sd-category>summary{list-style:none}
+#catDrawer.store-drawer .sd-category>summary::marker{content:""}
+#catDrawer.store-drawer .sd-category>summary::-webkit-details-marker{display:none}
+#catDrawer.store-drawer .sd-expand{transition:transform 200ms ease}
+#catDrawer.store-drawer .sd-category:is([data-sd-expanded=true],:not(.sd-animated)[open])>summary .sd-expand{transform:rotate(-90deg)}
+#catDrawer.store-drawer .sd-models{background:#f7f8fa}
+#catDrawer.store-drawer .sd-models .sd-row{padding-inline-start:48px;background:transparent;border-bottom:0;position:relative}
+#catDrawer.store-drawer .sd-models li+li .sd-row::before{content:"";position:absolute;inset-block-start:0;inset-inline:48px 24px;border-top:1px solid #e9ecf0}
+#catDrawer.store-drawer .sd-models .sd-row:hover{background:#f0f2f5}
+#catDrawer.store-drawer .sd-models-motion{display:grid;grid-template-rows:0fr;transition:grid-template-rows 200ms ease}
+#catDrawer.store-drawer .sd-models-motion>.sd-models{min-height:0;overflow:hidden}
+#catDrawer.store-drawer .sd-category[data-sd-expanded=true]>.sd-models-motion{grid-template-rows:1fr}
+#catDrawer.store-drawer .sd-models .sd-icon{display:none}
+#catDrawer.store-drawer a:hover,#catDrawer.store-drawer summary:hover{background:#fafbfc}
+#catDrawer.store-drawer :is(a,button,summary):focus-visible{outline:2px solid #46536b;outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){#catDrawer.store-drawer :is(.drawer-panel,.sd-expand,.sd-models-motion){transition:none}}
+@media(max-width:350px){#catDrawer.store-drawer .drawer-header{padding-inline-start:12px}#catDrawer.store-drawer .sd-language button{font-size:12px}#catDrawer.store-drawer .sd-row{padding-inline:17px}}
+
+#catDrawer.store-drawer .sd-count-label{display:grid;grid-template-columns:4.25em 16px;align-items:center;column-gap:5px}
+#catDrawer.store-drawer .sd-count{display:grid;place-items:center;width:16px;height:16px;padding-block-start:4px;border-radius:50%;background:#d4070e;color:#fff;font:700 11px/1 Tajawal,sans-serif;font-variant-numeric:tabular-nums;direction:ltr}
+#catDrawer.store-drawer .sd-count[data-compact]{font-size:8px}
+#catDrawer.store-drawer .sd-count[hidden]{display:none}

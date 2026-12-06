@@ -1,0 +1,85 @@
+html,body,input,button,select,textarea,optgroup,option,h1,h2,h3,h4,h5,h6,a,p,label,span,div,table,td,th {font-family:'Tajawal',sans-serif;
+}
+/* Icon fonts retain their glyphs; every text control inherits Tajawal. */
+input,button,select,textarea {font-family:'Tajawal',sans-serif!important}
+.header-container,.breadcrumb-container,.products-section,.hero-section,.categories-section {max-width:1280px}
+.store-message {padding:10px 14px;margin:12px 0;border:1px solid #e9ecef;border-radius:10px;font-size:14px;color:#34205f;background:#f0ecf9}
+.store-message[role=alert] {color:#b32828;background:#fff1f1}
+.store-order {max-width:520px;margin:18px auto;padding:18px;border:1px solid #E7EBF0;border-radius:12px;background:#fff}
+.store-order h2 {font-size:18px;color:#34205f;margin-bottom:10px}
+.store-order p {margin:8px 0}
+.store-order a {color:#34205f}
+@media(max-width:480px){.header-container{padding-inline:16px}.products-section{padding-inline:16px}}
+
+/* Text stays in the local family, including inherited and inline control styles. */
+html body, html body *:not(i):not(.fa):not(.fas):not(.far):not(.fab):not(.fal):not(.fad):not(.fa-solid):not(.fa-regular):not(.fa-brands),
+html body input::placeholder, html body textarea::placeholder {font-family:'Tajawal',sans-serif!important;
+  /* Select actual local faces for all storefront text, including dynamic UI.
+     Keep shaping/kerning and platform rasterization at browser defaults. */
+  font-synthesis:none;
+}
+.toast:not(.show), .site-toast {display:none!important}
+
+/* Compact purchase bar after the rating row; favorite stays on the right. */
+.product-page .store-purchase-bar {display:flex;direction:ltr;align-items:stretch;gap:8px;grid-column:1 / -1;width:90%;max-width:390px;height:clamp(44px,11vw,52px);margin:0 auto;min-width:0;
+}
+.product-page .store-purchase-bar .store-purchase-favorite {position:static;flex:none;aspect-ratio:1;width:auto;height:100%;display:grid;place-items:center;margin:0;padding:0;box-sizing:border-box;border:1px solid #eee7eb;border-radius:10px;background:#fff!important;color:#ef858b;box-shadow:none;transform:none;cursor:pointer;
+}
+.product-page .store-purchase-favorite svg {width:24px;height:24px;fill:transparent;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+}
+.product-page .store-purchase-favorite.active svg {fill:currentColor}
+.product-page .store-purchase-bar .store-purchase-favorite:focus-visible {outline:2px solid #34205f;outline-offset:3px;
+}
+.product-page .qc-action-row.store-purchase {--purchase-purple:#34205f;position:static;transform:none;display:flex;flex-direction:row;direction:ltr;align-items:stretch;gap:0;flex:1;min-width:0;width:auto;max-width:none;height:100%;aspect-ratio:auto;min-height:0;margin:0;box-sizing:border-box;border:2px solid var(--purchase-purple);border-radius:/ 4.23% / 24.72%;background:var(--purchase-purple);box-shadow:none;container-type:inline-size;
+}
+.product-page .store-purchase .qty-select-wrap {position:relative;flex:0 0 21%;order:0;min-width:0;background:#fff;box-sizing:border-box;border-right:2px solid var(--purchase-purple);border-radius:0 19% 19% 0 / 0 24% 24% 0;
+}
+.product-page .store-purchase :is(#pdpQty,.store-qty-trigger) {display:block;width:100%;height:100%;min-width:0;box-sizing:border-box;margin:0;padding:0 24% 0 0;border:0;border-radius:inherit;background:#fff;color:var(--purchase-purple);box-shadow:none;appearance:none;-webkit-appearance:none;direction:ltr;text-align:center;text-align-last:center;font-size:5.8cqi;font-weight:500;line-height:1;cursor:pointer;
+}
+.product-page .store-purchase .qty-select-wrap::after {content:'';position:absolute;right:34%;top:50%;width:3cqi;height:3cqi;background:var(--purchase-purple);mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m5 8.5 7 7 7-7' fill='none' stroke='black' stroke-width='3' stroke-linecap='square'/%3E%3C/svg%3E") center / contain no-repeat;transform:translate(50%,-50%);pointer-events:none;
+}
+.product-page .store-purchase #pdpAddBtn {order:1;flex:1;min-width:0;height:auto;margin:0;padding:0 3%;display:grid;grid-template-columns:8cqi auto;grid-template-rows:auto auto;direction:ltr;align-items:center;align-content:center;justify-content:center;column-gap:3cqi;row-gap:1cqi;border:0;border-radius:5.4% 0 0 5.4% / 24% 0 0 24%;background:var(--purchase-purple);color:#fff;box-shadow:none;transform:none;line-height:1.2;
+}
+.product-page .store-purchase .store-purchase-copy {display:contents;
+}
+.product-page .store-purchase .store-purchase-label {grid-column:2;grid-row:1;justify-self:center;direction:ltr;white-space:nowrap;font-size:5.3cqi;font-weight:500;
+}
+.product-page .store-purchase .store-purchase-price {grid-column:2;grid-row:2;justify-self:center;display:flex;flex-wrap:nowrap;direction:ltr;align-items:center;justify-content:center;gap:3px;white-space:nowrap;font-size:4.2cqi;font-weight:700;font-variant-numeric:tabular-nums;line-height:1;
+}
+.product-page .store-purchase .store-purchase-price > span {display:block;flex:none;line-height:1;
+}
+.product-page .store-purchase .store-purchase-currency {display:block;flex:none;order:-1;width:auto;height:.72em;margin:0;object-fit:contain;filter:brightness(0) invert(1);
+}
+.product-page .store-purchase #pdpAddBtn .store-purchase-icon {grid-column:1;grid-row:1 / 3;align-self:center;display:block;width:8cqi;height:auto;
+}
+.product-page .store-purchase #pdpAddBtn:focus-visible {outline:2px solid var(--purchase-purple);outline-offset:3px;
+}
+.product-page .store-purchase #pdpQty:is(:focus,:focus-visible,:active),
+.product-page .store-purchase .qty-select-wrap:focus-within {outline:none;box-shadow:none;
+}
+.product-page .store-purchase #pdpAddBtn:disabled {opacity:.7;cursor:wait}
+
+/* Keep the native picker inaccessible from first paint; only the custom list opens. */
+.product-page .store-purchase #pdpQty {display:none!important}
+.product-page .qc-action-row.store-purchase,
+.product-page .store-purchase .qty-select-wrap {overflow:visible}
+.product-page .store-purchase .store-qty-trigger:is(:focus,:focus-visible,:active) {outline:none;box-shadow:none;
+}
+.product-page .store-purchase .store-qty-options {position:absolute;bottom:0;right:var(--qty-menu-center,50%);transform:translateX(50%);z-index:2;display:none;flex-direction:column;gap:0;width:min(61px,127%);height:132px;max-height:var(--qty-menu-space,calc(100dvh - 16px));box-sizing:border-box;padding:3px;border:1px solid #e5dfed;border-radius:6px;background:#fff;box-shadow:0 2px 8px #34205f14;
+}
+.product-page .store-purchase .store-qty-options:not([hidden])[data-open] {display:flex}
+.product-page .store-purchase .store-qty-options[hidden] {display:none!important}
+.product-page .store-purchase .store-qty-options > button {display:flex;align-items:center;justify-content:center;flex:1 1 0;position:static;width:100%;min-height:0;box-sizing:border-box;margin:0;padding:0;border:0;border-radius:3px;background:#fff;color:#000;font-size:18px;font-weight:500;line-height:1;text-align:center;box-shadow:none;transform:none;cursor:pointer;
+}
+.product-page .store-purchase .store-qty-options > button:is([aria-selected=true],:hover,:focus-visible) {background:#fce8e8;outline:none;
+}
+.product-page .store-purchase .store-qty-options > button[aria-selected=true] {background:#DCDCDC;
+}
+
+/* Outline cart matching the bottom navigation's 32-unit, 1.75-stroke icons. */
+.home-bottom-nav__icon .store-bottom-cart-icon {display:block;width:30px;height:30px;flex:none;background-color:currentColor;-webkit-mask:url('/store-assets/d6d931d7519fcf2d33dbca12/images/jarir/cart-bottom-outline.svg') center / contain no-repeat;mask:url('/store-assets/d6d931d7519fcf2d33dbca12/images/jarir/cart-bottom-outline.svg') center / contain no-repeat;
+}
+
+/* Cart state follows the confirmed server count on every page and live update. */
+html[data-cart-filled] :is(.cart-count,.home-bottom-nav__badge) {background:#d4070e!important;color:#fff!important;
+}

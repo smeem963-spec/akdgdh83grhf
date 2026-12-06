@@ -1,0 +1,175 @@
+.customer-checkout-header { position: sticky; inset-block-start: 0; z-index: 2; }
+.customer-checkout-back span { translate: 0 2px; line-height: 18px; }
+.customer-checkout-back svg { display: block; flex: none; }
+
+.payment-page {
+  --payment-line: #ededee;
+  --payment-radius: 10px;
+  --payment-gap: 8px;
+  --payment-red: #d60817;
+  display: grid;
+  gap: var(--payment-gap);
+  max-inline-size: 552px;
+  margin-inline: auto;
+  padding: 8px clamp(10px, 3.2vw, 16px) calc(12px + env(safe-area-inset-bottom, 0px));
+}
+
+.payment-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 8px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  translate: 0 3px;
+}
+
+.payment-header img { display: block; flex: none; }
+.payment-preview { padding-inline: 8px; font-size: 12px; line-height: 16px; color: #6d737c; }
+
+.checkout-card {
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--payment-line);
+  border-radius: var(--payment-radius);
+  background: #fff;
+  box-shadow: 0 1px 4px #00000005;
+}
+
+.payment-summary { padding: 0; color: #404d63; font-size: 15px; font-weight: 500; }
+
+.payment-summary dl > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--payment-gap);
+  padding: 8px 12px;
+}
+
+.payment-summary .money {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 17px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.payment-summary dt, .payment-summary .money { line-height: 22px; }
+.payment-summary .money span { -webkit-text-stroke: .15px currentColor; translate: 0 .174em; }
+.payment-due { border-block-start: 1px solid #f0f0f1; color: var(--payment-red); }
+.payment-due dt { translate: 0 .17em; }
+.payment-summary .currency-symbol { display: block; flex: none; font-size: .55em; font-style: normal; line-height: 1; }
+
+@supports (mask: url('/customer-checkout/saudi-riyal.svg') center/contain no-repeat) or (-webkit-mask: url('/customer-checkout/saudi-riyal.svg') center/contain no-repeat) {
+  .payment-summary .currency-symbol {
+    width: .9em;
+    height: 1em;
+    overflow: hidden;
+    text-indent: 200%;
+    background-color: currentColor;
+    -webkit-mask: url('/customer-checkout/saudi-riyal.svg') center/contain no-repeat;
+    mask: url('/customer-checkout/saudi-riyal.svg') center/contain no-repeat;
+  }
+}
+
+.payment-methods { background: transparent; border-color: transparent; box-shadow: none; padding-block: var(--payment-gap); }
+.payment-method-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--payment-gap); }
+.payment-method { position: relative; }
+.payment-method input { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; margin: 0; opacity: 0; }
+
+.payment-method span {
+  display: grid;
+  place-items: center;
+  block-size: 36px;
+  border: 1px solid var(--payment-line);
+  border-radius: var(--payment-radius);
+}
+
+.payment-method img { display: block; width: min(50%, 41px); height: auto; }
+.payment-method input[value='mastercard'] + span img { width: min(38%, 27px); }
+.payment-method input:checked + span { border-color: #6f7780; }
+
+.fields { display: grid; gap: var(--payment-gap); }
+.payment-field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--payment-gap); }
+.field { min-inline-size: 0; }
+
+.payment-field-slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  block-size: 46px;
+  padding: 3px var(--payment-gap);
+  border: 1px solid var(--payment-line);
+  border-radius: var(--payment-radius);
+  background: #fff;
+}
+
+.payment-field-slot[data-invalid] { border-color: #a5223d; }
+.payment-field-slot::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  border-block-end: var(--checkout-focus-width) solid transparent;
+  pointer-events: none;
+  transition: var(--checkout-focus-transition);
+}
+.payment-field-slot:focus-within::after { border-block-end-color: var(--checkout-focus-color); }
+.payment-field-label { font-size: 11px; font-weight: 500; line-height: 14px; color: #48515d; cursor: text; }
+.payment-field-body, .payment-field-mount { min-inline-size: 0; }
+.payment-field-body[dir='ltr'] { text-align: right; }
+.payment-field-slot[data-payment-field='card-number']:has(.payment-card-brand:not([hidden])) .payment-field-body { padding-left: 44px; }
+
+.payment-field-mount input {
+  display: block;
+  width: 100%;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  border-radius: 0;
+  background: transparent;
+  color: #24282c;
+  text-align: inherit;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.payment-field-mount input::placeholder { color: #6d737c; font-size: 14px; font-weight: 400; opacity: 1; }
+#card-expiry::placeholder { font-size: 13px; }
+.payment-card-brand { position: absolute; inset: 50% auto auto 10px; width: 30px; height: 18px; transform: translateY(-50%); pointer-events: none; }
+.payment-card-brand img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.payment-field-error { margin: 4px 2px 0; font-size: 11px; color: #a5223d; }
+
+.complete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 38px;
+  margin-block-start: var(--payment-gap);
+  padding: 6px 12px;
+  border: 0;
+  border-radius: var(--payment-radius);
+  background: var(--payment-red);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.complete:disabled { opacity: 1; cursor: default; }
+.complete:focus-visible { outline: 1px solid #000; outline-offset: 2px; }
+.payment-notice:not(:empty) { margin-block-start: 8px; font-size: 12px; color: #48515d; }
+
+@media (forced-colors: active) {
+  .payment-method img, .payment-card-brand img { forced-color-adjust: none; background: #fff; }
+  .payment-method input:checked + span { border-color: Highlight; }
+  .payment-field-slot:focus-within::after { border-block-end-color: Highlight; }
+  .payment-summary .currency-symbol { mask: none; text-indent: 0; width: auto; height: auto; background: none; }
+}

@@ -1,0 +1,15 @@
+/* Direction-only adjustments; all original sizes, colours and fonts are retained. */
+html[lang=en] body{text-align:left}
+html[lang=en] #catDrawer.store-drawer .drawer-panel{left:0;right:auto;transform:translateX(-100%)}
+html[lang=en] #catDrawer.store-drawer.open .drawer-panel{transform:translateX(0)}
+html[lang=en] #catDrawer.store-drawer .sd-arrow{transform:scaleX(-1)}
+html[lang=en] #catDrawer.store-drawer .sd-category:is([data-sd-expanded=true],:not(.sd-animated)[open])>summary .sd-arrow{transform:rotate(-90deg)}
+html[lang=en] :is(.fa-chevron-left,.fa-chevron-right,.fa-angle-left,.fa-angle-right,.fa-arrow-left,.fa-arrow-right){transform:scaleX(-1)}
+html[lang=en] :is(#ssBack,.dl-back)>svg{transform:scaleX(-1)}
+html[lang=en] :is(input[type=email],input[type=tel],input[type=number]){direction:ltr}
+html[lang=en] [data-customer-content]{unicode-bidi:plaintext}
+/* Quantity-popup coordinates are computed from the physical left edge in the shared controller. */
+html[lang=en] .product-page .store-purchase .store-qty-options{left:var(--qty-menu-center,50%);right:auto;transform:translateX(-50%)}
+/* Equal optical offset for both labels; keep the existing pill and font metrics. */
+html[lang=en] body .cart-success .store-card-delivery :is(span,strong){padding-top:2px}
+html[lang=ar] body .cart-success .store-card-delivery :is(span,strong){padding-top:4px}

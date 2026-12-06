@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-22T07:54:54.246Z",
+  "scope": "Live customer domain, Pixel 7 emulation; no response interception or local substitutions. These checks cover the existing published version, NOT the pending navigation fix.",
+  "steps": [
+    {
+      "name": "Add product to favorites using product heart",
+      "passed": true
+    },
+    {
+      "name": "Open current favorites design by clicking live mobile navigation",
+      "passed": true
+    },
+    {
+      "name": "No oversized SVG, open temporary dialog or horizontal overflow in captured favorites view",
+      "passed": true
+    },
+    {
+      "name": "Save product note and retain after reload",
+      "passed": true
+    },
+    {
+      "name": "Reopen, edit and persist note across another reload",
+      "passed": true
+    },
+    {
+      "name": "Selected favorites quantity of two reaches real cart",
+      "passed": true
+    },
+    {
+      "name": "Increase and decrease cart quantity; increased quantity survives reload",
+      "passed": true
+    },
+    {
+      "name": "Delete favorite and retain empty state after reload",
+      "passed": true
+    },
+    {
+      "name": "Deleting favorite removes its associated note",
+      "passed": true
+    },
+    {
+      "name": "Delete cart product through quantity control and clean isolated visitor cart",
+      "passed": true
+    },
+    {
+      "name": "Repeat home-to-favorites mobile navigation three times",
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "failedResponses": [],
+  "release": "20261122-favorites-reference-3",
+  "visualMeasurements": {
+    "viewportWidth": 412,
+    "scrollWidth": 412,
+    "oversizedSvg": 0,
+    "openDialogs": 0,
+    "legacyNavigation": true,
+    "serviceWorker": false
+  },
+  "serviceWorkerRegistrations": 0,
+  "completed": true
+}

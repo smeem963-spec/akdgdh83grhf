@@ -1,0 +1,10 @@
+{
+  "name": "mayasr-independent-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "dev": "netlify dev --port 8889", "db:generate": "drizzle-kit generate" },
+  "dependencies": { "@netlify/database": "latest", "@netlify/identity": "latest", "cheerio": "latest", "drizzle-orm": "beta", "express": "^5.1.0", "postcss": "^8.5.28" },
+  "devDependencies": { "drizzle-kit": "beta" }
+}

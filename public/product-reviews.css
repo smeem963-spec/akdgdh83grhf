@@ -1,0 +1,96 @@
+/* Product review component only. Reference proportions scaled for mobile screens. */
+.pr-panel,.pr-dialog{font-family:'Tajawal',sans-serif;color:#111;direction:rtl;text-align:right;font-size:16px;line-height:1.5}
+.pr-panel *,.pr-dialog *{box-sizing:border-box}
+.pr-panel[hidden],.pr-panel [hidden]{display:none!important}
+.pr-panel{margin-top:18px;border:1px solid #0756ad;border-radius:9px;background:#fff;overflow:hidden}
+.pr-panel button,.pr-dialog button,.pr-dialog input,.pr-dialog textarea{font-family:inherit;font-size:inherit}
+.pr-tabs{display:flex;border-bottom:2px solid #f1f3f6;padding:0 16px;gap:30px}
+.pr-tabs button{position:relative;background:none;border:0;padding:15px 0 10px;color:#111;cursor:pointer;font-size:17px}
+.pr-tabs [aria-selected=true]::after{content:'';height:2px;background:#0756ad;position:absolute;bottom:-2px;inset-inline:0;border-radius:2px}
+.pr-overview{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:27px 18px 10px;align-items:start}
+.pr-average{text-align:right}.pr-average strong{display:block;font-size:58px;line-height:1.35;color:#000}.pr-average p{font-size:14px;color:#77818a;margin:8px 0 16px}
+.pr-stars{display:inline-flex;direction:rtl;gap:3px;white-space:nowrap;color:#ececec;line-height:1.2;font-size:23px}.pr-stars .filled{color:#ff7100}
+.pr-write{display:inline-flex;align-items:center;justify-content:center;gap:3px;color:#0756ad;background:#fff;border:1px solid #dadde1;border-radius:9px;padding:5px 9px;font-weight:700;cursor:pointer;white-space:nowrap}.pr-write>span{font-size:21px;line-height:1;transform:translateY(1px)}
+.pr-distribution{padding-top:3px}.pr-bar-row{display:grid;grid-template-columns:12px 1fr;gap:8px;align-items:center;margin-bottom:11px;color:#77818a;font-size:16px}.pr-bar{display:block;height:11px;background:#edf6f5;border-radius:2px;overflow:hidden}.pr-bar>span{display:block;height:100%;background:#0fb394;border-radius:2px}.pr-bar-row small{grid-column:2;font-size:10px;line-height:1;margin-top:-7px;color:#77818a}
+.pr-card{background:#fff;border:1px solid #dedede;border-radius:18px;padding:13px;margin:13px 17px;color:#111;overflow-wrap:anywhere}.pr-copy h3,.pr-copy p{font-size:17px;font-weight:700;line-height:1.5;margin:0;white-space:pre-wrap}.pr-copy h3+p{margin-top:5px;font-weight:500}.pr-card-rating{display:flex;gap:7px;align-items:center;margin:18px 0 14px;font-size:17px}.pr-card-rating bdi{font-weight:400}.pr-card-rating .pr-stars{font-size:18px}.pr-card footer{display:flex;align-items:start;justify-content:space-between;gap:12px;color:#77818a;font-size:14px}
+.pr-more{display:block;width:calc(100% - 34px);margin:17px;border:1px solid #0756ad;border-radius:9px;background:#fff;color:#0756ad;padding:8px;cursor:pointer;font-weight:700}
+.pr-empty{text-align:center;padding:54px 12px 18px}.pr-empty svg{display:block;width:145px;height:139px;margin:0 auto 12px;stroke:#42494c;stroke-width:1.3}.pr-empty h3{font-size:20px;font-weight:500;margin:0 0 6px}.pr-empty p{font-size:15px;color:#777;margin:0 0 20px}.pr-empty .pr-write{border-color:#89acd3;padding:7px 20px}.pr-expert-empty{text-align:center;padding:52px 12px 20px}.pr-expert-empty svg{display:block;width:38%;max-width:255px;height:auto;margin:0 auto 14px;stroke:#42494c;stroke-width:1.2}.pr-expert-empty h3{font-size:18px;font-weight:500;line-height:1.5;margin:0}
+.pr-dialog{padding:0;border:0;width:min(100%,580px);max-width:100%;height:90dvh;max-height:100dvh;margin:auto;background:#f5f7ff;border-radius:12px;overscroll-behavior:contain}.pr-dialog::backdrop{background:#19243570}.pr-dialog>header{display:flex;align-items:center;gap:14px;background:#fff;padding:19px 16px;border-bottom:1px solid #e1e5ea;position:sticky;top:0;z-index:1}.pr-dialog>header h2{font:500 23px/1.5 'Tajawal',sans-serif;margin:0}.pr-dialog>header button{background:none;border:0;font-size:34px;line-height:1;cursor:pointer;color:#111;padding:0 5px}.pr-dialog-body{padding:17px 15px 60px}.pr-all{background:#f8f9fa}.pr-all .pr-dialog-body{padding:0 0 20px}.pr-all .pr-card{margin:12px 16px}.pr-product{display:grid;grid-template-columns:54px 1fr auto;align-items:center;gap:10px;background:#fff;border:1px solid #eee;border-radius:9px;padding:12px;margin-bottom:26px}.pr-product>img{width:54px;height:74px;object-fit:contain}.pr-product p{margin:0;font-size:14px;line-height:1.4}.pr-product strong{font-size:14px;white-space:nowrap}.pr-product strong img{width:11px;height:13px;object-fit:contain;display:inline}
+.pr-rating{border:0;margin:0 0 30px;padding:0;display:flex;flex-direction:row-reverse;justify-content:center;gap:4px}.pr-rating legend,.pr-sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.pr-rating input{position:absolute;opacity:0;width:1px;height:1px}.pr-rating label{font-size:49px;color:#e0e3e8;line-height:1.5;cursor:pointer}.pr-rating input:checked~label{color:#ff7100}.pr-rating input:focus-visible+label{outline:2px solid #0756ad;outline-offset:2px}
+.pr-field{display:block;font-size:17px;margin-bottom:17px}.pr-field input,.pr-field textarea{display:block;width:100%;border:1px solid #dce0e6;border-radius:15px;background:transparent;color:#111;padding:12px 18px;margin-top:10px;outline-offset:3px}.pr-field input::placeholder,.pr-field textarea::placeholder{color:#929ca7}.pr-field textarea{height:120px;resize:vertical}.pr-submit{display:block;width:100%;border:0;border-radius:10px;background:#df0010;color:#fff;padding:10px;cursor:pointer;box-shadow:0 1px 2px #0002}.pr-submit:disabled{opacity:.6;cursor:wait}.pr-message{color:#b50015;font-size:14px;white-space:pre-wrap}.pr-panel button:focus-visible,.pr-dialog button:focus-visible{outline:2px solid #0756ad;outline-offset:3px}
+@media(max-width:600px){.pr-dialog{width:100%;height:100dvh;border-radius:0}.pr-compose .pr-dialog-body{padding-top:17px}.pr-compose .pr-rating{margin-top:24px;margin-bottom:30px}.pr-compose .pr-field{margin-bottom:17px}.pr-tabs{gap:28px}.pr-tabs button{font-size:16px}.pr-average strong{font-size:52px}}
+@media(min-width:800px){.pr-panel{max-width:740px}.pr-empty{padding-top:60px;padding-bottom:30px}.pr-empty svg{width:160px;height:153px}.pr-overview{padding:25px 25px 10px}.pr-tabs button{font-size:20px}}
+@media(max-width:350px){.pr-tabs{gap:16px;padding-inline:12px}.pr-tabs button{font-size:14px}.pr-overview{gap:10px;padding-inline:12px}.pr-write{font-size:14px}.pr-product{grid-template-columns:42px 1fr}.pr-product strong{grid-column:2}.pr-rating label{font-size:43px}}
+
+/* Compact review composer. */
+#prCompose.pr-compose{position:fixed;inset:0;margin:auto;min-height:0;width:min(440px,calc(100% - 28px));max-width:calc(100% - 28px);height:fit-content;max-height:calc(100dvh - 32px);border-radius:12px;overflow:auto}
+#prCompose.pr-compose>header{display:flex;align-items:center;justify-content:flex-start;padding:7px 14px;gap:8px;height:auto;min-height:44px;margin:0}
+#prCompose.pr-compose>header h2{display:flex;align-items:center;align-self:center;font:500 16px/30px 'Tajawal',sans-serif;margin:0;padding:0;min-height:0}
+#prCompose.pr-compose>header button{display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;padding:0;border:1px solid #dde3e5;border-radius:50%;background:#fff;color:#37474a;direction:ltr;margin:0;align-self:center}
+/* Retain the composer footprint as its controls become more compact. */
+#prCompose .pr-dialog-body{height:auto;min-height:0;padding:10px 14px 45px}
+#prCompose #prForm{display:block;height:auto;min-height:0;padding:0;margin:0}
+#prCompose .pr-field input,#prCompose .pr-field textarea{outline:0;box-shadow:none;border:1px solid #dce0e6;transition:border-color .15s}
+#prCompose .pr-field input:focus,#prCompose .pr-field textarea:focus{outline:0;border-color:#638273;box-shadow:none}
+#prCompose .pr-submit{margin:0}
+.pr-compose .pr-product{grid-template-columns:42px minmax(0,1fr) auto;gap:8px;padding:8px;margin-bottom:8px}
+.pr-compose .pr-product>img{width:42px;height:52px}
+.pr-compose .pr-product p{font-size:13px}
+.pr-compose .pr-product strong{display:inline-flex;align-items:baseline;gap:3px;font-size:13px}
+.pr-compose .pr-product strong img{width:9px;height:11px;align-self:baseline;transform:translateY(2px)}
+.pr-compose .pr-rating{margin:4px 0 8px;gap:4px}
+.pr-compose .pr-rating label{line-height:1.2}
+.pr-compose .pr-rating label,.profile-rating-star{font-size:32px;color:#e0e3e8}
+.pr-compose .pr-rating input:checked~label,.profile-rating-star.profile-star-filled{color:#ff7100}
+.pr-compose .pr-field{font-size:15px;margin-bottom:7px}
+.pr-compose .pr-field input,.pr-compose .pr-field textarea{font-size:15px;border-radius:10px;padding:7px 12px;margin-top:5px}
+.pr-compose .pr-field textarea{height:72px;min-height:64px}
+.pr-compose .pr-submit{font-size:16px;min-height:38px;padding:6px}
+.pr-compose .pr-message{margin:8px 0;font-size:13px}
+.pr-compose .pr-message:empty{display:none}
+@media(max-width:350px){.pr-compose .pr-product{grid-template-columns:36px minmax(0,1fr)}.pr-compose .pr-product>img{width:36px}.pr-compose .pr-product strong{grid-column:2}.pr-compose .pr-dialog-body{padding-inline:10px}}
+
+/* Receipt confirmation appears only after the server accepts a pending review. */
+
+/* Compact review presentation shared by every product; composer and receipt stay separate. */
+#pdpReviews{margin-top:12px;border-width:.75px}
+#pdpReviews .pr-tabs{gap:22px;padding:0 12px;border-bottom-width:1px}
+#pdpReviews .pr-tabs button{font-size:13px;font-weight:500;line-height:1.5;padding:10px 0 8px}
+#pdpReviews .pr-tabs [aria-selected=true]::after{bottom:-1px;height:1.5px}
+#pdpReviews .pr-overview{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;padding:12px 12px 4px}
+#pdpReviews .pr-average strong{font-size:34px;line-height:1.15}
+#pdpReviews .pr-stars{font-size:16px;gap:2px}
+#pdpReviews .pr-average p{font-size:11px;margin:4px 0 7px}
+#pdpReviews .pr-write{display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;line-height:18px;gap:4px;padding:3px 8px;border-radius:7px;min-height:26px}
+#pdpReviews .pr-write>span{font-size:inherit;line-height:inherit;transform:none}
+#pdpReviews .pr-write .pr-write-icon{display:block;flex:0 0 13px;width:13px;height:13px;margin:0;stroke:currentColor;stroke-width:1.5}
+#pdpReviews .pr-distribution{padding-top:2px}
+#pdpReviews .pr-bar-row{grid-template-columns:9px minmax(0,1fr);gap:5px;margin-bottom:6px;font-size:11px;line-height:1.2}
+#pdpReviews .pr-bar{height:6px}
+#pdpReviews .pr-bar-row small{font-size:9px;margin-top:-3px}
+#pdpReviews .pr-card,#prAll .pr-card{background:#fff;border:1px solid #eceef0;border-radius:11px;padding:9px 10px;margin:7px 12px;box-shadow:0 1px 3px #19243506}
+#pdpReviews .pr-copy h3,#pdpReviews .pr-copy p,#prAll .pr-copy h3,#prAll .pr-copy p{font-size:13px;font-weight:500;line-height:1.65}
+#pdpReviews .pr-copy h3+p,#prAll .pr-copy h3+p{margin-top:3px;font-weight:500}
+#pdpReviews .pr-card-rating,#prAll .pr-card-rating{gap:5px;margin:6px 0 5px;font-size:12px;line-height:1.25}
+#pdpReviews .pr-card-rating .pr-stars,#prAll .pr-card-rating .pr-stars{font-size:13px;gap:2px}
+#pdpReviews .pr-card footer,#prAll .pr-card footer{align-items:baseline;gap:8px;font-size:11px;line-height:1.5}
+#pdpReviews .pr-card footer bdi,#prAll .pr-card footer bdi{min-width:0}
+#pdpReviews .pr-more{width:calc(100% - 24px);margin:8px 12px 11px;padding:5px 10px;min-height:32px;border-radius:8px;font-size:12px;font-weight:500;line-height:1.5}
+#pdpReviews .pr-empty,#pdpReviews .pr-expert-empty{padding:20px 12px 16px}
+#pdpReviews .pr-empty svg{width:86px;height:82px;margin-bottom:8px}
+#pdpReviews .pr-expert-empty svg{width:90px;max-width:100%;margin-bottom:8px}
+#pdpReviews .pr-empty h3,#pdpReviews .pr-expert-empty h3{font-size:14px;margin-bottom:4px}
+#pdpReviews .pr-empty p{font-size:12px;margin-bottom:10px}
+#prAll.pr-all{position:fixed;inset:0;width:min(440px,calc(100% - 32px));max-width:calc(100% - 32px);height:fit-content;max-height:min(78dvh,680px);margin:auto;border-radius:12px;overflow:auto;box-shadow:0 12px 36px #1924351f}
+#prAll>header{gap:8px;padding:7px 12px;min-height:44px}
+#prAll>header h2{font:500 16px/1.5 'Tajawal',sans-serif;margin:0}
+#prAll>header button{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;padding:0;border:1px solid #e1e5ea;border-radius:50%;background:#fff;direction:ltr}
+#prAll .pr-dialog-body{padding:2px 0 5px}
+#prAll .pr-card{margin:7px 10px}
+@media(max-width:350px){
+ #pdpReviews .pr-tabs{gap:16px}
+ #pdpReviews .pr-overview{gap:10px;padding-inline:10px}
+ #pdpReviews .pr-average strong{font-size:30px}
+ #prAll.pr-all{width:calc(100% - 24px);max-width:calc(100% - 24px)}
+ #prAll>header h2{font-size:15px}
+}

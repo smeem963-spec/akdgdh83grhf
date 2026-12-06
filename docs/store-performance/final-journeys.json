@@ -1,0 +1,136 @@
+{
+  "scope": "Live production baseline versus local files intercepted over production HTML/API, Chromium Pixel 7 emulation. Not post-deploy validation. Browser HTTP cache disabled equally by interception; no network throttling.",
+  "runs": [
+    {
+      "modified": false,
+      "initial": {
+        "ttfbMs": 1076,
+        "domMs": 2335.0999999999767,
+        "loadMs": 2436.2999999999884,
+        "decodedHtml": 2031112
+      },
+      "transitions": [
+        {
+          "target": "product",
+          "ms": 570.6999999999534,
+          "path": "/product.php",
+          "notice": false,
+          "htmlRequests": 1
+        },
+        {
+          "target": "home",
+          "ms": 1469.2000000000116,
+          "path": "/",
+          "notice": false,
+          "htmlRequests": 1
+        },
+        {
+          "target": "product",
+          "ms": 630.5,
+          "path": "/product.php",
+          "notice": false,
+          "htmlRequests": 1
+        },
+        {
+          "target": "home",
+          "ms": 1379.6999999999534,
+          "path": "/",
+          "notice": false,
+          "htmlRequests": 1
+        },
+        {
+          "target": "product",
+          "ms": 613.7999999999884,
+          "path": "/product.php",
+          "notice": false,
+          "htmlRequests": 1
+        },
+        {
+          "target": "home",
+          "ms": 1425.7999999999884,
+          "path": "/",
+          "notice": false,
+          "htmlRequests": 1
+        }
+      ],
+      "interactions": {
+        "favoriteInitiallyEmpty": true,
+        "wishlistButtons": 1,
+        "favoriteAdded": true,
+        "notePersisted": true,
+        "cartCount": 1,
+        "favoriteRemoved": true
+      },
+      "documents": 2,
+      "errors": [],
+      "network": []
+    },
+    {
+      "modified": true,
+      "initial": {
+        "ttfbMs": 1398.9000000000233,
+        "domMs": 2522.9000000000233,
+        "loadMs": 2524.5,
+        "decodedHtml": 1674996
+      },
+      "transitions": [
+        {
+          "target": "product",
+          "ms": 601,
+          "path": "/product.php",
+          "notice": false,
+          "htmlRequests": 1
+        },
+        {
+          "target": "home",
+          "ms": 1732.100000000035,
+          "path": "/",
+          "notice": false,
+          "htmlRequests": 1
+        },
+        {
+          "target": "product",
+          "ms": 408.0999999999767,
+          "path": "/product.php",
+          "notice": false,
+          "htmlRequests": 0
+        },
+        {
+          "target": "home",
+          "ms": 382,
+          "path": "/",
+          "notice": false,
+          "htmlRequests": 0
+        },
+        {
+          "target": "product",
+          "ms": 295,
+          "path": "/product.php",
+          "notice": false,
+          "htmlRequests": 0
+        },
+        {
+          "target": "home",
+          "ms": 347.9000000000233,
+          "path": "/",
+          "notice": false,
+          "htmlRequests": 0
+        }
+      ],
+      "interactions": {
+        "favoriteInitiallyEmpty": true,
+        "wishlistButtons": 1,
+        "favoriteAdded": true,
+        "notePersisted": true,
+        "cartCount": 1,
+        "favoriteRemoved": true
+      },
+      "documents": 2,
+      "errors": [],
+      "network": []
+    }
+  ],
+  "origin": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+  "measurement": "Elapsed time from navigation call until the next animation frame after DOM commit; does not wait for all lazy images. Initial load is Navigation Timing loadEventEnd.",
+  "productionAfterDeploymentVerified": false
+}

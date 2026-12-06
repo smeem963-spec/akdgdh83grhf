@@ -1,0 +1,47 @@
+{
+  "scope": "Local transformation check only. Not production request timing; input document construction excluded equally.",
+  "rows": [
+    {
+      "page": "index.php",
+      "language": "ar",
+      "identical": true,
+      "reparseMs": 648.701051,
+      "reuseMs": 517.674904
+    },
+    {
+      "page": "index.php",
+      "language": "en",
+      "identical": true,
+      "reparseMs": 640.3348470000001,
+      "reuseMs": 491.80526599999985
+    },
+    {
+      "page": "favorites.php",
+      "language": "ar",
+      "identical": true,
+      "reparseMs": 32.30699100000038,
+      "reuseMs": 27.60972700000002
+    },
+    {
+      "page": "favorites.php",
+      "language": "en",
+      "identical": true,
+      "reparseMs": 28.943805999999768,
+      "reuseMs": 29.585042000000158
+    },
+    {
+      "page": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "language": "ar",
+      "identical": true,
+      "reparseMs": 50.469317000000046,
+      "reuseMs": 43.01402300000018
+    },
+    {
+      "page": "product.php?slug=%D8%A7%D9%8A%D9%81%D9%88%D9%86-18-%D8%A8%D8%B1%D9%88-%D9%85%D8%A7%D9%83%D8%B3%D8%8C-256-%D8%AC%D9%8A%D8%AC%D8%A7-%D8%A8%D8%A7%D9%8A%D8%AA%D8%8C-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D8%A8%D9%8A",
+      "language": "en",
+      "identical": true,
+      "reparseMs": 49.69510700000001,
+      "reuseMs": 40.27304400000003
+    }
+  ]
+}

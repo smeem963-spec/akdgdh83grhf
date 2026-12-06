@@ -1,0 +1,14 @@
+:root{--store-red-price:#f70008;--store-price-ink-offset:.1735em}
+
+html body .store-product-card .current-price{
+ direction:ltr;flex-direction:row-reverse;justify-content:flex-start;
+}
+html:root[dir="ltr"] body .product-card.store-product-card .current-price{justify-content:flex-end}
+html body .store-product-preview .pdp-reference-info .current-price{direction:rtl;flex-direction:row;justify-content:flex-start}
+.fav-price,.cart-success__money,.search-result-card .src-price{direction:rtl}
+html[dir="ltr"] .fav-price{justify-content:flex-end}
+
+:is(.store-card-price-amount,.fav-price > bdi,.cmp-price > bdi,.cart-amounts .amount > span,.cart-success__money > bdi,.orders-money > span,.store-purchase-price > span,.src-price-num,.money > bdi,.choice .money > b){
+ position:relative;inset-block-start:var(--store-price-ink-offset);
+}
+.store-price-unit{display:inline-block}

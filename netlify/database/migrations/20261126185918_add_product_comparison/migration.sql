@@ -1,0 +1,1 @@
+ALTER TABLE "store_preferences" ADD COLUMN "comparison" jsonb DEFAULT '[]' NOT NULL;

@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-22",
+  "initialCustomerDomainPagesWithHTTP200": 143,
+  "customerDomain": "https://identical-online-store.netlify.app",
+  "interruption": "TLS handshake failed with SSL alert internal error before an HTTP response. Reproduced with both Chromium/Playwright and curl. No HTTP 429 response was received in the completed sequential scan requests.",
+  "comparison": {
+    "publishedDeployPermalink": "https://6b028691b0c7ec1dc3b9c309--identical-online-store.netlify.app",
+    "publishedDeployHTTPStatus": 200,
+    "netlifyDocsHTTPStatus": 200
+  },
+  "interpretation": "Customer-domain connectivity from this runner remained unverified after the interruption. Success on the published deploy permalink does not prove customer-domain TLS or connectivity from real phones. No certificate, DNS, or access-control settings were changed.",
+  "continuation": "The remaining published pages and the intercepted local browser-file checks used the same published deploy permalink. Each continued row records testedOrigin. This is the previously published deploy, not a deployment of the changes in this run."
+}

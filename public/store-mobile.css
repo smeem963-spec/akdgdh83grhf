@@ -1,0 +1,65 @@
+:is(a, button, [role="button"]):where(
+ .home-product-view-all, .customer-checkout-back, .account-back, .profile-header-back,
+ .auth-back, .auth-login-back, .address-back, .breadcrumb-back, .search-back-btn,
+ .dl-back, .sd-account-back, #ssBack, #dlReturn, [data-catalog-back], [data-pr-close],
+ [aria-label="رجوع"], [aria-label^="العودة إلى"], [aria-label="Back" i], [aria-label^="Return to " i]
+) {
+ touch-action: manipulation;
+ -webkit-tap-highlight-color: transparent;
+ transition: none !important;
+ animation: none !important;
+}
+:is(a, button, [role="button"]):where(
+ .home-product-view-all, .customer-checkout-back, .account-back, .profile-header-back,
+ .auth-back, .auth-login-back, .address-back, .breadcrumb-back, .search-back-btn,
+ .dl-back, .sd-account-back, #ssBack, #dlReturn, [data-catalog-back], [data-pr-close],
+ [aria-label="رجوع"], [aria-label^="العودة إلى"], [aria-label="Back" i], [aria-label^="Return to " i]
+):focus:not(:focus-visible) {outline: none !important}
+
+#pdpLightboxStage {touch-action:none}
+
+@media (max-width: 1024px), (pointer: coarse) {
+ :root, html > body {
+  max-inline-size: 100%;
+  overflow-x: clip;
+ }
+}
+
+@supports (-webkit-touch-callout: none) {
+ @media (pointer: coarse) {
+  html body :is(
+   input:not([type]), input:is([type="text"], [type="search"], [type="email"], [type="tel"], [type="url"], [type="password"], [type="number"]),
+   textarea, select, [contenteditable="true"], [contenteditable="plaintext-only"]
+  ):not([readonly]) {font-size: max(16px, 1em) !important;min-inline-size:0}
+ }
+}
+
+html[data-store-keyboard] dialog[open]:focus-within {
+ position: fixed;
+ bottom: var(--store-visual-bottom) !important;
+ max-height: calc(var(--store-visual-height) - 16px) !important;
+ overflow-y: auto;
+}
+:root {
+ -webkit-text-size-adjust: 100%;
+ text-size-adjust: 100%;
+}
+
+@media (pointer: coarse) {
+ html, body, .ss-page {
+  touch-action: manipulation;
+ }
+ :is(a[href], button, [role="button"], [role="tab"], [role="option"], input, select, textarea, summary, label) {
+  -webkit-tap-highlight-color: transparent;
+ }
+ :is(a[href], button, [role="button"], input, select, textarea):not(:where(#homeSlider, .pc-image-slider, #pdpLightbox, .leaflet-container, .address-guide-handle, .account-language-handle, .cart-success__grip)):not(:where(#homeSlider, .pc-image-slider, #pdpLightbox, .leaflet-container) *) {
+  touch-action: manipulation;
+ }
+ #homeSlider.hs-slider {
+  touch-action: pan-y;
+ }
+ .qc-image-wrap, .qc-track, .pc-image-slider, .pc-image-track,
+ html body .store-product-preview .pdp-reference-layout :is(.hero-slider, .hero-track) {
+  touch-action: pan-x pan-y;
+ }
+}

@@ -1,0 +1,1 @@
+ALTER TABLE "store_preferences" ADD COLUMN "language" text DEFAULT 'ar' NOT NULL;

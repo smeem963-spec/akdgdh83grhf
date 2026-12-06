@@ -1,0 +1,9 @@
+:root {
+  --checkout-focus-color: #1769C2;
+  --checkout-focus-width: 2px;
+  --checkout-focus-transition: border-color .15s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --checkout-focus-transition: none; }
+}

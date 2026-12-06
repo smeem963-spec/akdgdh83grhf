@@ -1,0 +1,2 @@
+ALTER TABLE "store_delivery_rules" ADD COLUMN "enabled" boolean DEFAULT true NOT NULL;--> statement-breakpoint
+ALTER TABLE "store_delivery_rules" ADD COLUMN "all_products_eligible" boolean DEFAULT false NOT NULL;

@@ -1,0 +1,822 @@
+{
+  "date": "2026-11-22T08:33:58.312Z",
+  "origin": "https://identical-online-store.netlify.app",
+  "device": "Chromium, Pixel 7 emulation; not a physical phone",
+  "method": "Two isolated browser sessions against published HTML; native arm replaces only store-navigation.js with an empty script. No production configuration changes.",
+  "arms": [
+    {
+      "mode": "internal",
+      "errors": [],
+      "badResponses": [],
+      "samples": [
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336438341.3,
+          "router": true,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": false,
+              "naturalWidth": 0
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": false,
+              "naturalWidth": 0
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": false,
+              "naturalWidth": 0
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "populated-first",
+          "fullDocumentLoad": false
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336438341.3,
+          "router": true,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "populated-images-ready"
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336438341.3,
+          "router": true,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "repeat-1",
+          "fullDocumentLoad": false
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336438341.3,
+          "router": true,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "repeat-2",
+          "fullDocumentLoad": false
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336438341.3,
+          "router": true,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "repeat-3",
+          "fullDocumentLoad": false
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336438341.3,
+          "router": true,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 0,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "empty"
+        }
+      ],
+      "release": "presentation-bf566c3407a3e59c24ce851a",
+      "heartCandidates": 270,
+      "noteSaved": true,
+      "notePreserved": true,
+      "cleanedUp": true,
+      "completed": true,
+      "video": "recordings/page@8321e540514dd3e66251fcdd665d55e8.webm"
+    },
+    {
+      "mode": "native",
+      "errors": [],
+      "badResponses": [],
+      "samples": [
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336447822.4,
+          "router": false,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "populated-first",
+          "fullDocumentLoad": true
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336447822.4,
+          "router": false,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "populated-images-ready"
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336451666.6,
+          "router": false,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "repeat-1",
+          "fullDocumentLoad": true
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336456716.1,
+          "router": false,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "repeat-2",
+          "fullDocumentLoad": true
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336459783.7,
+          "router": false,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 1,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [
+            {
+              "src": "/images/products/iphone18/d298f050ca71b1c0d18655b0cae94cf968592143ac014a2cdad0f0655ca2985c.jpg",
+              "complete": true,
+              "naturalWidth": 800
+            },
+            {
+              "src": "/images/footer/apple.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/saudi-riyal-black.svg",
+              "complete": true,
+              "naturalWidth": 134
+            },
+            {
+              "src": "/images/favorites/remove.svg",
+              "complete": true,
+              "naturalWidth": 150
+            },
+            {
+              "src": "/images/favorites/note-add.svg",
+              "complete": true,
+              "naturalWidth": 16
+            },
+            {
+              "src": "/images/jarir/cart-product.svg",
+              "complete": true,
+              "naturalWidth": 16
+            }
+          ],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "repeat-3",
+          "fullDocumentLoad": true
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.php?lang=ar",
+          "timeOrigin": 1795336459783.7,
+          "router": false,
+          "release": "presentation-bf566c3407a3e59c24ce851a",
+          "design": "jarir-reference-v3",
+          "cardCount": 0,
+          "width": 412,
+          "scrollWidth": 412,
+          "openDialogs": 0,
+          "oversizedSvg": 0,
+          "images": [],
+          "priceColor": "rgb(223, 0, 9)",
+          "css": [
+            "https://identical-online-store.netlify.app/store-progress.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-search.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/fonts/tajawal.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/69575aca55c1a333c1a2c487-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/delivery-location.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/store-header.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-drawer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/favorites.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/i18n-css/product-cards.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/bottom-navigation.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-footer.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-ar.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/presentation-css/b3b3dda7867b204688330c90-en.css?v=presentation-bf566c3407a3e59c24ce851a",
+            "https://identical-online-store.netlify.app/store-language.css?v=presentation-bf566c3407a3e59c24ce851a"
+          ],
+          "label": "empty"
+        }
+      ],
+      "release": "presentation-bf566c3407a3e59c24ce851a",
+      "heartCandidates": 270,
+      "noteSaved": true,
+      "notePreserved": true,
+      "cleanedUp": true,
+      "completed": true,
+      "video": "recordings/page@2c20e6424973dd35cf2b641f20692b9f.webm"
+    }
+  ]
+}

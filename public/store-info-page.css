@@ -1,0 +1,93 @@
+html:root:has(> body.store-information),
+html:root > body.store-information {
+  background: #fff;
+}
+
+html:root > body.store-information {
+  padding-block-start: 0;
+}
+
+html:root > body.store-information > .customer-checkout-header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(31 48 69 / 9.1%);
+}
+
+.store-information .customer-checkout-back span {
+  translate: 0 1.5px;
+}
+
+.store-info-page {
+  --info-blue: #24569b;
+  box-sizing: border-box;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 16px clamp(16px, 3vw, 32px) calc(28px + env(safe-area-inset-bottom, 0px));
+  font: 400 13.3px/1.65 'Tajawal', sans-serif;
+  color: #222222;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.store-info-page section + section {
+  margin-block-start: 15px;
+}
+
+.store-info-page :is(h1, h2, h3) {
+  margin: 0;
+  color: var(--info-blue);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.store-info-page > h1 {
+  color: #d60817;
+  font-size: 18px;
+  margin-block-end: 10px;
+}
+
+.store-info-page h2:not(.info-numbered) {
+  font-size: 17px;
+  margin-block-end: 5px;
+}
+
+.store-info-page .info-numbered {
+  display: grid;
+  grid-template-columns: 12px minmax(0, 1fr);
+  align-items: first baseline;
+  column-gap: 4px;
+  margin-block-end: 4px;
+  font-size: 16px;
+}
+
+.store-info-page .info-numbered bdi {
+  text-align: right;
+}
+
+.store-info-page h3.info-numbered {
+  font-size: 13.5px;
+}
+
+.store-info-page :is(p, ul, li) {
+  margin: 0;
+  font-weight: 400;
+}
+
+.store-info-page ul {
+  padding-inline-start: 12px;
+  list-style-position: outside;
+  list-style-type: disc;
+}
+
+.store-info-page li::marker {
+  font-size: .62em;
+}
+
+.store-info-page p + :is(p, ul),
+.store-info-page li + li {
+  margin-block-start: 3px;
+}
+
+.store-info-page .store-info-closing {
+  color: var(--info-blue);
+  font-weight: 500;
+}

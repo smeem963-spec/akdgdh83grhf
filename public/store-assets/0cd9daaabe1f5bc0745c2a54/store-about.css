@@ -1,0 +1,86 @@
+/* About Mayasra: presentation only; original copy and storefront chrome stay intact. */
+.info-page.mayasra-about {
+  --about-heading: #ec1d24;
+  box-sizing: border-box;
+  max-width: 960px;
+  margin: 40px auto 64px;
+  padding: 0 32px;
+}
+.mayasra-about .info-hero {
+  margin: 0;
+  padding: 0 0 28px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #e8e9ec;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: start;
+}
+.mayasra-about .info-hero h1 {
+  margin: 0 0 14px;
+  color: var(--about-heading);
+  font-size: clamp(22px, 2.3vw, 28px);
+  font-weight: 500;
+  line-height: 1.65;
+}
+.mayasra-about .info-hero p {
+  max-width: 760px;
+  margin: 0;
+  color: #484b50;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 2;
+}
+.mayasra-about .info-section {
+  padding: 32px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+  text-align: start;
+}
+.mayasra-about .info-section h2 {
+  margin: 0 0 20px;
+  color: var(--about-heading);
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.7;
+  scroll-margin-top: 160px;
+}
+.mayasra-about .info-content p {
+  position: relative;
+  margin: 0;
+  padding: 24px 0;
+  color: #34373b;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 2.1;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.mayasra-about .info-content p:first-child { padding-top: 0; }
+.mayasra-about .info-content p + p { border-top: 1px solid #eeeff1; }
+.mayasra-about .info-content .about-detail { padding-inline-start: 46px; }
+.mayasra-about .about-icon {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 29px;
+  display: block;
+  width: 24px;
+  height: 24px;
+  color: #6b7077;
+  pointer-events: none;
+}
+.mayasra-about .info-content p:last-child {
+  padding-bottom: 0;
+  color: #484b50;
+}
+@media (max-width: 600px) {
+  .info-page.mayasra-about { margin: 26px auto 44px; padding-inline: 20px; }
+  .mayasra-about .info-hero { padding-bottom: 22px; }
+  .mayasra-about .info-section { padding-top: 24px; }
+  .mayasra-about .info-section h2 { font-size: 19px; margin-bottom: 16px; }
+  .mayasra-about .info-content p { font-size: 16px; line-height: 2; padding-block: 22px; }
+  .mayasra-about .info-content .about-detail { padding-inline-start: 36px; }
+  .mayasra-about .about-icon { top: 26px; width: 22px; height: 22px; }
+}

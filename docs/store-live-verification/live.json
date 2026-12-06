@@ -1,0 +1,263 @@
+{
+  "started": "2026-11-22T07:12:16.523Z",
+  "origin": "https://identical-online-store.netlify.app",
+  "device": "Chromium, Pixel 7 emulation; no physical phone; no throttling",
+  "interceptedResponses": false,
+  "steps": [
+    {
+      "name": "Open actual customer domain",
+      "passed": true,
+      "elapsedMs": 2966
+    },
+    {
+      "name": "Published browser assets match working source",
+      "passed": true,
+      "elapsedMs": 382
+    },
+    {
+      "name": "Empty favorites",
+      "passed": true,
+      "elapsedMs": 487
+    },
+    {
+      "name": "Add favorite through product UI",
+      "passed": true,
+      "elapsedMs": 610
+    },
+    {
+      "name": "Save and reopen favorite note",
+      "passed": true,
+      "elapsedMs": 329
+    },
+    {
+      "name": "Edit note and persist across reload",
+      "passed": true,
+      "elapsedMs": 1117
+    },
+    {
+      "name": "Delete note by submitting empty field",
+      "passed": true,
+      "elapsedMs": 215
+    },
+    {
+      "name": "Add selected favorite quantity to cart",
+      "passed": true,
+      "elapsedMs": 512
+    },
+    {
+      "name": "Checkout opens and returns without order or payment",
+      "passed": true,
+      "elapsedMs": 1594
+    },
+    {
+      "name": "Repeated navigation, browser back and forward",
+      "passed": true,
+      "elapsedMs": 8155
+    },
+    {
+      "name": "Search results and browser history",
+      "passed": true,
+      "elapsedMs": 1135
+    },
+    {
+      "name": "Rapid superseded navigation, last intent wins",
+      "passed": true,
+      "elapsedMs": 2102
+    },
+    {
+      "name": "Remove favorite and verify empty state after reload",
+      "passed": true,
+      "elapsedMs": 1211
+    },
+    {
+      "name": "Account and login presentation",
+      "passed": true,
+      "elapsedMs": 3434,
+      "detail": "Pages only; no real account credentials, registration or recovery email submitted"
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrorCount": 0,
+  "failedResponses": [],
+  "failedRequests": [
+    {
+      "path": "/api/preferences",
+      "reason": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/api/preferences",
+      "reason": "net::ERR_ABORTED"
+    }
+  ],
+  "documentRequests": [
+    "/",
+    "/favorites.php",
+    "/checkout.php",
+    "/cart.php",
+    "/favorites.php",
+    "/account.php",
+    "/login.php",
+    "/register.php",
+    "/forgot-password.php"
+  ],
+  "release": "20261122-store-stability-2",
+  "assets": [
+    {
+      "path": "/js/store-navigation.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/js/store-page.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/js/favorites.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/js/persistence.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/js/store.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/js/category-motion.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/js/main.js",
+      "status": 200,
+      "matches": true
+    },
+    {
+      "path": "/favorites.css",
+      "status": 200,
+      "matches": true
+    }
+  ],
+  "timings": [
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 404
+    },
+    {
+      "path": "/product.php",
+      "elapsedMs": 252
+    },
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 187
+    },
+    {
+      "path": "/cart.php",
+      "elapsedMs": 203
+    },
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 184
+    },
+    {
+      "path": "/cart.php",
+      "elapsedMs": 167
+    },
+    {
+      "path": "/",
+      "elapsedMs": 1445
+    },
+    {
+      "path": "/product.php",
+      "elapsedMs": 505
+    },
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 167
+    },
+    {
+      "path": "/cart.php",
+      "elapsedMs": 166
+    },
+    {
+      "path": "/",
+      "elapsedMs": 803
+    },
+    {
+      "path": "/product.php",
+      "elapsedMs": 282
+    },
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 164
+    },
+    {
+      "path": "/cart.php",
+      "elapsedMs": 167
+    },
+    {
+      "path": "/",
+      "elapsedMs": 383
+    },
+    {
+      "path": "/product.php",
+      "elapsedMs": 279
+    },
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 180
+    },
+    {
+      "path": "/cart.php",
+      "elapsedMs": 183
+    },
+    {
+      "path": "/",
+      "elapsedMs": 424
+    },
+    {
+      "path": "/product.php",
+      "elapsedMs": 328
+    },
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 180
+    },
+    {
+      "path": "/cart.php",
+      "elapsedMs": 149
+    },
+    {
+      "path": "/",
+      "elapsedMs": 322
+    },
+    {
+      "path": "/product.php",
+      "elapsedMs": 225
+    },
+    {
+      "path": "/",
+      "elapsedMs": 335
+    },
+    {
+      "path": "/favorites.php",
+      "elapsedMs": 446
+    }
+  ],
+  "initialNavigation": {
+    "ttfbMs": 1191.7999999998137,
+    "domContentLoadedMs": 2072.2999999998137,
+    "loadMs": 2074.100000000093
+  },
+  "frames": {
+    "count": 34,
+    "overlays": []
+  },
+  "isolatedVisitorCleaned": true,
+  "finished": "2026-11-22T07:12:40.962Z"
+}

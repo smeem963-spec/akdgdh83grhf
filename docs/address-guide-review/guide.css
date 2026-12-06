@@ -1,0 +1,41 @@
+.account-addresses .address-guide-review .address-guide-scroll {
+  padding:14px 18px calc(18px + env(safe-area-inset-bottom,0px));
+  font:400 13px/1.65 Tajawal,sans-serif;
+  text-align:start;
+  scrollbar-gutter:stable;
+}
+
+.account-addresses .address-guide-review .address-guide-method {
+  margin:16px 0 0;
+  padding:0;
+  border:0;
+}
+
+.account-addresses .address-guide-review .address-guide-method h3 {
+  margin:0 0 6px;
+  font:500 14px/1.55 Tajawal,sans-serif;
+}
+
+.account-addresses .address-guide-review .address-guide-method ol {
+  padding-inline:18px 0;
+}
+
+.account-addresses .address-guide-review .address-guide-method li + li {
+  margin-block-start:10px;
+}
+
+.account-addresses .address-guide-review .address-guide-review-image {
+  box-sizing:border-box;
+  display:block;
+  inline-size:min(100%,320px);
+  block-size:auto;
+  margin:6px auto 0;
+  border:1px solid #e2e4e7;
+  border-radius:8px;
+}
+
+.account-addresses .address-guide-review .address-guide-note {
+  margin:14px 0 0;
+  padding-block-start:10px;
+  color:var(--account-muted);
+}

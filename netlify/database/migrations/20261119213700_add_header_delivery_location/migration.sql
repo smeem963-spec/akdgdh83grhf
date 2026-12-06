@@ -1,0 +1,1 @@
+ALTER TABLE "store_preferences" ADD COLUMN "delivery_location" jsonb;

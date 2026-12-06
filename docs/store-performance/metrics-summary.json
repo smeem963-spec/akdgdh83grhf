@@ -1,0 +1,29 @@
+{
+  "home": {
+    "baselineMeanMs": 1402.749999999971,
+    "modifiedMeanMs": 364.95000000001164,
+    "reductionPercent": 73.98324719301235,
+    "samplesEach": 2
+  },
+  "product": {
+    "baselineMeanMs": 622.1499999999942,
+    "modifiedMeanMs": 351.54999999998836,
+    "reductionPercent": 43.49433416378821,
+    "samplesEach": 2
+  },
+  "initialLoad": {
+    "baselineMs": 2436.2999999999884,
+    "modifiedMs": 2524.5,
+    "conclusion": "No verified initial-load speed improvement; modified sample was slower. This is intercepted browser timing, not deployed server performance."
+  },
+  "htmlFetches": {
+    "baseline": 6,
+    "modified": 2
+  },
+  "decodedHomeHTMLBytes": {
+    "baseline": 2031112,
+    "modified": 1674996
+  },
+  "identicalMobileArabicScreenshot": true,
+  "scope": "Browser interception comparison on the same previously published deploy, Pixel 7 emulation, no throttling. Repeated-navigation samples only; not post-deploy measurements. Concurrent audits can affect timings."
+}

@@ -1,0 +1,1052 @@
+[
+  {
+    "path": "/.well-known/assetlinks.json",
+    "status": 200,
+    "bytes": 276,
+    "svg": false
+  },
+  {
+    "path": "/apple-app-site-association",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/GiftCard.svg",
+    "status": 200,
+    "bytes": 1406,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/about.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/account-fill.svg",
+    "status": 200,
+    "bytes": 1402,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/account-outline.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/account.svg",
+    "status": 200,
+    "bytes": 1688,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/add-fill.svg",
+    "status": 200,
+    "bytes": 420,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/add.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/alinma.svg",
+    "status": 200,
+    "bytes": 3063,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/american-express-blue.svg",
+    "status": 200,
+    "bytes": 3961,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/amex.svg",
+    "status": 200,
+    "bytes": 6138,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/apple-pay.svg",
+    "status": 200,
+    "bytes": 2034,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/arib.svg",
+    "status": 200,
+    "bytes": 52324,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/arrow-back.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/arrow-down-full.svg",
+    "status": 200,
+    "bytes": 179,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/arrow-down.svg",
+    "status": 200,
+    "bytes": 277,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/arrow-right.svg",
+    "status": 200,
+    "bytes": 296,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/arrow-up.svg",
+    "status": 200,
+    "bytes": 298,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/back.svg",
+    "status": 200,
+    "bytes": 666,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/bell.svg",
+    "status": 200,
+    "bytes": 470,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/benefit.svg",
+    "status": 200,
+    "bytes": 14868,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/call.svg",
+    "status": 200,
+    "bytes": 1636,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/cancel-filled.svg",
+    "status": 200,
+    "bytes": 656,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/cancel-solid.svg",
+    "status": 200,
+    "bytes": 171,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/cancel.svg",
+    "status": 200,
+    "bytes": 405,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/card-add.svg",
+    "status": 200,
+    "bytes": 1026,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/card-link.svg",
+    "status": 200,
+    "bytes": 1176,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/card.svg",
+    "status": 200,
+    "bytes": 1944,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/cart-plus.svg",
+    "status": 200,
+    "bytes": 777,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/cart-product.svg",
+    "status": 200,
+    "bytes": 1045,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/cart.svg",
+    "status": 200,
+    "bytes": 1123,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/catalogue.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/categories.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/category-outline.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/category.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/caution.svg",
+    "status": 200,
+    "bytes": 436,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/check.svg",
+    "status": 200,
+    "bytes": 265,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/chevron-right.svg",
+    "status": 200,
+    "bytes": 228,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/clock-filled.svg",
+    "status": 200,
+    "bytes": 314,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/close.svg",
+    "status": 200,
+    "bytes": 291,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/cod-footer.svg",
+    "status": 200,
+    "bytes": 8375,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/compare-file.svg",
+    "status": 200,
+    "bytes": 383,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/compare-product-success.svg",
+    "status": 200,
+    "bytes": 982,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/compare-product.svg",
+    "status": 200,
+    "bytes": 1335,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/compare.svg",
+    "status": 200,
+    "bytes": 145,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/completed-circle.svg",
+    "status": 200,
+    "bytes": 327,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/completed-fill.svg",
+    "status": 200,
+    "bytes": 312,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/coupon.svg",
+    "status": 200,
+    "bytes": 1227,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/customer-circle.svg",
+    "status": 200,
+    "bytes": 754,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/customerCare.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/dashboard.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/delete.svg",
+    "status": 200,
+    "bytes": 428,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/delivery-blue.svg",
+    "status": 200,
+    "bytes": 964,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/delivery-fill.svg",
+    "status": 200,
+    "bytes": 786,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/delivery-truck-circle-outline.svg",
+    "status": 200,
+    "bytes": 2129,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/delivery-truck.svg",
+    "status": 200,
+    "bytes": 1018,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/digital-icon.svg",
+    "status": 200,
+    "bytes": 1735,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/discountCard.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/emkan.svg",
+    "status": 200,
+    "bytes": 5194,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/error-circle.svg",
+    "status": 200,
+    "bytes": 199,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/error.svg",
+    "status": 200,
+    "bytes": 416,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/express-delivery.svg",
+    "status": 200,
+    "bytes": 864,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/facebook.svg",
+    "status": 200,
+    "bytes": 418,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/filter.svg",
+    "status": 200,
+    "bytes": 411,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/flooss.svg",
+    "status": 200,
+    "bytes": 2724,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/future.svg",
+    "status": 200,
+    "bytes": 213,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/gift.svg",
+    "status": 200,
+    "bytes": 569,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/global-shipping-icon.svg",
+    "status": 200,
+    "bytes": 631,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/global-shipping-na-icon.svg",
+    "status": 200,
+    "bytes": 774,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/globe.svg",
+    "status": 200,
+    "bytes": 3111,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/gridView.svg",
+    "status": 200,
+    "bytes": 479,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/heart-outline.svg",
+    "status": 200,
+    "bytes": 433,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/heart.svg",
+    "status": 200,
+    "bytes": 322,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/help-fill.svg",
+    "status": 200,
+    "bytes": 722,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/help.svg",
+    "status": 200,
+    "bytes": 779,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/home-filled.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/home-outline.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/home.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/house.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/info-blue.svg",
+    "status": 200,
+    "bytes": 444,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/info-circle-blue.svg",
+    "status": 200,
+    "bytes": 587,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/info-letter.svg",
+    "status": 200,
+    "bytes": 308,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/info.svg",
+    "status": 200,
+    "bytes": 214,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/installment-icon.svg",
+    "status": 200,
+    "bytes": 1200,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/jarir_services_icon.svg",
+    "status": 200,
+    "bytes": 230,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/jarirlogo.svg",
+    "status": 200,
+    "bytes": 17538,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/jb-card-added.svg",
+    "status": 200,
+    "bytes": 839,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/jb-card.svg",
+    "status": 200,
+    "bytes": 999,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/jb-coupon.svg",
+    "status": 200,
+    "bytes": 2157,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/k-net-payment.svg",
+    "status": 200,
+    "bytes": 3202,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/language.svg",
+    "status": 200,
+    "bytes": 1349,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/left-arrow.svg",
+    "status": 200,
+    "bytes": 399,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/left_arrow.svg",
+    "status": 200,
+    "bytes": 257,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/link-filled.svg",
+    "status": 200,
+    "bytes": 918,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/link.svg",
+    "status": 200,
+    "bytes": 386,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/list-view.svg",
+    "status": 200,
+    "bytes": 514,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/list.svg",
+    "status": 200,
+    "bytes": 1189,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/listview.svg",
+    "status": 200,
+    "bytes": 457,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/local-shipping.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/location-pin-red.svg",
+    "status": 200,
+    "bytes": 1292,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/location.svg",
+    "status": 200,
+    "bytes": 619,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/lock-solid.svg",
+    "status": 200,
+    "bytes": 445,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/logo-small.svg",
+    "status": 200,
+    "bytes": 577,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/mada.svg",
+    "status": 200,
+    "bytes": 2995,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/magnifier.svg",
+    "status": 200,
+    "bytes": 443,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/mail-bold.svg",
+    "status": 200,
+    "bytes": 1225,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/mail.svg",
+    "status": 200,
+    "bytes": 1112,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/map-blue.svg",
+    "status": 200,
+    "bytes": 295,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/mapview.svg",
+    "status": 200,
+    "bytes": 1631,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/mastercard.svg",
+    "status": 200,
+    "bytes": 3172,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/menu.svg",
+    "status": 200,
+    "bytes": 116,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/mokafa.svg",
+    "status": 200,
+    "bytes": 5146,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/more.svg",
+    "status": 200,
+    "bytes": 602,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/no-results.svg",
+    "status": 200,
+    "bytes": 1704,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/note-add.svg",
+    "status": 200,
+    "bytes": 873,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/offers.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/orders.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/path.svg",
+    "status": 200,
+    "bytes": 166,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/payfort_installment.svg",
+    "status": 200,
+    "bytes": 760,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/paylater.svg",
+    "status": 200,
+    "bytes": 7852,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/payondeliverywithcard.svg",
+    "status": 200,
+    "bytes": 936,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/paypal-checkout.svg",
+    "status": 200,
+    "bytes": 2385,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/paypal.svg",
+    "status": 200,
+    "bytes": 6316,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/pencil-fill.svg",
+    "status": 200,
+    "bytes": 485,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/pencil.svg",
+    "status": 200,
+    "bytes": 642,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/photoView.svg",
+    "status": 200,
+    "bytes": 198,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/pickup.svg",
+    "status": 200,
+    "bytes": 1468,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/plus.svg",
+    "status": 200,
+    "bytes": 144,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/prepayatshowroom.svg",
+    "status": 200,
+    "bytes": 1916,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/profile.svg",
+    "status": 200,
+    "bytes": 868,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/qitaf-footer.svg",
+    "status": 200,
+    "bytes": 5843,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/quara_blk.svg",
+    "status": 200,
+    "bytes": 4891,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/remove.svg",
+    "status": 200,
+    "bytes": 262,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/report-icon.svg",
+    "status": 200,
+    "bytes": 530,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/return.svg",
+    "status": 200,
+    "bytes": 622,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/right_arrow.svg",
+    "status": 200,
+    "bytes": 261,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/sab-bank.svg",
+    "status": 200,
+    "bytes": 2400,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/search.svg",
+    "status": 200,
+    "bytes": 340,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/secure-solid.svg",
+    "status": 200,
+    "bytes": 375,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/secure.svg",
+    "status": 200,
+    "bytes": 688,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/services.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/share.svg",
+    "status": 200,
+    "bytes": 694,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/shopping-bag.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/shopping-cart.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/sign-out.svg",
+    "status": 200,
+    "bytes": 464,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/soft-bundle.svg",
+    "status": 200,
+    "bytes": 530,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/sort.svg",
+    "status": 200,
+    "bytes": 501,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/spendwisor.svg",
+    "status": 200,
+    "bytes": 5989,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/star.svg",
+    "status": 200,
+    "bytes": 179,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/store.svg",
+    "status": 200,
+    "bytes": 629,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/support.svg",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/assets/images/svg/supporthelp.svg",
+    "status": 200,
+    "bytes": 727,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/tabby.svg",
+    "status": 200,
+    "bytes": 2247,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/tag.svg",
+    "status": 200,
+    "bytes": 411,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/telegram.svg",
+    "status": 200,
+    "bytes": 819,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/telephone.svg",
+    "status": 200,
+    "bytes": 1254,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/timer.svg",
+    "status": 200,
+    "bytes": 613,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/trash.svg",
+    "status": 200,
+    "bytes": 1353,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/twitter.svg",
+    "status": 200,
+    "bytes": 696,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/upload.svg",
+    "status": 200,
+    "bytes": 472,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/visa.svg",
+    "status": 200,
+    "bytes": 892,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/warning.svg",
+    "status": 200,
+    "bytes": 418,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/wishlist.svg",
+    "status": 200,
+    "bytes": 329,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/zaam.svg",
+    "status": 200,
+    "bytes": 3195,
+    "svg": true
+  },
+  {
+    "path": "/assets/images/svg/zain.svg",
+    "status": 200,
+    "bytes": 3332,
+    "svg": true
+  },
+  {
+    "path": "/fonts/",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/manifest.json",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/manifest.webmanifest",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/register-sw.js",
+    "status": 200,
+    "bytes": 2572,
+    "svg": false
+  },
+  {
+    "path": "/robots.txt",
+    "status": 200,
+    "bytes": 4244,
+    "svg": false
+  },
+  {
+    "path": "/site.webmanifest",
+    "status": "HTTP Error 403: Forbidden",
+    "bytes": 0,
+    "svg": false
+  },
+  {
+    "path": "/sw.js",
+    "status": 200,
+    "bytes": 3678,
+    "svg": false
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE "store_preferences" ADD COLUMN "favorite_notes" jsonb DEFAULT '{}' NOT NULL;

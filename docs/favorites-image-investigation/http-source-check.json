@@ -1,0 +1,25 @@
+{
+  "url": "https://identical-online-store.netlify.app/favorites.php",
+  "method": "HTTP source inspection; no browser emulation",
+  "release": "presentation-bf566c3407a3e59c24ce851a",
+  "cacheControl": "private,no-store",
+  "newDesignMarker": true,
+  "emptyStateCopy": true,
+  "assets": [
+    {
+      "path": "/favorites.css",
+      "matchesRepository": true,
+      "cacheControl": "public,max-age=0,must-revalidate"
+    },
+    {
+      "path": "/js/favorites.js",
+      "matchesRepository": true,
+      "cacheControl": "public,max-age=0,must-revalidate"
+    },
+    {
+      "path": "/js/store-navigation.js",
+      "matchesRepository": true,
+      "cacheControl": "public,max-age=0,must-revalidate"
+    }
+  ]
+}

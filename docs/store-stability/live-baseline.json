@@ -1,0 +1,319 @@
+{
+  "errors": [],
+  "failed": [],
+  "steps": [
+    {
+      "label": "favorites 0",
+      "path": "/favorites.php",
+      "favorites": 1,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "cart 0",
+      "path": "/cart.php",
+      "favorites": 0,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "home 0",
+      "path": "/",
+      "favorites": 0,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "favorites 1",
+      "path": "/favorites.php",
+      "favorites": 1,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "cart 1",
+      "path": "/cart.php",
+      "favorites": 0,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "home 1",
+      "path": "/",
+      "favorites": 0,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "favorites 2",
+      "path": "/favorites.php",
+      "favorites": 1,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        },
+        {
+          "url": "https://identical-online-store.netlify.app/favorites.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "cart 2",
+      "path": "/cart.php",
+      "favorites": 0,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    },
+    {
+      "label": "home 2",
+      "path": "/",
+      "favorites": 0,
+      "legacyCards": 0,
+      "open": [],
+      "sheets": [
+        {
+          "url": "https://identical-online-store.netlify.app/fonts/tajawal.css?v=20261122-favorites-visible-3",
+          "loaded": true
+        }
+      ],
+      "runtime": [
+        "/js/store-page.js",
+        "/js/store-navigation.js",
+        "/js/store-progress.js",
+        "/js/store-dictionary.js",
+        "/js/store-translations.js",
+        "/js/store-language.js",
+        "/js/store-search.js",
+        "/js/store-fonts.js",
+        "/js/persistence.js",
+        "/js/store.js",
+        "/js/auth.js",
+        "/js/delivery-location.js",
+        "/js/store-header.js",
+        "/js/store-drawer.js",
+        "/js/product-cards.js",
+        "/js/product-details.js",
+        "/js/favorites.js",
+        "/js/main.js"
+      ]
+    }
+  ],
+  "worker": {
+    "controlled": false,
+    "registrations": []
+  }
+}

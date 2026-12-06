@@ -1,0 +1,93 @@
+/* Scoped to the empty presentation; filled cart spacing and cards stay intact. */
+html body:has(.store-cart-page #emptyCart.ms-empty-cart:not([style*="display: none"]):not([style*="display:none"])) {
+ --cart-page-background: #fff;
+}
+.cart-page:has(#emptyCart.ms-empty-cart:not([style*="display: none"]):not([style*="display:none"])) > .cart-header {
+ display: none;
+}
+#emptyCart.ms-empty-cart {
+ padding: 0;
+ border: 0;
+ border-radius: 0;
+ box-shadow: none;
+ background: #fff;
+ color: #292d30;
+ text-align: center;
+}
+.ms-empty-cart__content {
+ min-height: 64vh;
+ min-height: 64svh;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ padding: 40px 0 64px;
+ box-sizing: border-box;
+}
+.ms-empty-cart__art {
+ display: block;
+ width: 120px;
+ height: auto;
+ aspect-ratio: 160 / 150;
+ margin: 0 0 20px;
+ overflow: visible;
+}
+#emptyCart .ms-empty-cart__title {
+ margin: 0;
+ color: #292d30;
+ font-size: 19px;
+ font-weight: 700;
+ line-height: 1.5;
+}
+#emptyCart .ms-empty-cart__description {
+ margin: 6px 0 22px;
+ color: #858585;
+ font-size: 16px;
+ font-weight: 400;
+ line-height: 1.6;
+}
+#emptyCart .ms-empty-cart__browse {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ width: 176px;
+ max-width: 100%;
+ min-height: 44px;
+ align-self: center;
+ margin-inline: auto;
+ box-sizing: border-box;
+ padding: 9px 18px;
+ border: 0;
+ border-radius: 10px;
+ background: #dc0712;
+ color: #fff;
+ font-family: inherit;
+ font-size: 15px;
+ font-weight: 500;
+ line-height: 1.5;
+ text-decoration: none;
+ transition: background-color .18s, transform .18s;
+}
+#emptyCart .ms-empty-cart__browse:hover { background: #c30610; }
+#emptyCart .ms-empty-cart__browse:active { transform: scale(.985); }
+#emptyCart .ms-empty-cart__browse:focus-visible { outline: 3px solid #34205f; outline-offset: 4px; }
+.ms-empty-cart__drawing { animation: ms-cart-redraw 6.4s ease-in-out infinite; }
+.ms-empty-cart__roll { transform-origin: 85px 128px; animation: ms-cart-roll 1.6s ease-in-out infinite; }
+.ms-empty-cart__parcels { animation: ms-cart-parcels 6.4s ease-in-out infinite; }
+.ms-empty-cart__wheel { transform-box: fill-box; transform-origin: center; animation: ms-cart-wheel .8s linear infinite; }
+@keyframes ms-cart-roll {
+ 0%,100% { transform: translate(-5px,0) rotate(-1deg); }
+ 50% { transform: translate(5px,-3px) rotate(1deg); }
+}
+@keyframes ms-cart-wheel { to { transform: rotate(360deg); } }
+@keyframes ms-cart-redraw {
+ 0%,40%,100% { opacity: 1; }
+ 62% { opacity: .75; }
+ 76%,80% { opacity: 0; }
+ 96% { opacity: 1; }
+}
+@keyframes ms-cart-parcels { 0%,35%,100% { opacity: 1; } 55%,86% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+ .ms-empty-cart__art * { animation: none; }
+ #emptyCart .ms-empty-cart__browse { transition: none; }
+}

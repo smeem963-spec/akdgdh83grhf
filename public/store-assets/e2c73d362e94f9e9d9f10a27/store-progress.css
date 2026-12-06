@@ -1,0 +1,17 @@
+html body .main-header::before{content:none!important;display:none!important}
+#store-progress{
+ position:fixed;inset:0;z-index:2147483647;
+ box-sizing:border-box;width:auto;height:auto;max-width:none;max-height:none;
+ margin:0;padding:0;border:0;overflow:hidden;
+ background:rgb(0 0 0 / 12%);color:#e20614;pointer-events:none;
+}
+#store-progress[hidden]{display:none}
+#store-progress[data-blocking]{pointer-events:auto;touch-action:none}
+#store-progress svg{
+ position:absolute;left:var(--store-progress-x,50%);top:var(--store-progress-y,50%);
+ translate:-50% -50%;display:block;inline-size:48px;block-size:48px;fill:none;
+ stroke:currentColor;stroke-width:1.8;stroke-linecap:round;
+ animation:store-progress-spin .9s linear infinite;
+}
+@keyframes store-progress-spin{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){#store-progress svg{animation:none}}

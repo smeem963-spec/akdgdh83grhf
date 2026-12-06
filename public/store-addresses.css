@@ -1,0 +1,613 @@
+html body.account-page.account-subpage.account-addresses {
+  --account-bg:#fff;
+  --account-card:#fff;
+  --account-ink:#343a40;
+  --account-title:#343a40;
+  --account-muted:#626b74;
+  --account-line:#dcdee1;
+  --account-action:#d60817;
+  --account-action-text:#fff;
+  --account-accent:var(--account-action);
+  --address-list-blue:#1458a5;
+  --address-header-height:54px;
+  --address-control-height:32px;
+  --address-control-line-height:20px;
+  --address-control-inset:9px;
+  --address-control-radius:8px;
+  --address-section-gap:6px;
+  --address-label-gap:2px;
+  padding-block-end:0;
+  color-scheme:light;
+  overflow-x:clip;
+}
+
+html:has(> body.account-addresses) {
+  background:#fff;
+  overflow-x:clip;
+  scroll-padding-block-start:62px;
+}
+
+.account-addresses :is(.address-shell,.account-titlebar) {
+  --store-surface:#fff;
+  --store-raised:#fff;
+  --store-ink:var(--account-ink);
+  --store-muted:var(--account-muted);
+  --store-line:var(--account-line);
+}
+
+.account-addresses .account-titlebar {
+  position:sticky;
+  inset-block-start:0;
+  z-index:2;
+  border:0;
+}
+
+.account-addresses .account-back {
+  inset-block-start:50%;
+  translate:0 -50%;
+}
+
+.account-addresses .account-back .account-arrow {width:23px;height:23px}
+
+.account-addresses .account-titlebar:has(#account-address-list-title:not([hidden])) {
+  display:flex;
+  align-items:center;
+  gap:2px;
+  padding-inline:calc(var(--account-gutter) - 8px) var(--account-gutter);
+}
+
+.account-addresses .account-titlebar:has(#account-address-list-title:not([hidden])) > .account-back {
+  position:static;
+  flex:none;
+  translate:none;
+}
+
+.account-addresses .account-titlebar:has(#account-address-list-title:not([hidden])) > h1 {
+  padding:0;
+  font:500 16px/24px Tajawal,sans-serif;
+  text-align:start;
+}
+
+.account-addresses .account-shell.address-shell {
+  display:block;
+  width:min(calc(100% - 2 * var(--account-gutter)),520px);
+  min-height:0;
+  margin:0 auto;
+  padding:0;
+}
+
+.account-addresses .address-list-view {
+  box-sizing:border-box;
+  min-height:calc(100vh - var(--address-header-height));
+  min-height:calc(100dvh - var(--address-header-height));
+  padding:12px 0 calc(20px + env(safe-area-inset-bottom,0px));
+}
+
+.account-addresses .address-list-view .saved-address-card.is-default {border-color:var(--address-list-blue)}
+.account-addresses .address-list-view :is(.saved-address-title-home > i,.saved-address-title-home > span,.default-chip,.saved-address-actions [data-action="edit"]) {
+  color:var(--address-list-blue);
+}
+.account-addresses .address-list-view .saved-address-title-home > span {font-weight:500}
+.account-addresses .address-list-view .default-chip {
+  display:inline-grid;
+  place-items:center;
+  padding:2px 6px;
+  border:.5px solid currentColor;
+  border-radius:6px;
+  background:#fff;
+  font-weight:500;
+  line-height:1.2;
+  text-align:center;
+}
+.account-addresses .address-list-view .saved-address-actions button:is([data-action="edit"],[data-action="delete"]) {
+  display:inline-grid;
+  place-items:center;
+  min-height:38px;
+  padding-block:4px;
+  text-align:center;
+}
+.account-addresses .address-list-view .saved-address-actions [data-action="edit"] {border-color:var(--address-list-blue)}
+.account-addresses .address-list-view .saved-address-actions [data-action="delete"] {border-color:var(--account-action)}
+
+.account-addresses #account-address-delete-sheet .account-language-handle {height:16px}
+.account-addresses #account-address-delete-sheet .account-language-head {min-height:44px}
+.account-addresses #account-address-delete-sheet .account-delete-options {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px 0;
+  padding-block:8px;
+}
+.account-addresses #account-address-delete-sheet .account-delete-options p {
+  grid-column:1 / -1;
+  margin:0;
+}
+.account-addresses #account-address-delete-sheet .account-delete-options button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  justify-self:center;
+  box-sizing:border-box;
+  width:calc(0.9 * (100% - 8px));
+  min-height:40px;
+  padding-block:4px;
+  padding-inline:0;
+  border-color:currentColor;
+  background:#fff;
+  font-size:15px;
+  text-align:center;
+}
+.account-addresses #account-address-delete-sheet .account-delete-options button[value=cancel] {color:var(--address-list-blue)}
+
+.account-addresses .address-shell :is(.address-empty,.address-editor) {
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+
+.account-addresses .address-shell .address-empty {
+  min-height:0;
+  padding:12px 0 32px;
+}
+
+.account-addresses .address-empty-illustration {
+  width:104px;
+  margin-block-end:13px;
+  color:var(--account-action);
+}
+
+.account-addresses .address-empty h2 {
+  margin:0 0 5px;
+  font:500 18px/1.3 Tajawal,sans-serif;
+}
+
+.account-addresses .address-empty p {
+  max-inline-size:29ch;
+  color:var(--account-muted);
+  font:400 14px/1.55 Tajawal,sans-serif;
+  text-wrap:balance;
+}
+
+.account-addresses .address-shell :is(.add-address-btn,.address-save) {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:40px;
+  padding:5px 16px;
+  gap:6px;
+  border:0;
+  border-radius:8px;
+  box-shadow:none;
+  font:500 15px/1.3 Tajawal,sans-serif;
+}
+
+.account-addresses .address-line-icon {
+  flex:none;
+  width:16px;
+  height:16px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.6;
+  stroke-linecap:round;
+}
+
+.account-addresses .address-shell .address-editor {
+  padding:8px 0 calc(18px + env(safe-area-inset-bottom,0px));
+}
+
+.account-addresses .address-editor .address-tabs {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:3px;
+  padding:3px;
+  border-radius:9px;
+  background:#f5f5f5;
+}
+
+.account-addresses .address-tab {
+  display:grid;
+  place-items:center;
+  min-height:32px;
+  padding:3px 6px;
+  border-radius:7px;
+  color:var(--account-ink);
+  font:500 13px/1.15 Tajawal,sans-serif;
+  text-align:center;
+}
+
+.account-addresses .address-tab.is-active {
+  background:var(--account-ink);
+  color:#fff;
+  box-shadow:none;
+}
+
+.account-addresses .address-editor .map-search-row {
+  box-sizing:border-box;
+  min-height:var(--address-control-height);
+  margin:var(--address-section-gap) 0 5px;
+  border:1px solid var(--account-line);
+  border-radius:var(--address-control-radius);
+  background:#fff;
+}
+
+.account-addresses .address-editor .map-search-row:has(input:focus) {border-color:#252525}
+.account-addresses .address-editor .map-search-row input {
+  box-sizing:border-box;
+  height:calc(var(--address-control-height) - 2px);
+  padding:0 var(--address-control-inset);
+  border:0;
+  background:#fff;
+  color:var(--account-ink);
+  font:400 14px/var(--address-control-line-height) Tajawal,sans-serif;
+  outline:none;
+  box-shadow:none;
+}
+
+.account-addresses .address-editor .map-search-row button {display:grid;place-items:center;width:36px}
+.account-addresses .map-search-row button:focus-visible {outline-offset:-3px}
+.account-addresses .map-search-row button svg {width:16px;height:16px;stroke-width:1.55}
+.account-addresses .map-search-results {z-index:1;margin:0 0 6px;border-radius:8px;box-shadow:none}
+.account-addresses .map-result .map-result-pin {stroke:var(--account-action)}
+.account-addresses .map-result .map-result-loader {border-top-color:var(--account-action)}
+
+.account-addresses .map-wrap {
+  isolation:isolate;
+  height:clamp(132px,21vh,188px);
+  height:clamp(132px,21svh,188px);
+  border:1px solid var(--account-line);
+  border-radius:var(--address-control-radius);
+  scroll-margin-top:8px;
+}
+
+.account-addresses .locate-btn {
+  inset-block-start:7px;
+  right:auto;
+  inset-inline-start:7px;
+  min-width:0;
+  height:29px;
+  gap:4px;
+  padding:0 7px;
+  border-radius:7px;
+  box-shadow:none;
+  font:500 12px/1.25 Tajawal,sans-serif;
+}
+
+.account-addresses .locate-btn svg {flex:none;width:14px;height:14px;stroke-width:1.55}
+.account-addresses .leaflet-top .leaflet-control-zoom {margin-top:8px}
+.account-addresses .leaflet-control-zoom.leaflet-bar {border:1px solid #d8dade;border-radius:6px;box-shadow:none}
+.account-addresses .leaflet-control-zoom.leaflet-bar a {
+  width:28px;
+  height:28px;
+  line-height:28px;
+  font-size:16px;
+  font-weight:500;
+}
+
+.account-addresses .address-map-hint {
+  display:flex;
+  align-items:center;
+  gap:5px;
+  margin:3px 0 0;
+  color:var(--account-muted);
+  font:400 12px/1.4 Tajawal,sans-serif;
+}
+
+.account-addresses .address-map-hint .account-icon {flex:none;width:14px;height:14px;stroke-width:1.5}
+.account-addresses .map-address-preview {
+  display:block;
+  min-height:0;
+  padding:0;
+  background:none;
+  border-radius:0;
+  color:var(--account-muted);
+  overflow-wrap:anywhere;
+}
+
+.account-addresses .short-address-wrap {gap:var(--address-label-gap);margin:var(--address-section-gap) 0 0}
+.account-addresses .address-fields {gap:var(--address-section-gap);margin-top:var(--address-section-gap)}
+.account-addresses .address-fields-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.account-addresses .address-fields :is(label,.address-name-field) {display:grid;min-width:0;gap:var(--address-label-gap)}
+.account-addresses .address-editor :is(.address-fields label > span,.short-address-label,#address-label-caption) {
+  padding:0;
+  color:var(--account-ink);
+  font:500 12px/1.2 Tajawal,sans-serif;
+  text-align:start;
+}
+
+.account-addresses .address-editor :is(.address-fields input:not([type=checkbox]),.address-fields select,.address-fields textarea,.short-address-input,.address-label-trigger) {
+  box-sizing:border-box;
+  width:100%;
+  height:var(--address-control-height);
+  min-height:0;
+  padding:0 var(--address-control-inset);
+  border:1px solid var(--account-line);
+  border-radius:var(--address-control-radius);
+  background:#fff;
+  color:var(--account-ink);
+  font:400 14px/var(--address-control-line-height) Tajawal,sans-serif;
+  box-shadow:none;
+}
+
+.account-addresses .address-select-field {position:relative;min-width:0}
+.account-addresses .address-editor .address-select-field :is(select,.address-label-trigger):not([hidden]) {appearance:none;display:block;padding-inline-end:28px}
+.account-addresses .address-label-trigger {text-align:start;cursor:pointer}
+.account-addresses :is(.address-label-trigger,.short-address-help,.address-select-field select)[hidden] {display:none}
+.account-addresses .address-select-field .account-icon {
+  position:absolute;
+  inset-block-start:50%;
+  inset-inline-end:var(--address-control-inset);
+  translate:0 -50%;
+  width:14px;
+  height:14px;
+  stroke-width:1.5;
+  pointer-events:none;
+}
+
+.account-addresses .address-editor .address-fields textarea {
+  display:block;
+  line-height:var(--address-control-line-height);
+  text-align:start;
+  margin:0;
+  overflow:auto;
+  resize:none;
+}
+
+.account-addresses:has(#account-address-add-title:not([hidden])) #addressNotes {
+  padding-block:calc((var(--address-control-height) - var(--address-control-line-height) - 2px) / 2);
+}
+
+.account-addresses .address-notes-field {position:relative;display:block}
+.account-addresses .address-editor #addressNotes::placeholder {opacity:0}
+.account-addresses .address-notes-placeholder {
+  display:none;
+  position:absolute;
+  inset-inline:calc(var(--address-control-inset) + 1px);
+  inset-block-start:50%;
+  translate:0 -50%;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+  text-align:start;
+  font:400 14px/var(--address-control-line-height) Tajawal,sans-serif;
+  color:#68717a;
+  pointer-events:none;
+}
+.account-addresses .address-notes-placeholder:lang(ar) {inset-block-start:calc(50% + 1.5px)}
+.account-addresses #addressNotes:placeholder-shown + .address-notes-placeholder {display:block}
+
+@supports (field-sizing:content) {
+  .account-addresses .address-editor .address-fields textarea {
+    field-sizing:content;
+    height:auto;
+    min-height:var(--address-control-height);
+    max-height:calc(var(--address-control-height) + 3 * var(--address-control-line-height));
+  }
+}
+
+.account-addresses .address-editor :is(.address-fields input:not([type=checkbox]),.address-fields select,.address-fields textarea,.short-address-input):focus {
+  border-color:#252525;
+  outline:none;
+  box-shadow:none;
+}
+
+.account-addresses .address-editor :is(input,textarea)::placeholder {color:#68717a;opacity:1}
+.account-addresses .short-address-field {position:relative}
+.account-addresses .address-editor .short-address-input {display:block;direction:ltr;text-align:right;padding:0 var(--address-control-inset) 0 40px;margin:0}
+.account-addresses .address-editor .short-address-input::placeholder {opacity:0}
+.account-addresses .short-address-placeholder {
+  display:none;
+  position:absolute;
+  inset:1px var(--address-control-inset) 1px 40px;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+  text-align:right;
+  font:400 12px/calc(var(--address-control-height) - 2px) Tajawal,sans-serif;
+  color:#68717a;
+  pointer-events:none;
+}
+.account-addresses .short-address-input:placeholder-shown + .short-address-placeholder {display:block}
+.account-addresses .short-address-help {
+  position:absolute;
+  inset:1px auto 1px 1px;
+  display:grid;
+  place-items:center;
+  width:38px;
+  padding:0;
+  border:0;
+  border-radius:6px;
+  background:transparent;
+  color:#496fb3;
+  cursor:pointer;
+}
+.account-addresses .short-address-help .account-icon {width:17px;height:17px;stroke-width:1.55}
+.account-addresses .address-editor .default-address-row {min-height:24px;gap:5px;cursor:pointer}
+.account-addresses .address-editor .address-fields .default-address-row > span {font-weight:400}
+.account-addresses .default-address-row input {
+  appearance:none;
+  box-sizing:border-box;
+  display:grid;
+  place-items:center;
+  flex:none;
+  width:14px;
+  height:14px;
+  margin:0;
+  padding:0;
+  border:1px solid #878e96;
+  border-radius:3px;
+  background:#fff;
+  cursor:inherit;
+}
+
+.account-addresses .default-address-row input:checked {border-color:var(--account-action);background:var(--account-action)}
+.account-addresses .default-address-row input:checked::before {
+  content:'';
+  box-sizing:border-box;
+  width:6px;
+  height:3.5px;
+  border:solid #fff;
+  border-width:0 0 1.5px 1.5px;
+  transform:translateY(-.5px) rotate(-45deg);
+}
+
+.account-addresses .default-address-row input:focus-visible {outline:1px solid #252525;outline-offset:2px}
+.account-addresses .address-actions {display:block;margin-top:5px}
+.account-addresses .address-shell .address-save {min-height:38px;border-radius:10px}
+.account-addresses .address-form-message {min-height:0;margin:0}
+.account-addresses .address-form-message:not(:empty) {margin-top:7px}
+
+html:has(.account-addresses .address-dialog[open]),
+.account-addresses:has(.address-dialog[open]) {overflow:hidden;overscroll-behavior:none}
+
+.account-addresses .address-dialog {
+  --address-dialog-dim:.31;
+  box-sizing:border-box;
+  border:0;
+  background:#fff;
+  color:var(--account-ink);
+  padding:0;
+  font:400 14px/1.5 Tajawal,sans-serif;
+  opacity:0;
+  overscroll-behavior:contain;
+  transition:opacity 200ms ease, transform 240ms cubic-bezier(.22,.72,.24,1), display 240ms allow-discrete, overlay 240ms allow-discrete;
+}
+.account-addresses .address-dialog::backdrop {background:rgb(0 0 0 / 0);transition:background-color 220ms ease,display 240ms allow-discrete,overlay 240ms allow-discrete}
+.account-addresses .address-dialog[open] {opacity:1}
+.account-addresses .address-dialog[open]::backdrop {background:rgb(0 0 0 / var(--address-dialog-dim))}
+.account-addresses .address-dialog-header {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 14px}
+.account-addresses .address-dialog-header h2 {margin:0;color:#24272a;font:500 15px/1.35 Tajawal,sans-serif}
+.account-addresses .address-guide .address-dialog-header h2:focus {outline:none}
+.account-addresses .address-dialog-close {
+  display:grid;
+  place-items:center;
+  flex:0 0 30px;
+  width:30px;
+  height:30px;
+  padding:0;
+  border:0;
+  border-radius:50%;
+  background:#f4f4f5;
+  color:#191919;
+  cursor:pointer;
+}
+.account-addresses .address-dialog-close svg {width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round}
+.account-addresses .address-dialog-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.account-addresses :is(.address-dialog button,.address-dialog a,.address-label-trigger,.short-address-help):focus-visible {outline:2px solid #343a40;outline-offset:-2px}
+
+.account-addresses .address-picker {--address-dialog-dim:.22;inset:0;width:min(280px,calc(100% - 40px));max-height:calc(100% - 32px);margin:auto;border-radius:12px;transform:scale(.97)}
+.account-addresses .address-picker[open] {transform:scale(1)}
+.account-addresses .address-picker-options {padding:0 14px 7px}
+.account-addresses .address-picker-option {
+  display:flex;
+  width:100%;
+  min-height:38px;
+  padding:4px 1px;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  border:0;
+  background:#fff;
+  color:inherit;
+  font:400 14px/1.4 Tajawal,sans-serif;
+  text-align:start;
+  cursor:pointer;
+}
+.account-addresses .address-picker-option + .address-picker-option {border-block-start:1px solid #f0f0f1}
+.account-addresses .address-picker-radio {box-sizing:border-box;display:grid;place-items:center;flex:0 0 13px;height:13px;border:1px solid #a2a7ad;border-radius:50%}
+.account-addresses .address-picker-option[aria-pressed="true"] .address-picker-radio {border-color:var(--account-action)}
+.account-addresses .address-picker-option[aria-pressed="true"] .address-picker-radio::after {content:'';width:7px;height:7px;border-radius:50%;background:var(--account-action)}
+
+.account-addresses .address-guide {
+  inset:auto 0 0;
+  width:min(100%,520px);
+  max-width:100%;
+  height:80vh;
+  height:80dvh;
+  max-height:100%;
+  margin:0 auto;
+  border-radius:16px 16px 0 0;
+  overflow:hidden;
+  transform:translateY(100%);
+}
+.account-addresses .address-guide[open] {display:flex;flex-direction:column;transform:translateY(var(--address-guide-drag,0px))}
+.account-addresses .address-guide[data-dragging] {transition:none}
+.account-addresses .address-guide-header {flex:none;border-block-end:1px solid #f0f0f1;background:#fff}
+.account-addresses .address-guide-handle {display:grid;place-items:center;height:17px;touch-action:none;cursor:grab}
+.account-addresses .address-guide-handle::after {content:'';width:30px;height:3px;border-radius:3px;background:#dcdde0}
+.account-addresses .address-guide .address-dialog-header {padding-block:0 8px}
+.account-addresses .address-guide-scroll {
+  flex:1;
+  min-height:0;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  padding:12px 16px calc(16px + env(safe-area-inset-bottom,0px));
+  font:400 13px/1.55 Tajawal,sans-serif;
+}
+.account-addresses .address-guide-scroll p {margin:0 0 7px}
+.account-addresses .address-guide-scroll a {
+  color:var(--account-action);
+  text-decoration:underline solid #ddd 0.5px;
+  text-underline-offset:6px;
+  text-decoration-skip-ink:none;
+}
+.account-addresses .address-guide-method {margin-block:12px;padding-block-start:10px;border-block-start:1px solid #eeeef0}
+.account-addresses .address-guide-scroll > .address-guide-method:first-child {margin-block-start:0;padding-block-start:0;border-block-start:0}
+.account-addresses .address-guide-method .address-guide-method-number {color:var(--account-muted);font-size:11px;margin-block-end:2px}
+.account-addresses .address-guide-method h3 {color:#24272a;font:500 15px/1.45 Tajawal,sans-serif;margin:0 0 4px}
+.account-addresses .address-guide-method ol {padding:0 18px 0 0;padding-inline:18px 0;margin:0;list-style:decimal}
+.account-addresses .address-guide-method li + li {margin-block-start:9px}
+.account-addresses .address-guide-method li > p {margin-block-end:5px}
+.account-addresses .address-guide-note {border-block-start:1px solid #eeeef0;padding-block-start:9px}
+
+.account-addresses .address-guide-figure {
+  --guide-illustration:#136777;
+  box-sizing:border-box;
+  width:min(100%,320px);
+  margin:0;
+  padding:9px;
+  border-radius:8px;
+  background:#fafbfc;
+  color:#343a40;
+  font:400 11px/1.35 Tajawal,sans-serif;
+}
+.account-addresses .address-guide-tw {--guide-illustration:#087363}
+.account-addresses .address-guide-locator {--guide-illustration:#3b577e}
+.account-addresses .address-guide-icon {width:15px;height:15px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.account-addresses :is(.address-guide-demo-title,.address-guide-item) {display:flex;align-items:center;gap:6px}
+.account-addresses .address-guide-demo-title {margin-block-end:6px;color:var(--guide-illustration);font-size:12px;font-weight:500}
+.account-addresses .address-guide-demo-title bdi {padding:2px 5px;border-radius:4px;background:var(--guide-illustration);color:#fff}
+.account-addresses .address-guide-item {padding:4px 6px;border:1px solid #e6eaed;border-radius:5px;background:#fff}
+.account-addresses .address-guide-item + .address-guide-item {margin-block-start:4px}
+.account-addresses .address-guide-item.address-guide-emphasis {border-color:#95b8be;background:#edf6f6;color:var(--guide-illustration)}
+.account-addresses .address-guide-demo-card {background:#fff;padding:7px 9px;border:1px solid #e6eaed;border-radius:5px}
+.account-addresses :is(.address-guide-code-row,.address-guide-demo-row) {display:flex;justify-content:space-between;align-items:center;gap:6px}
+.account-addresses .address-guide-code-row {background:#f8fafb;padding:4px 6px;border-radius:4px}
+.account-addresses :is(.address-guide-code-row,.address-guide-map-details) bdi {padding:1px 4px;border:1px solid #d60817;border-radius:3px;color:#24272a;background:#fff;font-weight:500}
+.account-addresses .address-guide-demo-row {margin-block-start:3px;padding-inline:6px;color:var(--account-muted)}
+.account-addresses .address-guide-demo-banner {display:grid;place-items:center;height:36px;margin-block-end:5px;border-radius:5px;background:#e5f2ef;color:var(--guide-illustration)}
+.account-addresses .address-guide-demo-nav {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;text-align:center}
+.account-addresses .address-guide-demo-nav .address-guide-item {justify-content:center;margin:0;gap:3px;padding:3px 1px}
+.account-addresses .address-guide-demo-nav .address-guide-icon {width:12px;height:12px}
+.account-addresses .address-guide-map {position:relative;margin-block-start:5px;overflow:hidden;border:1px solid #e1e4e8;border-radius:4px}
+.account-addresses .address-guide-map > svg {display:block;width:100%;height:auto}
+.account-addresses .address-guide-map-zoom {position:absolute;top:5px;left:5px;display:grid;width:17px;text-align:center;border-radius:3px;background:#3b577e;color:#fff}
+.account-addresses .address-guide-map-zoom > span {border-block-start:1px solid #ffffff55}
+.account-addresses .address-guide-map-details {position:absolute;top:5px;right:5px;display:flex;align-items:center;gap:4px;padding:4px;border:1px solid #e0e4e8;border-radius:4px;background:#fff}
+
+@starting-style {
+  .account-addresses .address-dialog[open] {opacity:0}
+  .account-addresses .address-picker[open] {transform:scale(.97)}
+  .account-addresses .address-guide[open] {transform:translateY(100%)}
+  .account-addresses .address-dialog[open]::backdrop {background:transparent}
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .account-addresses .address-dialog,.account-addresses .address-dialog::backdrop {transition:none}
+}
+
+@media (forced-colors:active) {
+  .account-addresses .address-editor .address-select-field select {appearance:auto;padding-inline-end:var(--address-control-inset)}
+  .account-addresses .address-select-field select:not([hidden]) ~ .account-icon {display:none}
+  .account-addresses .address-picker-option[aria-pressed="true"] .address-picker-radio::after {background:Highlight;forced-color-adjust:none}
+  .account-addresses .default-address-row input {appearance:auto}
+  .account-addresses .default-address-row input:checked::before {content:none}
+}

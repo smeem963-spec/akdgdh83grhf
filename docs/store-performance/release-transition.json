@@ -1,0 +1,8 @@
+{
+  "scope": "Simulated deploy-version mismatch over published deployment with final router; a document reload is required to replace the runtime.",
+  "reachedProduct": true,
+  "errorNotice": 0,
+  "documentLoads": 2,
+  "expectedSingleUpgradeReload": true,
+  "errors": []
+}

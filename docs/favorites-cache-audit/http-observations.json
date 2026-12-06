@@ -1,0 +1,184 @@
+{
+  "checkedAt": "2026-11-22T08:16:50.684291+00:00",
+  "scope": "Read-only HTTP requests, including Android User-Agent. No browser interaction or physical-device verification. Captured before automatic deployment of this change.",
+  "pages": [
+    {
+      "clientHeader": "desktop",
+      "path": "/",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [],
+      "favoritesTargets": [
+        "/favorites.php"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "desktop",
+      "path": "/favorites.php",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [
+        "jarir-reference-v3"
+      ],
+      "favoritesTargets": [
+        "/favorites.php",
+        "/login.php?redirect=%2Ffavorites.php"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "desktop",
+      "path": "/favorites.php?lang=en",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [
+        "jarir-reference-v3"
+      ],
+      "favoritesTargets": [
+        "/favorites.php",
+        "/login.php?redirect=%2Ffavorites.php%3Flang%3Den"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "desktop",
+      "path": "/cart.php",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [],
+      "favoritesTargets": [
+        "/favorites.php"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "desktop",
+      "path": "/search.php",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [],
+      "favoritesTargets": [
+        "/favorites.php"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "android",
+      "path": "/",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [],
+      "favoritesTargets": [
+        "/favorites.php"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "android",
+      "path": "/favorites.php",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [
+        "jarir-reference-v3"
+      ],
+      "favoritesTargets": [
+        "/favorites.php",
+        "/login.php?redirect=%2Ffavorites.php"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "android",
+      "path": "/favorites.php?lang=en",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [
+        "jarir-reference-v3"
+      ],
+      "favoritesTargets": [
+        "/favorites.php",
+        "/login.php?redirect=%2Ffavorites.php%3Flang%3Den"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "android",
+      "path": "/cart.php",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [],
+      "favoritesTargets": [
+        "/favorites.php"
+      ],
+      "legacyFavoritesNav": false
+    },
+    {
+      "clientHeader": "android",
+      "path": "/search.php",
+      "status": 200,
+      "cacheControl": "private,no-store",
+      "release": [
+        "20261122-favorites-navigation-4"
+      ],
+      "design": [],
+      "favoritesTargets": [
+        "/favorites.php"
+      ],
+      "legacyFavoritesNav": false
+    }
+  ],
+  "assets": [
+    {
+      "path": "/favorites.css",
+      "cacheControl": "public,max-age=0,must-revalidate",
+      "sha256": "092bc4b074673be33d12b835fdbfdaa79ef752adba261c67cfff2873a77302c9",
+      "matchesWorkspace": true
+    },
+    {
+      "path": "/js/favorites.js",
+      "cacheControl": "public,max-age=0,must-revalidate",
+      "sha256": "e292854ea9a98c8fde07cc8dda790fc507b1f5617c66b203deda466e47e33d5a",
+      "matchesWorkspace": true
+    },
+    {
+      "path": "/bottom-navigation.css",
+      "cacheControl": "public,max-age=0,must-revalidate",
+      "sha256": "805c4019155ee678121de307d74b9b594e6380867e466f0f9e3daa2dfc6311c9",
+      "matchesWorkspace": true
+    },
+    {
+      "path": "/js/store-navigation.js",
+      "cacheControl": "public,max-age=0,must-revalidate",
+      "sha256": "9fb269b50098f04f2ca076eeecf6cad1f8f818bc5ffefe09afaa825902a22b04",
+      "matchesWorkspace": true
+    }
+  ]
+}

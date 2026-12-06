@@ -1,0 +1,56 @@
+{
+  "scope": "Customer domain with local favorites renderer and changed static assets intercepted. This is NOT a deployed-change verification. Pixel 7 emulation, not a physical phone.",
+  "steps": [
+    {
+      "name": "Add favorite and open through internal navigation",
+      "passed": true
+    },
+    {
+      "name": "Specification pills, red price, RTL image and actions",
+      "passed": true
+    },
+    {
+      "name": "Save note and persist after reload",
+      "passed": true
+    },
+    {
+      "name": "Specifications survive language switching",
+      "passed": true
+    },
+    {
+      "name": "Selected quantity reaches cart",
+      "passed": true
+    },
+    {
+      "name": "Delete favorite shows empty state",
+      "passed": true
+    },
+    {
+      "name": "Clean isolated visitor cart",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "initial": {
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 1580
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 1580
+      }
+    ],
+    "load": 2372.9000000000233
+  },
+  "visual": {
+    "pills": 2,
+    "price": "rgb(223, 0, 9)",
+    "imageRight": true,
+    "removeRight": true,
+    "noteRight": true,
+    "overflow": false
+  }
+}

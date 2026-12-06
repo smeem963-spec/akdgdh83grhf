@@ -1,0 +1,137 @@
+:root {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html[data-store-theme=dark] {
+  color-scheme:dark;
+  --store-canvas:#151b23;
+  --store-surface:#232b35;
+  --store-raised:#2c3643;
+  --store-ink:#eef2f6;
+  --store-muted:#bec8d3;
+  --store-line:#414d5c;
+  --store-link:#9cc7ff;
+  --bg-light:var(--store-canvas);
+  --bg-white:var(--store-surface);
+  --text-dark:var(--store-ink);
+  --text-gray:var(--store-muted);
+  --text-light:var(--store-muted);
+  --border-color:var(--store-line);
+  --ink:var(--store-ink);
+  --muted:var(--store-muted);
+  --line:var(--store-line);
+  background-color:var(--store-canvas);
+  color:var(--store-ink);
+}
+
+html[data-store-theme=dark] body:not(.account-page) {
+  --cart-page-background:var(--store-canvas);
+  background-color:var(--store-canvas);
+  color:var(--store-ink);
+}
+
+html[data-store-theme=dark] body.auth-page:not(.account-page) {background:var(--store-canvas)!important}
+html[data-store-theme=dark] body:has(.store-cart-page) {--cart-page-background:var(--store-canvas)}
+html[data-store-theme=dark] #emptyCart.ms-empty-cart {background:var(--store-canvas);color:var(--store-ink)}
+
+html[data-store-theme=dark] body :is(
+  header.main-header.store-jarir-header,.customer-checkout-header,.breadcrumb-bar,
+  .product-card,.products-section,.home-product-heading,.home-benefits,.info-card,
+  .product-page,.store-product-preview .pdp-reference-info,.pdp-details,.pdp-details-tabs,
+  .pdp-specifications,.pdp-table-frame,.pdp-warranty,.pdp-additional,.store-purchase-bar,
+  .cl-toolbar,.cl-dialog,.cl-filter-body,.cl-filter-footer,
+  .ss-page,.ss-toolbar,.auth-shell,.auth-card,.auth-brand,
+  .address-titlebar,.address-editor,.address-map-card,.saved-address-card,
+  .info-hero,.info-section,.order-card,.order-review-modal,
+  .cart2-item,.cart-amounts,.cart-checkout-bar,.cart-coupon,.cart-coupon-toggle,.store-cart-remove,
+  .fav-card,.fav-dialog,.fav-note-panel,.fav-qty-menu,
+  .cmp-bar,.cmp-confirm,.cmp-header,.cmp-table thead th:not(.cmp-label),.cmp-table td,
+  .checkout-card,.sum-box,.payment-page .payment-method,.dl-page-heading,.dl-row
+) {
+  background-color:var(--store-surface);
+  border-color:var(--store-line);
+  color:var(--store-ink);
+}
+
+html[data-store-theme=dark] :is(#catDrawer.store-drawer,#dlSheet) :is(
+  .drawer-panel,.drawer-body,.drawer-header,.sd-row,.dl-sheet-bar,.dl-sheet-body,.dl-options button
+) {
+  background-color:var(--store-surface);
+  border-color:var(--store-line);
+  color:var(--store-ink);
+}
+
+html[data-store-theme=dark] :is(#catDrawer.store-drawer,#dlSheet) {background-color:var(--store-surface);color:var(--store-ink)}
+html[data-store-theme=dark] #catDrawer.store-drawer {background-color:transparent}
+html[data-store-theme=dark] #catDrawer.store-drawer :is(a,summary):hover {background-color:var(--store-raised)}
+
+html[data-store-theme=dark] body :is(
+  .sj-search,.ss-navigation,.auth-switch,.address-tabs,.address-field,.input-wrap,
+  .dl-search,.dl-saved-location,.map-search-row,.map-search-row button,.saved-address-actions button,
+  .cart-quantity button,.fav-qty-toggle,.fav-qty-option,.cart-continue-button,
+  .cmp-clear,.cl-field,.cl-sort,.pdp-details-tab
+) {
+  background-color:var(--store-raised);
+  border-color:var(--store-line);
+  color:var(--store-ink);
+}
+
+html[data-store-theme=dark] body .store-product-preview .pdp-details {
+  --details-fill:var(--store-raised);
+  --details-blue:var(--store-link);
+}
+html[data-store-theme=dark] body :is(input:not([type=radio],[type=checkbox],[type=range],[type=hidden],[type=submit],[type=button]),select,textarea) {
+  background-color:var(--store-raised);
+  border-color:var(--store-line);
+  color:var(--store-ink);
+}
+
+html[data-store-theme=dark] body :is(.sj-search,.dl-search,.input-wrap,.map-search-row) input {background-color:transparent;color:var(--store-ink)}
+html[data-store-theme=dark] body :is(input,textarea)::placeholder {color:var(--store-muted);opacity:1}
+
+html[data-store-theme=dark] body :is(
+  .product-title,.home-product-heading h2,.section-title,.page-title,.sj-menu,.sj-delivery,
+  .auth-card h1,.auth-switch button,.auth-back,.address-titlebar h1,.address-tabs button,.address-empty h2,.address-back,
+  .info-hero h1,.info-section h2,.cart2-title,.cart-total,
+  .fav-page,.fav-info .fav-title,
+  .cmp-product-content > a,.cmp-table tbody td,.cmp-count,.payment-header
+) {color:var(--store-ink)}
+
+html[data-store-theme=dark] body :is(
+  .store-card-details,.store-card-model,.pdp-reference-info .pdp-identifiers,.pdp-reference-info p,
+  .auth-card p,.auth-field > span:first-child,.address-fields label > span,.short-address-label,
+  .address-empty p,.saved-address-text,.saved-address-phone,
+  .info-hero p,.info-section p,.cart-subtotal,.fav-details,.fav-count,
+  .cmp-missing,.ss-hint,.dl-hint,.dl-summary-hint
+) {color:var(--store-muted)}
+
+html[data-store-theme=dark] #emptyCart .ms-empty-cart__title {color:var(--store-ink)}
+html[data-store-theme=dark] #emptyCart .ms-empty-cart__description {color:var(--store-muted)}
+
+html[data-store-theme=dark] body :is(
+  .home-product-view-all,.cart-continue-button,.pdp-more-link,.auth-link,.dl-close,.dl-back,
+  .cmp-header button,.fav-close
+) {color:var(--store-link)}
+
+html[data-store-theme=dark] .cmp-page {
+  --cmp-label-background:var(--store-raised);
+  --cmp-divider:var(--store-line);
+  --cmp-badge-border:var(--store-line);
+  color:var(--store-ink);
+}
+html[data-store-theme=dark] body:is(.store-favorites,.cmp-page) {background-color:#fff}
+html[data-store-theme=dark] body > header.customer-checkout-header--storefront,
+html[data-store-theme=dark] body.cmp-page > header.cmp-header {background-color:#fff}
+
+html[data-store-theme=dark] body .mayasra-footer {
+  --mf-panel-background:var(--store-surface);
+}
+
+html[data-store-theme=dark] body .mayasra-footer :is(.mf-connect,.mf-service) {
+  background-color:var(--store-raised);
+  color:var(--store-ink);
+}
+
+html[data-store-theme=dark] body .mayasra-footer :is(.mf-protection h2,.mf-description,.mf-service-label,.mf-social-section h2) {
+  color:var(--store-muted);
+}

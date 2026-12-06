@@ -1,0 +1,17 @@
+# Authentication reference audit
+
+The Android archive supplied Jarir releases 10.0.9 (100000460), 10.1.1 (100000468), and 10.1.2 (100000475). The auth audit re-examined the extracted native Flutter libraries and inspected the 10.1.2 Flutter asset and font manifests, vector entries, animation inventory, country-picker translations, and package notices. The archive and extracted files were used only for research; no Jarir API, runtime code, translations, artwork, or fonts were added to Mayasr.
+
+| Evidence | What it establishes |
+| --- | --- |
+| `login_view.dart`, `login_with_otp_form.dart`, `login_with_password_form.dart`, `register_view.dart`, `registration_form.dart`, `forgot_password_view.dart` | Auth views and distinct password and code forms are present in the compiled library. |
+| `/login`, `/register`, `/forgot_password`, `/reset_password`, `/mobile_email_verification`, `/otpVerification` | Candidate Dart route literals. These do not establish the actual route graph, guards, arguments, transition curves, or which verification mechanism a route uses. |
+| `loginUsingYourEmail`, `forgotPasswordCopy`, the five character-validation labels, `LoadingWidget`, and `loadingSpinner` | Evidence of compiled interface copy and loading/validation symbols. The loose Arabic and English JSON files found belong to the country-code picker, not the auth copy. |
+| `ic_arrow_back.svg` (16×16), `ic_arrow_foward.svg` (24×24), `ic_check.svg` (14×14), `success_tick.json` | Packaged artwork candidates, not proof of usage in a given auth screen. No exact standalone auth eye/spinner artwork or reuse grant was established. The storefront uses its own logo, licensed Lucide icon shapes, and a CSS spinner. |
+| AvenirArabic and the Material, Cupertino, and Font Awesome families | Packages observed in the manifest. They do not identify on-screen font sizes, weights or individual glyphs. The storefront kept its locally hosted Tajawal. |
+
+The 945-pixel-wide captures show side margins of approximately 39 pixels and input outlines about 117 pixels high. At an illustrative 2.4:1 normalization these are approximately 16 and 49 logical pixels; the real display scale was not available. Mayasr used 16–22 px gutters, a 48 px field with a 1 px border and 15 px radius, and a 44 px hit target for the visibility control. Focus treatment, validation, loader timing, responsive widths, and reduced-motion behavior are Mayasr design choices, not measurements of running Flutter widgets.
+
+No Android emulator executable, ADB device, or KVM device was available in this run. Reference navigation, animation directions and durations, keyboard behavior, error states, verification delivery, and authenticated views were not observed at runtime. The workspace did not permit storefront build, start, or test commands, so source review did not establish real-device behavior, saved theme/language rendering, or Identity delivery and recovery against the deployed service.
+
+After deployment, verify 360, 390 and 412 px widths in Arabic and English and in both themes, using actual mobile keyboards as well as browser emulation. Check entry and back navigation, reduced motion, autofill, password visibility, invalid input, mismatch and consent, duplicate-submit protection, password sign-in with return to the original page, registration confirmation, and valid and expired recovery links. Check that the deferred code option neither submits nor exposes a code field. Verify email delivery with controlled test inboxes; an accepted request does not establish delivery.

@@ -1,0 +1,48 @@
+.customer-checkout-header,.account-page .account-titlebar,.cmp-page .cmp-header{box-shadow:0 2px 2px -2px #000}
+.customer-checkout-header{background:#fff}
+.customer-checkout-header-inner{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;direction:rtl;width:100%;max-width:1232px;height:60px;margin:0 auto;padding:0 20px 0 43px}
+.customer-checkout-back{display:inline-flex;align-items:center;justify-content:center;gap:10px;color:#343e49;font-size:18px;font-weight:700;line-height:1.5;text-decoration:none}
+.customer-checkout-back svg{width:18px;height:18px;stroke:#343e49;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;fill:none}
+.customer-checkout-back span{translate:0 2.5px}
+.customer-checkout-logo{display:block;flex:none;line-height:0}
+.customer-checkout-logo img{display:block;width:26px;height:26px;object-fit:contain}
+
+.customer-checkout-header--storefront .customer-checkout-back{gap:8px;color:#1d242d;font:500 16px/24px Tajawal,sans-serif}
+.customer-checkout-header--storefront .customer-checkout-back svg{display:block;flex:none;width:20px;height:20px;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.customer-checkout-header--storefront .customer-checkout-back span{translate:none}
+.customer-checkout-header--catalog .customer-checkout-back span{translate:0 2px}
+body:not(.store-category-directory)>header.customer-checkout-header--catalog{position:sticky;top:0;z-index:1000}
+body:has(>header.customer-checkout-header--catalog):not(.store-category-directory){padding-top:0!important}
+body:has(>header.customer-checkout-header--catalog):not(.store-category-directory)>:is(main,section){margin-top:0!important;padding-top:0!important}
+
+header.profile-subpage-header:is(.account-titlebar,.cmp-header) {
+  --profile-header-gutter:var(--account-gutter,16px);
+  box-sizing:border-box;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:2px;
+  min-height:var(--profile-heading-size,56px);
+  padding-inline:calc(var(--profile-header-gutter) - 8px) var(--profile-header-gutter);
+}
+header.profile-subpage-header:is(.account-titlebar,.cmp-header) > h1 {
+  margin:0;
+  padding:0;
+  color:var(--refined-ink,var(--account-title));
+  font:var(--refined-heading,500 16px/24px Tajawal,sans-serif);
+  text-align:start;
+}
+header.profile-subpage-header:is(.account-titlebar,.cmp-header) > .profile-header-back {
+  position:static;
+  display:grid;
+  place-items:center;
+  flex:none;
+  width:44px;
+  height:44px;
+  color:var(--refined-ink,var(--account-title));
+  border-radius:8px;
+}
+[dir=ltr] .profile-header-back svg {transform:scaleX(-1)}
+@media (max-width:360px) {
+  header.profile-subpage-header.cmp-header {--profile-header-gutter:12px}
+}

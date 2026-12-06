@@ -1,0 +1,53 @@
+:is(a, button, [role="button"]):where(
+ .home-product-view-all, .customer-checkout-back, .account-back, .profile-header-back,
+ .auth-back, .auth-login-back, .address-back, .breadcrumb-back, .search-back-btn,
+ .dl-back, .sd-account-back, #ssBack, #dlReturn, [data-catalog-back], [data-pr-close],
+ [aria-label="رجوع"], [aria-label^="العودة إلى"], [aria-label="Back" i], [aria-label^="Return to " i]
+) {
+ touch-action: manipulation;
+ -webkit-tap-highlight-color: transparent;
+ transition: none !important;
+ animation: none !important;
+}
+
+:is(a, button, [role="button"]):where(
+ .home-product-view-all, .customer-checkout-back, .account-back, .profile-header-back,
+ .auth-back, .auth-login-back, .address-back, .breadcrumb-back, .search-back-btn,
+ .dl-back, .sd-account-back, #ssBack, #dlReturn, [data-catalog-back], [data-pr-close],
+ [aria-label="رجوع"], [aria-label^="العودة إلى"], [aria-label="Back" i], [aria-label^="Return to " i]
+):focus:not(:focus-visible) {outline: none !important}
+
+@media (max-width: 1024px), (pointer: coarse) {
+ :root, html > body {
+  max-inline-size: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+ }
+}
+
+@supports (-webkit-touch-callout: none) {
+ @media (pointer: coarse) {
+  html body :is(
+   input:not([type]), input:is([type="text"], [type="search"], [type="email"], [type="tel"], [type="url"], [type="password"], [type="number"]),
+   textarea, select, [contenteditable="true"], [contenteditable="plaintext-only"]
+  ):not([readonly]) {font-size: 16px !important}
+ }
+}
+
+html[data-store-keyboard] :is(.home-bottom-nav, .cart-checkout-bar, .store-purchase-bar) {
+ visibility: hidden !important;
+}
+
+html[data-store-keyboard] .ss-page.ss-overlay {
+ inset-block-start: var(--store-visual-top);
+ inset-block-end: auto;
+ height: var(--store-visual-height);
+}
+
+html[data-store-keyboard] dialog[open]:focus-within {
+ position: fixed;
+ bottom: var(--store-visual-bottom) !important;
+ translate: 0 var(--store-visual-top);
+ max-height: calc(var(--store-visual-height) - 16px) !important;
+ overflow-y: auto;
+}

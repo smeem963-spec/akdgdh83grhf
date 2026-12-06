@@ -1,0 +1,1 @@
+The SVG paths used on the profile overview were selected from the free Stroke Rounded set in `@hugeicons/core-free-icons` version `4.2.1`. They are rendered inline with a shared stroke style. The accompanying MIT license comes from the upstream `hugeicons/hugeicons` repository at `packages/core-free-icons/LICENSE.md`.

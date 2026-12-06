@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-11-22T08:03:43.342284+00:00",
+  "site": "identical-online-store",
+  "repository": {
+    "provider": "netlify-git",
+    "repo_branch": "main",
+    "repo_path": "smeem963/identical-online-store",
+    "stop_builds": false
+  },
+  "production": {
+    "id": "6b02a04294a6a06e2b0bdf71",
+    "state": "ready",
+    "context": "production",
+    "published_at": "2026-11-22T07:58:05.021Z",
+    "commit_ref": "16aea0c5a1c48c457e0ddc5ebbcad10325efa7a2",
+    "deploy_source": "agent_runner",
+    "deploy_ssl_url": "https://main--identical-online-store.netlify.app",
+    "locked": null,
+    "error_message": null
+  },
+  "currentSourceCommit": "16aea0c5a1c48c457e0ddc5ebbcad10325efa7a2",
+  "localApplicationChanges": [],
+  "assets": [
+    {
+      "path": "/favorites.css",
+      "matchesSource": true,
+      "sha256": "092bc4b074673be33d12b835fdbfdaa79ef752adba261c67cfff2873a77302c9"
+    },
+    {
+      "path": "/js/favorites.js",
+      "matchesSource": true,
+      "sha256": "e292854ea9a98c8fde07cc8dda790fc507b1f5617c66b203deda466e47e33d5a"
+    },
+    {
+      "path": "/bottom-navigation.css",
+      "matchesSource": true,
+      "sha256": "805c4019155ee678121de307d74b9b594e6380867e466f0f9e3daa2dfc6311c9"
+    },
+    {
+      "path": "/js/store-navigation.js",
+      "matchesSource": true,
+      "sha256": "9fb269b50098f04f2ca076eeecf6cad1f8f818bc5ffefe09afaa825902a22b04"
+    }
+  ]
+}
